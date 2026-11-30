@@ -1,8 +1,8 @@
-
 import type { NextConfig } from "next";
 
 const isGitHubActions = process.env.GITHUB_ACTIONS === "true";
 const repository = process.env.GITHUB_REPOSITORY?.split("/")[1];
+const isUserSite = repository === "akhilshashroot.github.io";
 
 const nextConfig: NextConfig = {
   output: "export",
@@ -11,7 +11,7 @@ const nextConfig: NextConfig = {
 
   // GitHub Pages configuration
   basePath:
-    isGitHubActions && repository !== "akhilshashroot.github.io"
+    isGitHubActions && repository && !isUserSite
       ? `/${repository}`
       : "",
 
