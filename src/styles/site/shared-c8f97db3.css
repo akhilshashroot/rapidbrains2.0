@@ -1,0 +1,3 @@
+.bz-roles{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:24px}
+.bz-vis .bz-roles span{font-size:12px;font-weight:600;line-height:1;padding:7px 11px;border-radius:999px;background:#f1f1f3;color:#111114;white-space:nowrap}
+.bz-vis .bz-roles span:first-child{background:#111114;color:#fff}

@@ -1,0 +1,10 @@
+.page{overflow:visible!important;overflow-x:clip!important}
+.hod-float--match b{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:#111114!important}
+.hod-subnav{position:fixed!important;left:0;right:0;top:var(--hh,78px)!important;z-index:999!important;background:linear-gradient(90deg,#efeafb 0%,#f5ecf6 45%,#f9eef0 72%,#fbf2ea 100%)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:0!important;border-bottom:1px solid rgba(17,17,20,.06)!important;box-shadow:0 10px 30px rgba(40,30,90,.06)!important;transform:translateY(-110%);opacity:0;pointer-events:none;transition:transform .35s ease,opacity .25s ease}
+.hod-subnav.show{transform:none;opacity:1;pointer-events:auto}
+.hod-subnav-in{height:auto!important;padding:9px 0}
+.hod-subnav-links{gap:2px!important;mask-image:none!important;-webkit-mask-image:none!important}
+.hod-subnav-links a{font-size:13px!important;font-weight:500!important;color:#55555c!important;padding:8px 14px!important;border-radius:999px;box-shadow:none!important;text-decoration:none}
+.hod-subnav-links a:hover{background:rgba(255,255,255,.7)!important;color:#111114!important}
+.hod-subnav-links a.active{background:#111114!important;color:#fff!important;box-shadow:none!important}
+.hod-block,#roles,#talent,#vetting,#results,#faq{scroll-margin-top:150px!important}

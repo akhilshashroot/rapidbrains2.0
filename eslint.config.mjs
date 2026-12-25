@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vanilla page scripts carried over from the source site.
+    "public/js/**",
   ]),
 ]);
 

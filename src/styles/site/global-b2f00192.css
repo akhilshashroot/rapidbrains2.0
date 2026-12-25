@@ -1,0 +1,1 @@
+html{overflow-x:clip!important}body{overflow:visible!important;overflow-x:clip!important}.page{overflow:visible!important;overflow-x:clip!important}body>header,.page>header{position:sticky!important;top:0!important;z-index:1000!important;background:rgba(255,255,255,.94)!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}

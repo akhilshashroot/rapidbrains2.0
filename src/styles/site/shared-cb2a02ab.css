@@ -1,0 +1,10 @@
+.rb-tf{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.rb-tf select{appearance:none;-webkit-appearance:none;border:0;margin:0;background:#f1f1f3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23333' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 18px center/12px 8px;border-radius:999px;padding:clamp(11px,.8vw,15px) 46px clamp(11px,.8vw,15px) clamp(16px,1.2vw,22px);font:600 clamp(13px,.9vw,16px)/1.2 'Manrope',Arial,sans-serif;color:#2b2b30;cursor:pointer;transition:background-color .2s,color .2s}
+.rb-tf select:hover{background-color:#e8e8ec}
+.rb-tf select:focus-visible{outline:2px solid #111;outline-offset:2px}
+.rb-tf select.set{background-color:#111114;color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.rb-tf select option{color:#111;background:#fff}
+.rb-tf-empty{display:none;padding:28px 4px;color:#77777d;font-size:15px}
+.rb-tf-empty.on{display:block}
+#talentGrid .talent-card.rb-off{display:none!important}
+#talent .hod-talent-bar{gap:16px;flex-wrap:wrap}

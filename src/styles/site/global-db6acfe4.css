@@ -1,0 +1,6 @@
+html body section.rb-hg.rb-hg-none.rb-hg-none::before{content:""!important;display:block!important;position:absolute!important;z-index:-1!important;inset:0!important;height:auto!important;width:auto!important;pointer-events:none!important;opacity:1!important;transform:none!important;border-radius:0!important;animation:none!important;filter:blur(8px)!important;background:
+ radial-gradient(ellipse at 8% 20%,rgba(255,180,208,.16),transparent 36%),
+ radial-gradient(ellipse at 92% 26%,rgba(178,198,255,.17),transparent 38%),
+ radial-gradient(ellipse at 52% 100%,rgba(214,192,255,.13),transparent 40%),
+ radial-gradient(ellipse at 40% 55%,rgba(255,222,204,.08),transparent 45%)!important;
+ -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 70%,transparent 100%)!important;mask-image:linear-gradient(to bottom,#000 0,#000 70%,transparent 100%)!important}

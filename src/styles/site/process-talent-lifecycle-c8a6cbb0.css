@@ -1,0 +1,18 @@
+html body section.rb-hg.rb-hg-none::before{display:none!important}html body section.rb-hg.rb-hg-none>.rbh-glow{display:none!important}
+.pc-cyc{position:relative;width:100%;max-width:500px;aspect-ratio:1;margin:0 auto}
+.pc-cyc-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.pc-cyc-spin{transform-origin:200px 200px;animation:pcSpin 14s linear infinite}
+@keyframes pcSpin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.pc-cyc-spin{animation:none}}
+.pc-cyc-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:44%;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#fff;box-shadow:0 0 0 1px rgba(17,17,20,.06),0 20px 50px rgba(30,30,40,.08)}
+.pc-cyc-core b{font-size:clamp(18px,1.7vw,24px);font-weight:600;letter-spacing:-.03em;color:#111114}.pc-cyc-core span{font-size:13.5px;color:#8a8a93;margin-top:4px}
+.pc-cyc-n{position:absolute;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:9px;white-space:nowrap;padding:11px 18px;border-radius:999px;background:#fff;font-size:15px;font-weight:600;letter-spacing:-.01em;color:#111114;box-shadow:0 0 0 1px rgba(17,17,20,.07),0 10px 26px rgba(30,30,40,.08)}
+.pc-cyc-n i{width:8px;height:8px;border-radius:50%}
+html body .pc-choice .pc-choice-card:not(.pc-choice-card--alt){background:#111114!important;color:#fff;overflow:hidden;isolation:isolate}
+.pc-choice .pc-choice-card:not(.pc-choice-card--alt):before{content:"";position:absolute;inset:-40%;z-index:-1;pointer-events:none;background:radial-gradient(circle at 85% 10%,rgba(165,139,215,.5),transparent 35%),radial-gradient(circle at 0% 100%,rgba(240,138,176,.25),transparent 40%)}
+.pc-choice .pc-choice-card:not(.pc-choice-card--alt) h3{color:#fff}
+.pc-choice .pc-choice-card:not(.pc-choice-card--alt)>p{color:#c9c9d3}
+.pc-choice .pc-choice-card:not(.pc-choice-card--alt) h4,.pc-choice .pc-choice-card:not(.pc-choice-card--alt) .pc-choice-best small{color:#a1a1aa}
+.pc-choice .pc-choice-card:not(.pc-choice-card--alt) li{color:#ecebf3}
+.pc-choice .pc-choice-card:not(.pc-choice-card--alt) li:before{background:transparent;box-shadow:none;color:#3ddc97;font-size:13px}
+.pc-choice .pc-choice-card:not(.pc-choice-card--alt) .pc-choice-best{border-top-color:rgba(255,255,255,.12);color:#ecebf3}

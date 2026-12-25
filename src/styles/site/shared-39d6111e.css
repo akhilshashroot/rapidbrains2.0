@@ -1,0 +1,8 @@
+html body .sf-chart-wrap{background:radial-gradient(ellipse 44% 40% at 0% 10%,rgba(255,224,236,.22),transparent 75%),radial-gradient(ellipse 42% 44% at 100% 90%,rgba(213,221,255,.24),transparent 74%),#fafafc!important}
+html body .sf-run-box,html body .hod-callback-box,html body .dc-how-box{background:radial-gradient(ellipse 50% 70% at 0% 100%,rgba(255,224,236,.32),transparent 70%),radial-gradient(ellipse 50% 70% at 100% 100%,rgba(213,221,255,.34),transparent 70%),#f8f7fa!important}
+html body .sf-m-right{background:radial-gradient(ellipse 60% 50% at 0% 100%,rgba(255,224,236,.24),transparent 70%),radial-gradient(ellipse 60% 50% at 100% 100%,rgba(213,221,255,.26),transparent 70%),#f8f7fa!important}
+html body .hero:before,html body .hod-hero:before,html body .dc-hero:before{opacity:.5!important}
+html body .proof-section:before,html body .proof-banner:before,html body .cta-banner:before,html body .workspace:before,html body .global-section:before,html body .hod-block:has(>.hod-midcta):before,html body .hod-stats-grid:before,html body .hod-calc-out:before,html body .hod-estimate:before,html body .hod-slide-end:before,html body .hod-band--top:before,html body .rb-perf:before{opacity:.55!important}
+html body section.rb-hg.rb-hg::before{opacity:.6!important}
+html body .dc-hero-vis .dc-search-box{box-shadow:0 0 0 1px rgba(235,233,240,.9),0 24px 56px rgba(30,24,60,.1)!important}
+html body section#callback:not(.rbh-cbstrip)>div:first-child,html body section#callback.rbh-cbstrip{background:linear-gradient(115deg,rgba(138,43,255,.035),rgba(251,58,107,.025) 55%,rgba(255,138,61,.035)),#fff!important}

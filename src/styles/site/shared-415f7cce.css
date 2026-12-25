@@ -1,0 +1,4 @@
+html body section#callback{padding-left:0!important;padding-right:0!important;background:transparent!important;border:0!important;box-shadow:none!important;padding-top:clamp(12px,1.2vw,20px)!important;padding-bottom:clamp(28px,2.6vw,52px)!important}
+html body section#callback#callback>div:first-child{width:min(88vw,1600px)!important;margin:0 auto!important;border-radius:12px!important;border:1px solid rgba(255,255,255,.95)!important;overflow:hidden!important;background:linear-gradient(115deg,rgba(138,43,255,.07),rgba(251,58,107,.05) 55%,rgba(255,138,61,.07)),#fff!important;box-shadow:0 6px 18px rgba(20,17,29,.06),0 1px 3px rgba(20,17,29,.04)!important}
+html body section#callback#callback>div:first-child>div{max-width:none!important;flex-wrap:nowrap!important;padding:clamp(18px,1.5vw,26px) clamp(22px,2.4vw,48px)!important}
+@media (max-width:760px){html body section#callback#callback>div:first-child>div{flex-wrap:wrap!important}}

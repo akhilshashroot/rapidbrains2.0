@@ -1,0 +1,3 @@
+(function(){var grid=document.querySelector('#compare .mosaic');if(!grid)return;var src=grid.dataset.src,ratio=16/9,fx=.5,fy=.18;var im=new Image();im.onload=function(){ratio=im.naturalWidth/im.naturalHeight;place()};im.src=src;grid.style.setProperty('--img','url("'+src+'")');
+function place(){var g=grid.getBoundingClientRect(),W=g.width,H=g.height,iw,ih;if(!W||!H)return;if(W/H>ratio){iw=W;ih=W/ratio}else{ih=H;iw=H*ratio}var ox=(W-iw)*fx,oy=(H-ih)*fy;grid.querySelectorAll('.tile').forEach(function(t){var r=t.getBoundingClientRect();t.style.backgroundSize=iw+'px '+ih+'px';t.style.backgroundPosition=(ox-(r.left-g.left))+'px '+(oy-(r.top-g.top))+'px'})}
+place();if('ResizeObserver' in window)new ResizeObserver(place).observe(grid);else addEventListener('resize',place)})();

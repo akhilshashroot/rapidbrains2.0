@@ -1,0 +1,10 @@
+.rb-secnav{position:fixed;left:0;right:0;top:var(--hh,78px);z-index:999;background:linear-gradient(90deg,#efeafb 0%,#f5ecf6 45%,#f9eef0 72%,#fbf2ea 100%);border-bottom:1px solid rgba(17,17,20,.06);box-shadow:0 10px 30px rgba(40,30,90,.06);transform:translateY(-110%);opacity:0;pointer-events:none;transition:transform .35s ease,opacity .25s ease}
+.rb-secnav.show{transform:none;opacity:1;pointer-events:auto}
+.rb-secnav-in{display:flex;align-items:center;padding:9px 0}
+.rb-secnav-links{flex:1;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.rb-secnav-links::-webkit-scrollbar{display:none}
+.rb-secnav-links a{flex:none;font-size:13px;font-weight:500;color:#55555c;padding:8px 14px;border-radius:999px;text-decoration:none;transition:background .2s,color .2s}
+.rb-secnav-links a:hover{background:rgba(255,255,255,.7);color:#111114}
+.rb-secnav-links a.active{background:#111114;color:#fff}
+/* old in-page type bar removed; the strip above replaces it */
+html body .in-h .in-side{display:none!important}

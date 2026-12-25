@@ -1,0 +1,5 @@
+@media(min-width:761px){
+.wrap{width:88%!important;max-width:1720px!important}
+.aw-container,.tm-container{width:88%!important;max-width:1720px!important;box-sizing:border-box}
+.hod-callback-box{max-width:none!important;width:min(100%,88vw)!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}
+}

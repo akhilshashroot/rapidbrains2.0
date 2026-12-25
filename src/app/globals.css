@@ -1,25 +1,17 @@
-@import "tailwindcss";
+/*
+ * Tailwind without Preflight: the pages in src/styles/site ship their own base
+ * styles, and Preflight would change how images, headings and lists render.
+ */
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/*
+ * Reserve room for content the page scripts build, so nothing below it jumps
+ * when it appears. The "rb-ready" class is added once the scripts have run.
+ */
+@media (scripting: enabled) {
+  html:not(.rb-ready) #inPanel {
+    min-height: 100vh;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
 }

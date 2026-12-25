@@ -1,0 +1,1 @@
+(function(){function s(){var i=document.querySelector('.hero-image'),r=document.querySelector('.logo-trust-row');if(!i||!r)return;r.style.setProperty('width',i.getBoundingClientRect().width+'px','important');r.style.setProperty('box-sizing','border-box','important')}s();addEventListener('resize',s);addEventListener('load',s)})();

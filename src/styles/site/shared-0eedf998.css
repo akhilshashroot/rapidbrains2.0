@@ -1,0 +1,23 @@
+.rb-dd{position:relative;display:inline-block}
+.rb-tf .rb-dd select{position:absolute!important;inset:0;opacity:0;pointer-events:none;width:1px;height:1px}
+.rb-dd-btn{display:inline-flex;align-items:center;gap:10px;border:0;margin:0;cursor:pointer;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px #e4e3ea,0 1px 2px rgba(17,17,20,.04);padding:clamp(11px,.8vw,14px) 16px clamp(11px,.8vw,14px) clamp(16px,1.2vw,20px);font:600 clamp(13px,.9vw,15px)/1.2 'Manrope',Arial,sans-serif;color:#2b2b30;transition:box-shadow .2s,background .2s,color .2s}
+.rb-dd-btn:hover{box-shadow:inset 0 0 0 1px #cfcbe0,0 6px 16px rgba(40,30,80,.08)}
+.rb-dd-btn:focus-visible{outline:2px solid #7c5fd6;outline-offset:2px}
+.rb-dd-btn .rb-dd-k{color:#8a8a93;font-weight:600}
+.rb-dd-btn .rb-dd-v{display:none}
+.rb-dd-btn i{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;background:#f2f1f6;transition:transform .25s,background .2s}
+.rb-dd-btn i:before{content:"";width:6px;height:6px;border-right:1.6px solid #55555c;border-bottom:1.6px solid #55555c;transform:translateY(-1.5px) rotate(45deg)}
+.rb-dd.open .rb-dd-btn i{transform:rotate(180deg)}
+.rb-dd.set .rb-dd-btn{background:#111114;color:#fff;box-shadow:0 6px 16px rgba(17,17,20,.18)}
+.rb-dd.set .rb-dd-btn .rb-dd-k{color:#a9a6b8;font-weight:500}
+.rb-dd.set .rb-dd-btn .rb-dd-v{display:inline}
+.rb-dd.set .rb-dd-btn i{background:rgba(255,255,255,.14)}.rb-dd.set .rb-dd-btn i:before{border-color:#fff}
+.rb-dd-menu{position:absolute;z-index:40;top:calc(100% + 8px);left:0;min-width:max(100%,240px);margin:0;padding:6px;list-style:none;background:#fff;border-radius:18px;box-shadow:0 24px 60px rgba(30,20,70,.16),0 2px 8px rgba(30,20,70,.06),inset 0 0 0 1px #eeedf3;opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top left;pointer-events:none;transition:opacity .18s,transform .18s}
+.rb-dd.open .rb-dd-menu{opacity:1;transform:none;pointer-events:auto}
+.rb-dd-menu li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:11px 12px;border-radius:12px;font:500 14px/1.3 'Manrope',Arial,sans-serif;color:#2b2b30;cursor:pointer;white-space:nowrap;outline:0}
+.rb-dd-menu li:hover,.rb-dd-menu li:focus{background:#f5f3fb}
+.rb-dd-menu li.any{color:#8a8a93}
+.rb-dd-menu li[aria-selected="true"]{font-weight:700;color:#111114}
+.rb-dd-menu li[aria-selected="true"]:after{content:"";width:16px;height:16px;flex:0 0 16px;border-radius:50%;background:#7c5fd6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.rb-dd-menu li.sep{height:1px;padding:0;margin:4px 6px;background:#eeedf3;pointer-events:none}
+@media(max-width:640px){.rb-tf{display:grid!important;grid-template-columns:1fr 1fr;width:100%}.rb-dd,.rb-dd-btn{width:100%}.rb-dd-btn{justify-content:space-between}.rb-dd-menu{min-width:100%}}
