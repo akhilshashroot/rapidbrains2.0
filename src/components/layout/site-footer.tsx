@@ -97,7 +97,7 @@ export default function SiteFooter({ brandHref = href("/") }: SiteFooterProps) {
             <a href={href("/insights/#whitepapers")}>
               Whitepapers
             </a>
-            <a href={href("/insights/#guides")}>
+            <a href={href("/guides/")}>
               Guides
             </a>
             <a href={href("/insights/#podcast")}>

@@ -22,6 +22,7 @@ export const PAGE_ROUTES: Record<string, string> = {
   "RapidBrains Logistics and Supply Chain.html": "/industries/logistics/",
   "RapidBrains Energy and Utilities.html": "/industries/energy/",
   "RapidBrains Insights.html": "/insights/",
+  "RapidBrains Guides.html": "/guides/",
   "RapidBrains Open Jobs.html": "/jobs/",
   "RapidBrains Candidate Benefits.html": "/candidates/benefits/",
   "RapidBrains Candidate How It Works.html": "/candidates/how-it-works/",

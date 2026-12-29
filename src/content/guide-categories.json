@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "hiring",
+    "name": "Hiring guides",
+    "heading": "Hiring guides for every role and tech stack.",
+    "description": "How to hire for each role and tech stack, plus general guides on job descriptions, vetting and interviews.",
+    "search": "Search by role or tech stack, e.g. React.js, Python, DevOps",
+    "kicker": "Hiring guide",
+    "service_name": "Hire on Demand",
+    "service_url": "/hire-on-demand/"
+  },
+  {
+    "slug": "hiring-models",
+    "name": "Hiring models",
+    "heading": "Hiring model guides.",
+    "description": "Contract developers, dedicated teams, permanent hiring and EOR: what each costs and when to use it.",
+    "search": "Search hiring model guides",
+    "kicker": "Hiring guide",
+    "service_name": "Pricing",
+    "service_url": "/pricing/"
+  },
+  {
+    "slug": "global-employment",
+    "name": "Global employment & compliance",
+    "heading": "Global employment & compliance guides.",
+    "description": "Employing talent abroad: Employer of Record, payroll, contracts, contractor classification and country rules.",
+    "search": "Search EOR, payroll and compliance guides",
+    "kicker": "Employment guide",
+    "service_name": "Employer of Record",
+    "service_url": "/employ-globally/"
+  },
+  {
+    "slug": "remote-teams",
+    "name": "Remote team management",
+    "heading": "Remote team management guides.",
+    "description": "Building, onboarding and running distributed engineering teams that deliver.",
+    "search": "Search remote team guides",
+    "kicker": "Remote team guide",
+    "service_name": "Dedicated Teams",
+    "service_url": "/dedicated-teams/"
+  }
+]

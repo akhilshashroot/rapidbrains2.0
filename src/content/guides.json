@@ -1,0 +1,1180 @@
+[
+ {
+  "slug": "how-to-hire-reactjs-developers-in-2026",
+  "title": "How to hire React.js developers in 2026",
+  "description": "Define the project stage, stack and team before you search, not just \"React.js, 5 years\".",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Engineering",
+  "read_minutes": 8,
+  "link_url": "/hire/react-developers/#guide",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": true,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "hiring-models-explained",
+  "title": "Hiring models explained: contract, dedicated team, permanent or EOR",
+  "description": "Compare the four ways to hire tech talent: what each model costs, when to use it and how to combine them.",
+  "category": "hiring-models",
+  "category_name": "Hiring models",
+  "family": "",
+  "read_minutes": 12,
+  "link_url": "",
+  "featured": true,
+  "updated_on": "2026-12-29",
+  "available": true,
+  "chapters": [
+   "What a hiring model is",
+   "Contract developers",
+   "Dedicated teams",
+   "Permanent hiring",
+   "Employer of Record",
+   "Side-by-side comparison",
+   "How to choose",
+   "Combining models",
+   "FAQ"
+  ],
+  "seo_title": "Hiring Models Explained: Contract, Dedicated Team, Permanent or EOR | RapidBrains",
+  "seo_description": "Compare contract developers, dedicated teams, permanent hiring and Employer of Record: costs, timelines and when to use each model to hire tech talent.",
+  "content": {
+   "intro": "Compare the four ways to hire tech talent with RapidBrains: what each model is, what it costs, when to use it and how to combine them.",
+   "summary": "Use contract developers to add skills fast, a dedicated team to own a product area, permanent hiring for long-term core roles, and an Employer of Record to employ someone you have already chosen in a country where you have no entity. Most growing companies end up using more than one.",
+   "chapters": [
+    {
+     "title": "What a hiring model is",
+     "short_title": "",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "A hiring model decides three things: who the person works for legally, who manages their day-to-day work, and how you pay for them. Get it right and you can add people quickly without taking on risk you didn’t plan for. Get it wrong and you pay for overhead you don’t need, or you lock yourself into a commitment before you know the role is right.\n\nRapidBrains offers four models. They all use the same pre-vetted talent network and the same onboarding process, so you can move between them as your plans change."
+      }
+     ]
+    },
+    {
+     "title": "Contract developers (Hire on Demand)",
+     "short_title": "Contract developers",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "Vetted contract developers and technology experts join your team on an hourly, part-time or full-time basis. They work in your tools, follow your priorities and report to you. RapidBrains handles the contract, payroll, compliance and regular check-ins."
+      },
+      {
+       "type": "facts",
+       "items": [
+        {
+         "label": "Rates from",
+         "value": "$25/hr"
+        },
+        {
+         "label": "Onboarding",
+         "value": "24 hours after brief"
+        },
+        {
+         "label": "Lock-in",
+         "value": "None"
+        },
+        {
+         "label": "Move to full-time",
+         "value": "After 6 months"
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Best for"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Closing a skill gap quickly, such as a cloud migration, an AI feature or an integration",
+        "Hitting a release date when your backlog has grown",
+        "Adding capacity without adding permanent headcount",
+        "Trying someone in your own environment before considering a longer engagement"
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Watch for"
+      },
+      {
+       "type": "text",
+       "text": "You manage the work. If nobody on your side can set priorities and review output, a dedicated team with its own lead is usually the better fit. Rates depend on location and seniority. [See Hire on Demand](/hire-on-demand/)."
+      }
+     ]
+    },
+    {
+     "title": "Dedicated teams",
+     "short_title": "",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "A cross-functional team of vetted engineers works only on your product, inside your sprints and tools. A team lead coordinates daily work, while you keep control of the roadmap and technical direction. RapidBrains handles recruitment, payroll, compliance and retention."
+      },
+      {
+       "type": "facts",
+       "items": [
+        {
+         "label": "Price from",
+         "value": "$3,999/tech/month"
+        },
+        {
+         "label": "Team size",
+         "value": "From 3 members"
+        },
+        {
+         "label": "Team ready",
+         "value": "2–3 weeks"
+        },
+        {
+         "label": "Billing",
+         "value": "One monthly invoice"
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Best for"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Launching a new product or MVP while your core team stays focused",
+        "Owning a platform, integration or workstream long term",
+        "Modernising legacy systems without slowing core delivery",
+        "Adding stable engineering capacity that grows with your roadmap"
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Watch for"
+      },
+      {
+       "type": "text",
+       "text": "A dedicated team is a long-term setup. For one or two specialists, contract developers are simpler. [See Dedicated Teams](/dedicated-teams/)."
+      }
+     ]
+    },
+    {
+     "title": "Permanent hiring",
+     "short_title": "",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "RapidBrains finds and vets full-time engineers, specialists and technology leaders who join your own payroll. You set the scorecard, run the interviews and make the final call."
+      },
+      {
+       "type": "facts",
+       "items": [
+        {
+         "label": "Fee",
+         "value": "9% of annual gross salary"
+        },
+        {
+         "label": "First shortlist",
+         "value": "3–5 days"
+        },
+        {
+         "label": "Paid",
+         "value": "Only when the hire starts"
+        },
+        {
+         "label": "Replacement window",
+         "value": "90 days"
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Best for"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Core, long-term roles your product depends on",
+        "Engineering leadership: managers, heads of engineering, CTOs",
+        "Rare specialists in security, AI, data and platforms",
+        "Converting a proven contract developer into an employee"
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Watch for"
+      },
+      {
+       "type": "text",
+       "text": "Time to start depends on the candidate’s notice period. If you have no entity in the hire’s country, combine permanent hiring with an Employer of Record. [See Hire Permanently](/hire-permanently/)."
+      }
+     ]
+    },
+    {
+     "title": "Employer of Record",
+     "short_title": "",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "An Employer of Record (EOR) employs your chosen person legally in their country on your behalf. RapidBrains handles the contract, payroll, taxes, benefits and compliance, and helps you manage the hire. You direct the day-to-day work and pay a flat monthly fee."
+      },
+      {
+       "type": "facts",
+       "items": [
+        {
+         "label": "Fee from",
+         "value": "$199/employee/month"
+        },
+        {
+         "label": "Plus",
+         "value": "Salary and employer costs"
+        },
+        {
+         "label": "Onboarding",
+         "value": "5–10 working days"
+        },
+        {
+         "label": "Coverage",
+         "value": "85+ countries"
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Best for"
+      },
+      {
+       "type": "list",
+       "items": [
+        "Hiring someone you’ve already found in a country where you have no entity",
+        "Testing a new market before setting up a local company",
+        "Moving long-term contractors onto compliant employment",
+        "Keeping an employee who relocates abroad"
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "Watch for"
+      },
+      {
+       "type": "text",
+       "text": "An EOR employs the person, but doesn’t find them for you. If you need help finding the right person too, RapidBrains can source and vet them, then employ them through the same EOR. [See Employer of Record](/employ-globally/)."
+      }
+     ]
+    },
+    {
+     "title": "Side-by-side comparison",
+     "short_title": "",
+     "blocks": [
+      {
+       "type": "table",
+       "columns": [
+        "",
+        "Contract developers",
+        "Dedicated team",
+        "Permanent hire",
+        "Employer of Record"
+       ],
+       "rows": [
+        [
+         "Best for",
+         "Fast skill gaps, 1–5 people",
+         "Owning a product area",
+         "Core long-term roles",
+         "Employing a chosen person abroad"
+        ],
+        [
+         "Who finds the talent",
+         "RapidBrains",
+         "RapidBrains",
+         "RapidBrains",
+         "You, or RapidBrains on request"
+        ],
+        [
+         "Who manages the work",
+         "You",
+         "Team lead, with you",
+         "You",
+         "You"
+        ],
+        [
+         "Legal employer",
+         "RapidBrains",
+         "RapidBrains",
+         "You",
+         "RapidBrains or its local EOR partner"
+        ],
+        [
+         "Time to start",
+         "24 hours after brief",
+         "2–3 weeks for the full team",
+         "Weeks, depending on notice",
+         "5–10 working days"
+        ],
+        [
+         "Cost",
+         "From $25/hr, all-inclusive",
+         "From $3,999/tech/month",
+         "9% one-time fee",
+         "From $199/employee/month plus employment costs"
+        ],
+        [
+         "Commitment",
+         "No lock-in",
+         "Monthly, from 3 members",
+         "Permanent",
+         "Short minimum term"
+        ]
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Prices shown are starting points. See [Pricing](/pricing/) for rates by location and a cost estimate in EUR, USD or GBP."
+      }
+     ]
+    },
+    {
+     "title": "How to choose",
+     "short_title": "",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "Answer these four questions in order. The first “yes” usually points to the right model."
+      },
+      {
+       "type": "list",
+       "items": [
+        "**Have you already found the person, in a country where you have no entity?** Use an Employer of Record.",
+        "**Is this a core role you want on your own payroll for years?** Use permanent hiring.",
+        "**Do you need a whole team to own a product area, with its own lead?** Use a dedicated team.",
+        "**Do you need one to five specialists quickly, on flexible terms?** Use contract developers."
+       ]
+      },
+      {
+       "type": "text",
+       "text": "Not sure? Many teams start with contract developers to move fast, then decide on the long-term model once the role is proven."
+      }
+     ]
+    },
+    {
+     "title": "Combining models",
+     "short_title": "",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "The models are designed to work together, with one partner and one invoice."
+      },
+      {
+       "type": "list",
+       "items": [
+        "**Contract to permanent:** after 6 months, move a contract developer onto your payroll or keep them employed through the EOR.",
+        "**Permanent plus EOR:** hire the right person wherever they live, and employ them through the EOR if you have no entity there.",
+        "**Team plus specialists:** run a dedicated team for your core product and add contract specialists for peaks or niche skills."
+       ]
+      }
+     ]
+    },
+    {
+     "title": "FAQ",
+     "short_title": "",
+     "blocks": [
+      {
+       "type": "faq",
+       "items": [
+        {
+         "question": "Which hiring model is fastest?",
+         "answer": "Contract developers. RapidBrains onboards contract talent 24 hours after your brief, depending on availability, interview scheduling and approvals on your side."
+        },
+        {
+         "question": "Can I switch models later?",
+         "answer": "Yes. All four models use the same talent network and onboarding process. For example, a contract developer can move to full-time after 6 months, either on your payroll or through the EOR."
+        },
+        {
+         "question": "What is the difference between a dedicated team and contract developers?",
+         "answer": "Contract developers add individual specialists to teams you already manage. A dedicated team is a complete squad with its own lead that owns a product area long term."
+        },
+        {
+         "question": "Do I need an Employer of Record if I hire permanently?",
+         "answer": "Only if you have no legal entity in the new hire’s country. Then the EOR employs them compliantly on your behalf, so you don’t have to set up a local company."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "cta": {
+    "title": "Not sure which model fits?",
+    "text": "Tell us about your roles and timeline. We’ll recommend the right mix in a 15-minute call.",
+    "link_label": "See pricing",
+    "link_url": "/pricing/"
+   }
+  }
+ },
+ {
+  "slug": "contract-to-permanent-when-and-how-to-convert-a-contractor",
+  "title": "Contract to permanent: when and how to convert a contractor",
+  "description": "Signs a contract role should become permanent, and how to move the hire onto your payroll or an EOR.",
+  "category": "hiring-models",
+  "category_name": "Hiring models",
+  "family": "",
+  "read_minutes": 8,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "dedicated-team-vs-outsourcing-agency",
+  "title": "Dedicated team vs outsourcing agency",
+  "description": "Who controls delivery, who keeps the knowledge and what each really costs.",
+  "category": "hiring-models",
+  "category_name": "Hiring models",
+  "family": "",
+  "read_minutes": 9,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "the-true-cost-of-hiring-a-developer-by-country",
+  "title": "The true cost of hiring a developer, by country",
+  "description": "Salary, employer costs and fees compared for local hires, contractors and EOR employees.",
+  "category": "hiring-models",
+  "category_name": "Hiring models",
+  "family": "",
+  "read_minutes": 12,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "the-complete-guide-to-hiring-remote-developers",
+  "title": "The complete guide to hiring remote developers",
+  "description": "From sourcing and vetting to onboarding and paying remote developers.",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "General",
+  "read_minutes": 25,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "technical-interviews-that-predict-performance",
+  "title": "Technical interviews that predict performance",
+  "description": "Structured interviews and practical tasks that show how a developer really works.",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "General",
+  "read_minutes": 15,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-write-a-developer-job-description",
+  "title": "How to write a developer job description",
+  "description": "A clear brief that attracts the right candidates and filters out the rest.",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "General",
+  "read_minutes": 8,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "employer-of-record-the-complete-guide",
+  "title": "Employer of Record: the complete guide",
+  "description": "How an EOR works, what it costs and when it beats setting up a local entity.",
+  "category": "global-employment",
+  "category_name": "Global employment & compliance",
+  "family": "",
+  "read_minutes": 18,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "global-payroll-step-by-step",
+  "title": "Global payroll, step by step",
+  "description": "Currencies, statutory deductions and payment schedules across countries.",
+  "category": "global-employment",
+  "category_name": "Global employment & compliance",
+  "family": "",
+  "read_minutes": 16,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "contractor-or-employee-avoiding-misclassification",
+  "title": "Contractor or employee? Avoiding misclassification",
+  "description": "The tests regulators use, and how to stay compliant when you hire contractors abroad.",
+  "category": "global-employment",
+  "category_name": "Global employment & compliance",
+  "family": "",
+  "read_minutes": 10,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "building-a-dedicated-development-team",
+  "title": "Building a dedicated development team",
+  "description": "Roles, structure and the first two weeks of a team that owns a product area.",
+  "category": "remote-teams",
+  "category_name": "Remote team management",
+  "family": "",
+  "read_minutes": 20,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "managing-distributed-engineering-teams",
+  "title": "Managing distributed engineering teams",
+  "description": "Async workflows, overlap hours, rituals and metrics that keep delivery on track.",
+  "category": "remote-teams",
+  "category_name": "Remote team management",
+  "family": "",
+  "read_minutes": 22,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "onboarding-remote-developers-in-30-days",
+  "title": "Onboarding remote developers in 30 days",
+  "description": "A day-one to day-30 plan that gets new engineers shipping quickly.",
+  "category": "remote-teams",
+  "category_name": "Remote team management",
+  "family": "",
+  "read_minutes": 9,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-python-developers",
+  "title": "How to hire Python developers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Engineering",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-nodejs-developers",
+  "title": "How to hire Node.js developers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Engineering",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-java-developers",
+  "title": "How to hire Java developers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Engineering",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-dotnet-developers",
+  "title": "How to hire .NET developers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Engineering",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-angular-developers",
+  "title": "How to hire Angular developers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Engineering",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-vuejs-developers",
+  "title": "How to hire Vue.js developers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Engineering",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-flutter-developers",
+  "title": "How to hire Flutter developers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Mobile",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-ios-developers",
+  "title": "How to hire iOS developers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Mobile",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-android-developers",
+  "title": "How to hire Android developers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Mobile",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-react-native-developers",
+  "title": "How to hire React Native developers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Mobile",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-data-engineers",
+  "title": "How to hire data engineers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Data & AI",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-ai-ml-engineers",
+  "title": "How to hire AI/ML engineers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Data & AI",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-devops-engineers",
+  "title": "How to hire DevOps engineers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Cloud & QA",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-qa-automation-engineers",
+  "title": "How to hire QA automation engineers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Cloud & QA",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-ui-ux-designers",
+  "title": "How to hire UI/UX designers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Design & Product",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ },
+ {
+  "slug": "how-to-hire-product-managers",
+  "title": "How to hire product managers",
+  "description": "",
+  "category": "hiring",
+  "category_name": "Hiring guides",
+  "family": "Design & Product",
+  "read_minutes": null,
+  "link_url": "",
+  "featured": false,
+  "updated_on": "2026-12-29",
+  "available": false,
+  "chapters": [],
+  "seo_title": "",
+  "seo_description": "",
+  "content": {
+   "intro": "",
+   "summary": "",
+   "chapters": [],
+   "cta": {
+    "title": "",
+    "text": "",
+    "link_label": "",
+    "link_url": ""
+   }
+  }
+ }
+]

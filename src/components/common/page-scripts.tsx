@@ -9,6 +9,7 @@ import {
   type CaseStudyCard,
 } from "@/lib/case-studies";
 import { fetchFaqs, type FaqCategory } from "@/lib/faqs";
+import { fetchGuides } from "@/lib/guides";
 import { fetchMedia, showCoverCopy, type Media, type MediaKind } from "@/lib/media";
 import { BASE_PATH } from "@/lib/paths";
 import { fetchWhitepapers, requestWhitepaper, type Whitepaper } from "@/lib/whitepapers";
@@ -22,6 +23,7 @@ declare global {
     rbFaqs: () => Promise<FaqCategory[]>;
     rbWhitepapers: () => Promise<Whitepaper[]>;
     rbRequestWhitepaper: typeof requestWhitepaper;
+    rbGuides: typeof fetchGuides;
     rbMedia: (kind: MediaKind) => Promise<Media[]>;
     rbCoverCopy: (image: HTMLImageElement) => void;
     rbCaseStudyImage: (url: string) => string;
@@ -93,6 +95,7 @@ export default function PageScripts({ scripts }: { scripts: string[] }) {
     window.rbGo = (url) => window.location.assign(rbUrl(url));
     window.rbCaseStudies = fetchCaseStudies;
     window.rbFaqs = fetchFaqs;
+    window.rbGuides = fetchGuides;
     window.rbMedia = fetchMedia;
     window.rbWhitepapers = fetchWhitepapers;
     window.rbRequestWhitepaper = requestWhitepaper;

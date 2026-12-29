@@ -103,7 +103,7 @@ export default function SiteFooter3({ brandHref = href("/") }: SiteFooter3Props)
             <a href={href("/insights/#whitepapers")}>
               Whitepapers
             </a>
-            <a href={href("/insights/#guides")}>
+            <a href={href("/guides/")}>
               Guides
             </a>
             <a href={href("/insights/#podcast")}>

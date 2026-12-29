@@ -332,7 +332,7 @@ export default function SiteHeader({ current = [], brandHref = href("/") }: Site
                     In-depth research on global talent.
                   </small>
                 </a>
-                <a href={href("/insights/#guides")} className={cx(current, 31, "")}>
+                <a href={href("/guides/")} className={cx(current, 31, "")}>
                   <b>
                     Guides
                   </b>

@@ -4,7 +4,7 @@ const U=(id,w=800,h=500)=>`https://images.unsplash.com/photo-${id}?auto=format&f
 const IMG=['1522071820081-009f0129c71c','1552664730-d307ca884978','1497366754035-f200968a6e72','1521737604893-d14cc237f11d','1551434678-e076c223a692','1553877522-43269d4ea984','1504384308090-c894fdcc538d','1517694712202-14dd9538aa97','1600880292203-757bb62b4baf','1531482615713-2afd69097998','1556761175-5973dc0f32e7','1542744173-8e7e53415bb0'];
 const img=(i,w,h)=>`<img src="${U(IMG[i%IMG.length],w,h)}" alt="" loading="lazy" onerror="this.remove()">`;
 
-// ---- case studies, FAQs, podcast, videos and whitepapers come from the CRM; their text is escaped wherever it is put in HTML ----
+// ---- case studies, FAQs, podcast, videos, whitepapers and guides come from the CRM; their text is escaped wherever it is put in HTML ----
 const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const caseHref=x=>window.rbUrl('RapidBrains Case Study.html')+'#'+encodeURIComponent(x.slug);
 const caseImg=x=>x.im?`<img src="${esc(x.im)}" alt="${esc(x.alt)}" loading="lazy" onerror="rbImageCopy(this)">`:'';
@@ -17,7 +17,8 @@ const LIVE={
  faqs:{name:'FAQs',soon:'Answers to common questions will appear here.',load:()=>window.rbFaqs().then(rows=>rows.map(c=>({t:c.category,q:c.items.map(i=>[i.question,i.answer])})))},
  whitepapers:{name:'whitepapers',soon:'New reports will appear here.',load:()=>window.rbWhitepapers().then(rows=>rows.map(x=>({id:String(x.id),t:x.title,d:x.description,c:x.category,p:x.pages,hl:x.highlights,ok:x.available})))},
  podcast:{name:'episodes',soon:'New episodes will appear here.',load:()=>window.rbMedia('podcast').then(rows=>rows.map(mediaRow))},
- 'video-room':{name:'videos',soon:'New videos will appear here.',load:()=>window.rbMedia('video').then(rows=>rows.map(mediaRow))}
+ 'video-room':{name:'videos',soon:'New videos will appear here.',load:()=>window.rbMedia('video').then(rows=>rows.map(mediaRow))},
+ guides:{name:'guides',soon:'New guides will appear here.',load:()=>window.rbGuides().then(rows=>rows.filter(x=>x.available).map(x=>({t:x.title,d:x.description,c:x.category_name,r:x.read_minutes,chs:x.chapters,h:x.href})))}
 };
 // ---- sample content (placeholders for preview) ----
 const D={
@@ -39,14 +40,7 @@ const D={
   ,{tp:'AI talent',t:'The Talent Brief #42: the real cost of an AI team',dt:'Sep 3, 2026'}
   ,{tp:'EOR & compliance',t:'The Talent Brief #41: contractor misclassification in 2026',dt:'Aug 20, 2026'}
  ],
- guides:[
-  {t:'The complete guide to hiring remote developers',ch:8,r:25,c:'Hiring'},
-  {t:'Employer of Record: the complete guide',ch:6,r:18,c:'EOR & compliance'},
-  {t:'Building a dedicated development team',ch:7,r:20,c:'Remote teams'},
-  {t:'Technical interviews that predict performance',ch:5,r:15,c:'Hiring'},
-  {t:'Global payroll, step by step',ch:6,r:16,c:'EOR & compliance'},
-  {t:'Managing distributed engineering teams',ch:7,r:22,c:'Remote teams'}
- ],
+ guides:[], // loaded from the API
  kb:[
   {t:'Getting started',a:['Create your account','Post your first role','Invite your team','How matching works']},
   {t:'Hiring & interviews',a:['Shortlists and profiles','Scheduling interviews','Making an offer','Replacing a hire']},
@@ -54,9 +48,6 @@ const D={
   {t:'Contracts & compliance',a:['NDA and IP assignment','Data protection','Contract terms','Ending an engagement']},
   {t:'Employ Globally (EOR)',a:['Onboarding an employee','Benefits by country','Payroll calendar','Offboarding']},
   {t:'Lens AI & Rapid Hire',a:['Using Lens AI search','Skill assessments','Candidate pipeline','Integrations']}
- ],
- 'hiring-guides':[
-  ['React developer','$18–32/hr','Engineering'],['Python developer','$16–30/hr','Engineering'],['Node.js developer','$17–31/hr','Engineering'],['AI / ML engineer','$25–50/hr','Data & AI'],['DevOps engineer','$20–38/hr','Cloud & QA'],['Data engineer','$19–36/hr','Data & AI'],['Mobile developer','$17–33/hr','Engineering'],['QA engineer','$12–25/hr','Cloud & QA'],['Full-stack developer','$17–33/hr','Engineering'],['Java developer','$18–34/hr','Engineering'],['Product designer','$15–32/hr','Design & leadership'],['Engineering manager','$30–54/hr','Design & leadership'],['Go developer','$19–35/hr','Engineering'],['Cloud architect','$28–50/hr','Cloud & QA'],['Data scientist','$22–42/hr','Data & AI'],['Security engineer','$24–47/hr','Cloud & QA']
  ],
  faqs:[] // loaded from the API too
 };
@@ -70,23 +61,21 @@ const IC={
  newsletters:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
  guides:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 7h6"/>',
  kb:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14M12 17.5v.01"/>',
- 'hiring-guides':'<circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 11l2 2 4-4"/>',
  faqs:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>'
 };
 const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
-const SUB={all:'Everything, newest first','case-studies':'Client results',blogs:'Ideas & how-tos',whitepapers:'Research reports',podcast:'Listen in','video-room':'Watch & learn',newsletters:'The Talent Brief',guides:'Step by step',kb:'Help articles','hiring-guides':'Hire by role',faqs:'Quick answers'};
-const UNIT={'case-studies':'stories',blogs:'articles',whitepapers:'reports',podcast:'episodes','video-room':'videos',newsletters:'issues',guides:'guides',kb:'topics','hiring-guides':'roles',faqs:'topics'};
-const TABS=[['all','All'],['case-studies','Case Studies'],['blogs','Blogs'],['whitepapers','Whitepapers'],['podcast','Podcast'],['video-room','Video room'],['newsletters','Newsletters'],['guides','Guides'],['kb','Knowledge base'],['hiring-guides','Hiring guides'],['faqs','FAQs']];
+const SUB={all:'Everything, newest first','case-studies':'Client results',blogs:'Ideas & how-tos',whitepapers:'Research reports',podcast:'Listen in','video-room':'Watch & learn',newsletters:'The Talent Brief',guides:'Step by step',kb:'Help articles',faqs:'Quick answers'};
+const UNIT={'case-studies':'stories',blogs:'articles',whitepapers:'reports',podcast:'episodes','video-room':'videos',newsletters:'issues',guides:'guides',kb:'topics',faqs:'topics'};
+const TABS=[['all','All'],['case-studies','Case Studies'],['blogs','Blogs'],['whitepapers','Whitepapers'],['podcast','Podcast'],['video-room','Video'],['newsletters','Newsletters'],['guides','Guides'],['kb','Knowledge base'],['faqs','FAQs']];
 const META={
  'case-studies':['Case studies','How companies hired, scaled and stayed compliant with RapidBrains.'],
  blogs:['Blogs','Ideas and how-tos on hiring, AI talent and global teams.'],
  whitepapers:['Whitepapers','In-depth research and reports. Free to download.'],
  podcast:['Podcast','Conversations with founders and engineering leaders.'],
- 'video-room':['Video room','Product walkthroughs, webinars and client stories.'],
+ 'video-room':['Video','Product walkthroughs, webinars and client stories.'],
  newsletters:['Newsletters','The Talent Brief, every two weeks in your inbox.'],
  guides:['Guides','Step-by-step guides to building and running global teams.'],
  kb:['Knowledge base','Help articles for clients using RapidBrains.'],
- 'hiring-guides':['Hiring guides','How to hire for each role: skills, interview questions and rates.'],
  faqs:['FAQs','Quick answers to common questions.']
 };
 
@@ -104,9 +93,8 @@ const R={
  podcast:(x)=>`<div class="in-card in-pod"><span class="in-pod-ph">${mediaImg(x)}</span><div class="in-bd"><small class="in-kicker">${epLine(x)}</small><h3>${esc(x.t)}</h3><p>${esc(x.g)}</p></div>${playBtn(x)}</div>`,
  'video-room':(x)=>{const el=x.src?'button':'div';return `<${el} class="in-card in-vid"${x.src?` type="button" data-video="${esc(x.id)}"`:''}><div class="in-img">${mediaImg(x)}${vidOver(x)}</div><div class="in-bd"><small class="in-kicker">${esc(x.c)}</small><h3>${esc(x.t)}</h3></div></${el}>`;},
  newsletters:(x)=>`<a class="in-issue" href="#"><small>${x.dt}</small><div><b>${x.t}</b><em class="in-tp">${x.tp}</em></div><span class="in-more">Read issue</span></a>`,
- guides:(x,i)=>`<a class="in-card in-guide" href="#"><span class="in-num">${String(i+1).padStart(2,'0')}</span><small class="in-kicker">${x.c}</small><h3>${x.t}</h3><div class="in-gmeta"><span>${x.ch} chapters</span><span>${x.r} min read</span></div><span class="in-more">Read guide</span></a>`,
+ guides:(x,i)=>`<a class="in-card in-guide" href="${esc(x.h)}"><span class="in-num">${String(i+1).padStart(2,'0')}</span><small class="in-kicker">${esc(x.c)}</small><h3>${esc(x.t)}</h3><div class="in-gmeta">${x.chs.length?`<span>${x.chs.length} chapters</span>`:''}${x.r?`<span>${x.r} min read</span>`:''}</div><span class="in-more">Read guide</span></a>`,
  kb:(x)=>`<div class="in-kb"><b>${x.t}</b><ul>${x.a.map(a=>`<li><a href="#">${a}</a></li>`).join('')}</ul><a class="in-more" href="#">All articles</a></div>`,
- 'hiring-guides':(x)=>`<a class="in-hg" href="#"><span class="in-mono">${x[0].split(/[\s/]+/).map(w=>w[0]).join('').slice(0,2).toUpperCase()}</span><div><b>How to hire a ${x[0]}</b><small>${x[2]} · ${x[1]}</small></div></a>`,
  faqs:(x)=>`<div class="in-faqcat"><b>${esc(x.t)}</b>${x.q.map(([q,a])=>`<div class="faq-item"><div class="faq-question">${esc(q)}<span>+</span></div><div class="faq-answer">${esc(a).replace(/\n/g,'<br>')}</div></div>`).join('')}</div>`
 };
 const flat=v=>Array.isArray(v)?v.map(flat).join(' '):(v&&typeof v==='object')?Object.values(v).map(flat).join(' '):String(v);
@@ -116,10 +104,10 @@ const FEAT={
  whitepapers:(x)=>`<div class="in-feat2"><div class="in-f-vis in-f-cover"><div class="in-bigcover"><span>RapidBrains${x.c?` · ${esc(x.c)}`:''}</span><b>${esc(x.t)}</b><i></i><i></i><i></i><em>${pdfLine(x)}</em></div></div><div class="in-f-bd"><span class="in-flabel">Featured report</span><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p>${x.hl.length?`<ul class="in-ticks">${x.hl.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}${gateBtn(x,'btn')}</div></div>`,
  podcast:(x)=>`<div class="in-feat2 in-feat-pod in-feat-pod--ban"><div class="in-f-vis in-pod-ban">${x.im?`<img class="in-pod-ban-bg" src="${esc(x.im)}" alt="" aria-hidden="true" onerror="rbCoverCopy(this)"><img class="in-pod-ban-img" src="${esc(x.im)}" alt="" onerror="rbCoverCopy(this)">`:''}</div><div class="in-f-bd"><span class="in-flabel">${['Latest episode',minutes(x.len)].filter(Boolean).join(' · ')}</span><h3>Ep. ${x.n}: ${esc(x.t)}</h3><p>${[x.g&&`With ${esc(x.g)}.`,esc(x.d)].filter(Boolean).join(' ')}</p>${x.src?`<div class="in-aud">${playBtn(x,true)}<div class="in-aud-main"><div class="in-aud-bar" data-seek="${esc(x.id)}" role="slider" tabindex="0" aria-label="Seek episode ${x.n}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i><b></b></div><div class="in-aud-time"><span data-cur="${esc(x.id)}">0:00</span><span data-dur="${esc(x.id)}">${esc(x.len)}</span></div></div></div>`:`<div class="in-f-row">${playBtn(x)}</div>`}</div></div>`,
  'video-room':(x)=>{const el=x.src?'button':'div';return `<${el} class="in-feat2 in-feat-vid"${x.src?` type="button" data-video="${esc(x.id)}"`:''}><div class="in-f-vis">${mediaImg(x)}${vidOver(x)}<div class="in-vcap"><span class="in-flabel">${esc(x.c)}</span><h3>${esc(x.t)}</h3></div></div></${el}>`;},
- guides:(x,i)=>`<a class="in-feat2" href="#"><div class="in-f-vis in-f-toc"><span class="in-flabel">Inside this guide</span><ol>${['Why hire remotely','Where to find talent','How to vet skills','Rates and budgets','Contracts and compliance','Onboarding in 24 hours','Managing the team','Checklist'].slice(0,x.ch).map(c=>`<li>${c}</li>`).join('')}</ol></div><div class="in-f-bd"><span class="in-flabel">Featured guide · ${x.ch} chapters</span><h3>${x.t}</h3><p>Everything in one place, from finding and vetting talent to onboarding and paying them. ${x.r} min read, or download the PDF.</p><span class="btn">Start reading</span></div></a>`
+ guides:(x)=>`<a class="in-feat2" href="${esc(x.h)}"><div class="in-f-vis in-f-toc"><span class="in-flabel">Inside this guide</span><ol>${x.chs.map(c=>`<li>${esc(c)}</li>`).join('')}</ol></div><div class="in-f-bd"><span class="in-flabel">Featured guide · ${x.chs.length} chapters</span><h3>${esc(x.t)}</h3><p>${esc(x.d)}${x.r?` ${x.r} min read.`:''}</p><span class="btn">Start reading</span></div></a>`
 };
 const text=(k,x)=>flat(x).toLowerCase();
-const LAYOUT={'case-studies':'in-grid3',blogs:'in-grid3',whitepapers:'in-grid2',podcast:'in-grid2',  'video-room':'in-grid3',newsletters:'in-list',guides:'in-grid3',kb:'in-grid3','hiring-guides':'in-grid3',faqs:'in-grid2'};
+const LAYOUT={'case-studies':'in-grid3',blogs:'in-grid3',whitepapers:'in-grid2',podcast:'in-grid2',  'video-room':'in-grid3',newsletters:'in-list',guides:'in-grid3',kb:'in-grid3',faqs:'in-grid2'};
 let tab='all', q='', blogN=6, F={};
 const qa=(s,r)=>[...r.querySelectorAll(s)];
 const RT=[['q','Quick read','≤ 6 min',r=>r<=6],['m','Medium','7–8 min',r=>r>=7&&r<=8],['l','In-depth','9+ min',r=>r>=9]];
@@ -134,7 +122,7 @@ const dkey=x=>Date.parse(x.dt)||0;
 const uniq=(k,f)=>[...new Set(D[k].map(x=>x[f]))].sort();
 const DAY=864e5, today=()=>{const d=new Date();d.setHours(0,0,0,0);return d;};
 const fmt=d=>d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
-const isDefault=()=>!Object.entries(F).some(([k,v])=>k==='date'||k==='hq'||k==='ep'?!!v:v!=='all');
+const isDefault=()=>!Object.entries(F).some(([k,v])=>k==='date'||k==='ep'?!!v:v!=='all');
 function pass(k,x,skip){for(const [f] of (FILTERS[k]||[])){if(f===skip)continue;const v=F[f];if(!v||v==='all')continue;
   if(f==='ep'){if(!x.ep)return false;continue;}
   if(f==='date'){const t=dkey(x);if(t<v.from||t>v.to+DAY-1)return false;}
@@ -143,7 +131,7 @@ function pass(k,x,skip){for(const [f] of (FILTERS[k]||[])){if(f===skip)continue;
 function match(k,x){return !(q&&!text(k,x).includes(q));}
 function list(k,limit){let a=D[k].filter(x=>match(k,x));
  if(tab===k){a=a.filter(x=>pass(k,x));if(a[0]&&a[0].dt)a=[...a].sort((x,y)=>dkey(y)-dkey(x));
-  if(k==='hiring-guides'){if(F.fam&&F.fam!=='all')a=a.filter(x=>x[2]===F.fam);if(F.hq)a=a.filter(x=>(x[0]+' '+x[2]).toLowerCase().includes(F.hq));}}
+ }
  // Overview: the newest featured post leads the Blogs strip (the Blogs tab gives it the large top card).
  if(k==='blogs'&&tab!==k){const fi=a.findIndex(x=>x.ep);if(fi>0)a=[a[fi],...a.slice(0,fi),...a.slice(fi+1)];}
  const n=a.length;if(limit)a=a.slice(0,limit);return{a,n};}
@@ -157,19 +145,16 @@ function bind(root){
  $$(root+' [data-play]').forEach(b=>b.onclick=()=>play(b));
  $$(root+' [data-nl]').forEach(f=>f.onsubmit=e=>{e.preventDefault();f.innerHTML='<p class="sf-sent">✓ You’re subscribed. The next Talent Brief is on its way.</p>';});
  const m=$('#inMore'); if(m) m.onclick=()=>{blogN+=6;renderRes();};
- $$(root+' [data-clear]').forEach(b=>b.onclick=()=>{resetF();const hs=$('#inHgQ');if(hs)hs.value='';$$('#inFam button').forEach(x=>x.classList.toggle('on',x.dataset.fam==='all'));refresh();});
+ $$(root+' [data-clear]').forEach(b=>b.onclick=()=>{resetF();refresh();});
  $$(root+' [data-unset]').forEach(b=>{const u=e=>{e.stopPropagation();const f=b.dataset.unset;F[f]=f==='date'?null:f==='ep'?false:'all';refresh();};b.onclick=u;b.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();u(e);}};});
 }
-function resetF(){F={hq:''};if(tab==='hiring-guides')F.fam='all';(FILTERS[tab]||[]).forEach(([f])=>F[f]=f==='date'?null:f==='ep'?false:'all');}
+function resetF(){F={};(FILTERS[tab]||[]).forEach(([f])=>F[f]=f==='date'?null:f==='ep'?false:'all');}
 // ---- filter labels/options ----
 function opts(f){const k=tab;
  if(f==='rt') return RT.map(o=>[o[0],o[1],o[2],D[k].filter(x=>match(k,x)&&pass(k,x,f)&&o[3](x.r)).length]);
  return uniq(k,f).map(v=>[v,v,'',D[k].filter(x=>match(k,x)&&pass(k,x,f)&&x[f]===v).length]);}
 function valLabel(f){const v=F[f];if(!v||v==='all')return '';if(f==='ep')return 'Featured';if(f==='date')return v.label;if(f==='rt')return RT.find(o=>o[0]===v)[1];return v;}
 function toolbar(k){
- if(k==='hiring-guides'){
-  const fams=['all','Engineering','Data & AI','Cloud & QA','Design & leadership'];
-  return `<div class="in-bar in-bar--hg" id="inBar"><label class="in-hgsearch"><span aria-hidden="true">⌕</span><input id="inHgQ" type="search" placeholder="Search a role, e.g. React, DevOps, data" aria-label="Search hiring guides"></label><div class="in-fam" id="inFam" role="group" aria-label="Role family">${fams.map(f=>`<button type="button" data-fam="${f}" class="${f==='all'?'on':''}">${f==='all'?'All roles':f}</button>`).join('')}</div><span class="in-res-n" id="inResN"></span></div>`;}
  if(!FILTERS[k]) return '';
  return `<div class="in-fbar" id="inBar"><div class="in-fbtns">${FILTERS[k].map(([f,l])=>f==='ep'?`<button type="button" class="in-tog" data-tog="${f}" aria-pressed="false">${svg(FICON[f])}<span>${l}</span><em></em></button>`:`<div class="in-dd" data-dd="${f}"><button type="button" class="in-ddb" aria-haspopup="true" aria-expanded="false">${svg(FICON[f])}<span class="in-ddl">${l}</span><b class="in-ddv"></b><i class="in-car"></i></button><span class="in-ddx" role="button" tabindex="0" aria-label="Clear ${l} filter" data-unset="${f}">×</span><div class="in-popv" role="dialog" aria-label="${l}"></div></div>`).join('')}</div><span class="in-res-n" id="inResN"></span></div>`;
 }
@@ -221,13 +206,13 @@ function renderRes(){
   const b=$('#inRetry');if(b)b.onclick=()=>loadLive(tab);
   $$('#inResN,#inCount').forEach(x=>x.innerHTML='');return;}
  let {a,n}=list(tab); let f='';
- // The top card: for blogs the newest featured post (shown even when it is the only post), else the newest item.
- if(FEAT[tab]&&!q&&isDefault()){const fi=tab==='blogs'?a.findIndex(x=>x.ep):-1,top=fi>=0?fi:(a.length>1?0:-1);
+ // The top card: for blogs the newest featured post (shown even when it is the only post), for guides one with chapters, else the newest item.
+ if(FEAT[tab]&&!q&&isDefault()){const fi=tab==='blogs'?a.findIndex(x=>x.ep):tab==='guides'?a.findIndex(x=>x.chs.length):-1,top=fi>=0?fi:(a.length>1&&tab!=='guides'?0:-1);
   if(top>=0){f=FEAT[tab](a[top],D[tab].indexOf(a[top]));a=a.filter((_,j)=>j!==top);}}
  const more=tab==='blogs'&&a.length>blogN; if(tab==='blogs') a=a.slice(0,blogN);
  let h=f;
   if(f&&a.length) h+=`<div class="in-more-h">More ${META[tab][0].toLowerCase()}</div>`;
- h+=a.length||f?grid(tab,a):(tab==='hiring-guides'?`<div class="in-empty"><b>No guide for “${F.hq||F.fam}” yet.</b><p>Tell us the role and we’ll send you skills, interview questions and rates within a day.</p><a class="btn" href="#callback">Ask for this role</a></div>`:`<div class="in-empty"><b>Nothing matches these filters.</b><p>Try another option, or clear the filters.</p><button class="in-viewall" type="button" data-clear>Clear filters</button></div>`);
+ h+=a.length||f?grid(tab,a):`<div class="in-empty"><b>Nothing matches these filters.</b><p>Try another option, or clear the filters.</p><button class="in-viewall" type="button" data-clear>Clear filters</button></div>`;
  if(more) h+=`<div class="in-loadmore"><button class="in-viewall" type="button" id="inMore">Load more</button></div>`;
  r.innerHTML=h;
  const rn=$('#inResN'); if(rn) rn.innerHTML=isDefault()?`${n} ${n===1?'item':'items'}`:`Showing ${n} of ${D[tab].length}`+(true?' <button type="button" class="in-clr" data-clear>Clear</button>':'');
@@ -238,22 +223,20 @@ function render(){
  const out=$('#inPanel'); let h='';
  if(tab==='all'){
   const keys=TABS.slice(1).map(t=>t[0]); let any=0;
-  keys.forEach(k=>{const lim={'case-studies':3,blogs:3,whitepapers:2,podcast:2,'video-room':3,newsletters:3,guides:3,kb:3,'hiring-guides':6,faqs:2}[k];const {a,n}=list(k,lim);if(!a.length)return;any++;
+  keys.forEach(k=>{const lim={'case-studies':3,blogs:3,whitepapers:2,podcast:2,'video-room':3,newsletters:3,guides:3,kb:3,faqs:2}[k];const {a,n}=list(k,lim);if(!a.length)return;any++;
    h+=`<section class="in-sec" id="ins-${k}" data-sec="${k}"><div class="in-sec-h"><div><h2>${META[k][0]}</h2><p>${META[k][1]}</p></div><button class="in-viewall" type="button" data-go="${k}">View all ${n>a.length?n:''}</button></div>${grid(k,a)}</section>`;
    if(k==='podcast') h+=nl();});
   if(!any) h=`<div class="in-empty"><b>No results for “${q}”.</b><p>Try another word, or pick a type on the left.</p></div>`;
   out.innerHTML=h; bind('#inPanel'); return;
  }
- const hasBar=FILTERS[tab]||tab==='hiring-guides';
+ const hasBar=FILTERS[tab];
  h+=`<div class="in-sec-h in-sec-h--tab"><div><h2>${META[tab][0]}</h2><p>${META[tab][1]}</p></div>${hasBar?'':`<span class="in-count" id="inCount"></span>`}</div>`;
  if(tab==='newsletters') h+=nl()+`<div class="in-more-h">Past issues</div>`;
  if(tab==='kb') h+=`<div class="in-kb-top"><div><b>Popular right now</b><div class="in-pop">${['How billing works','NDA and IP assignment','Replacing a hire','Benefits by country','Using Lens AI search'].map(x=>`<a href="#">${x}</a>`).join('')}</div></div><a class="hod-link" href="#callback">Contact support</a></div>`;
  h+=toolbar(tab)+'<div id="inRes"></div>';
- if(tab==='hiring-guides') h+=`<p class="in-hg-note">Each guide covers must-have skills, interview questions, rates by region and a job description template.</p>`;
+ if(tab==='guides') h+=`<p class="in-hg-note"><a class="hod-link" href="${window.rbUrl('RapidBrains Guides.html')}">All guides and categories</a></p>`;
  out.innerHTML=h;
  $$('.in-dd').forEach(d=>d.querySelector('.in-ddb').onclick=e=>{e.stopPropagation();openPop(d);});$$('.in-tog').forEach(b=>b.onclick=()=>{F[b.dataset.tog]=!F[b.dataset.tog];refresh();});paintBar();
- const hq=$('#inHgQ'); if(hq) hq.oninput=()=>{F.hq=hq.value.trim().toLowerCase();renderRes();};
- $$('#inFam button').forEach(b=>b.onclick=()=>{F.fam=b.dataset.fam;$$('#inFam button').forEach(x=>x.classList.toggle('on',x===b));renderRes();});
  renderRes(); bind('#inPanel');
 }
 function hind(){const i=$('#inHInd'),b=$('.in-side-nav button.on');if(!i||!b)return;i.style.width=b.offsetWidth+'px';i.style.transform=`translateX(${b.offsetLeft}px)`;}
@@ -347,7 +330,7 @@ window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(D[k]
  addEventListener('scroll',()=>requestAnimationFrame(spy),{passive:true});addEventListener('resize',spy);
  setTimeout(spy,60);
 })();
-const h0=window.__rbHash||location.hash.slice(1); if(D[h0]){const m=document.querySelector('main');if(m)m.classList.add('in-direct');} go(D[h0]?h0:'all',false);
+const h0=(window.__rbHash||location.hash.slice(1)).replace('hiring-guides','guides'); if(D[h0]){const m=document.querySelector('main');if(m)m.classList.add('in-direct');} go(D[h0]?h0:'all',false);
 function showLive(k){
  $$('.in-side-nav button').forEach(b=>{const t=b.dataset.tab;if(t==='all'||t===k)b.querySelector('em').textContent=t==='all'?total():D[t].length;});
  hind();

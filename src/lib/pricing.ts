@@ -1,8 +1,6 @@
 import "server-only";
-import { cache } from "react";
 import savedCopy from "@/content/pricing.json";
-import { API_BASE_URL } from "@/lib/api";
-import { getJson } from "@/lib/server-json";
+import { crmContent } from "@/lib/crm-content";
 
 /** The sections of the pricing page, as edited in the CRM (RapidBrains, Pricing). */
 export type PricingPage = typeof savedCopy;
@@ -11,35 +9,14 @@ export type RichTokens = Record<string, { text: string; attributes: Record<strin
 
 export const PLAN_KEYS: PlanKey[] = ["contract", "teams", "permanent", "eor"];
 
-/** The last content the CRM sent. On globalThis because pages and API routes do not share modules. */
-const memory = globalThis as { rbPricingPage?: PricingPage };
-
-/** Reads the content from the CRM and remembers it. */
-export async function loadPricingPage(): Promise<PricingPage> {
-  if (!API_BASE_URL) throw new Error("NEXT_PUBLIC_API_BASE_URL is not set.");
-  const url = `${API_BASE_URL}/api/v1/public/rapidbrains/pages/pricing`;
-  const sections = await getJson(url, { name: "Pricing API", timeoutMs: 10_000 });
-  memory.rbPricingPage = { ...savedCopy, ...(sections as Partial<PricingPage>) };
-  return memory.rbPricingPage;
-}
-
-/**
- * When the CRM does not answer, the page is built from the last content it sent. Without any, a build
- * and `next dev` use the copy in src/content; a running site throws instead, which keeps the page it
- * already has: the copy may hold old prices.
- */
-export const getPricingPage = cache(async (): Promise<PricingPage> => {
-  try {
-    return await loadPricingPage();
-  } catch (error) {
-    if (memory.rbPricingPage) return memory.rbPricingPage;
-    const running =
-      process.env.NODE_ENV === "production" && process.env.NEXT_PHASE !== "phase-production-build";
-    if (running) throw error;
-    console.warn(`Pricing page: using src/content/pricing.json. ${error}`);
-    return savedCopy;
-  }
+const content = crmContent<PricingPage>({
+  name: "Pricing page",
+  path: "/public/rapidbrains/pages/pricing",
+  savedCopy,
+  merge: (sections) => ({ ...savedCopy, ...(sections as Partial<PricingPage>) }),
 });
+export const loadPricingPage = content.load;
+export const getPricingPage = content.get;
 
 export const dollars = (amount: number) => `$${Math.round(amount).toLocaleString("en-US")}`;
 
