@@ -6,16 +6,18 @@ const PH=['1500648767791-00dcc994a43e','1573496359142-b8d87734a5a2','15070032111
 const img=(i,w,h)=>`<img src="${U(IMG[i%IMG.length],w,h)}" alt="" loading="lazy" onerror="this.remove()">`;
 const ph=i=>`<img src="${U(PH[i%PH.length],160,160)}" alt="" loading="lazy" onerror="this.remove()">`;
 
+// ---- case studies and FAQs come from the CRM; their text is escaped wherever it is put in HTML ----
+const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const caseHref=x=>window.rbUrl('RapidBrains Case Study.html')+'#'+encodeURIComponent(x.slug);
+const caseImg=x=>x.im?`<img src="${esc(x.im)}" alt="${esc(x.alt)}" loading="lazy" onerror="rbImageCopy(this)">`:'';
+const caseDate=iso=>iso?new Date(iso+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'';
+const LIVE={
+ 'case-studies':{name:'case studies',soon:'New client stories will appear here.',load:()=>window.rbCaseStudies().then(rows=>rows.filter(c=>c.on_insights).map(c=>({slug:c.slug,dt:caseDate(c.published_on),t:c.card_title,ind:c.industry,tp:c.topic,d:c.summary,m:c.metrics.map(m=>[m.value,m.label]),im:window.rbCaseStudyImage(c.image_url),alt:c.image_alt})))},
+ faqs:{name:'FAQs',soon:'Answers to common questions will appear here.',load:()=>window.rbFaqs().then(rows=>rows.map(c=>({t:c.category,q:c.items.map(i=>[i.question,i.answer])})))}
+};
 // ---- sample content (placeholders for preview) ----
 const D={
- 'case-studies':[
-  {dt:'Nov 20, 2026',t:'Enterprise SSO shipped in one quarter',ind:'SaaS',tp:'Remote teams',m:[['5','engineers'],['3','deals unblocked']],d:'A backend squad and security engineer delivered SAML and SCIM for a B2B platform.'},
-  {dt:'Oct 28, 2026',t:'From 3 to 12 engineers after a Series A',ind:'Fintech',tp:'Hiring',m:[['12','engineers'],['2×','release speed']],d:'A managed team with its own lead scaled the product without a recruiting cycle.'},
-  {dt:'Oct 9, 2026',t:'AI copilot from prototype to production',ind:'Analytics',tp:'AI talent',m:[['10 wks','to launch'],['−68%','vs local cost']],d:'AI and MLOps engineers added evaluation and per-tenant cost limits.'},
-  {dt:'Sep 16, 2026',t:'Clinical data platform, HIPAA-ready',ind:'Healthcare',tp:'EOR & compliance',m:[['24 h','first engineer'],['0','audit findings']],d:'Data engineers worked inside the client’s compliance controls from day one.'},
-  {dt:'Aug 22, 2026',t:'Employing 40 engineers in 6 countries',ind:'Automotive',tp:'EOR & compliance',m:[['6','countries'],['0','entities set up']],d:'EOR and payroll handled across Europe and Asia with one invoice.'},
-  {dt:'Jul 30, 2026',t:'Permanent CTO hire in 5 weeks',ind:'Biotech',tp:'Hiring',m:[['5 wks','to offer'],['3','finalists']],d:'A shortlist of vetted engineering leaders for a Series B biotech.'}
- ],
+ 'case-studies':[], // loaded from the API, see LIVE
  blogs:[
   {ep:1,pop:1,t:'Scaling Without the Hiring Bottleneck: When a Dedicated Team Makes Sense',c:'Dedicated teams',a:'Treasa Antony Thoppil',dt:'Dec 10, 2026',r:7,d:'When a dedicated development team helps you scale engineering output and avoid long hiring delays.',h:window.rbUrl('RapidBrains Blog Scaling Without the Hiring Bottleneck.html'),im:'https://api.grow.haassh.com/storage/blog/10_Dec_RB_Blog_f29ad699.webp'},
   {t:'Offshore Team Management Best Practices: How Engineering Leaders Scale Without Friction',c:'Remote teams',a:'Treasa Antony Thoppil',dt:'Dec 7, 2026',r:7,d:'Async work, 30-60-90 day onboarding, Agile inclusion and IP protection for offshore teams.',h:window.rbUrl('RapidBrains Blog Offshore Team Management Best Practices.html'),im:'https://api.grow.haassh.com/storage/blog/09_Dec_RB_Blog_2ffefef6.webp'},
@@ -82,12 +84,7 @@ const D={
  'hiring-guides':[
   ['React developer','$18–32/hr','Engineering'],['Python developer','$16–30/hr','Engineering'],['Node.js developer','$17–31/hr','Engineering'],['AI / ML engineer','$25–50/hr','Data & AI'],['DevOps engineer','$20–38/hr','Cloud & QA'],['Data engineer','$19–36/hr','Data & AI'],['Mobile developer','$17–33/hr','Engineering'],['QA engineer','$12–25/hr','Cloud & QA'],['Full-stack developer','$17–33/hr','Engineering'],['Java developer','$18–34/hr','Engineering'],['Product designer','$15–32/hr','Design & leadership'],['Engineering manager','$30–54/hr','Design & leadership'],['Go developer','$19–35/hr','Engineering'],['Cloud architect','$28–50/hr','Cloud & QA'],['Data scientist','$22–42/hr','Data & AI'],['Security engineer','$24–47/hr','Cloud & QA']
  ],
- faqs:[
-  {t:'Hiring',q:[['How fast can I hire?','Talent is matched, interviewed and onboarded within 24 hours of your brief. [confirm]'],['How are candidates vetted?','A 5-stage process: profile review, skills test, technical interview, soft skills and background checks.'],['What if a hire isn’t the right fit?','We replace them at no extra cost. [confirm terms]']]},
-  {t:'Pricing & billing',q:[['How is pricing calculated?','An hourly or monthly rate per person, all-inclusive, with no hiring fee.'],['Is there a minimum commitment?','Engagements start from 20 hours a week, billed monthly. [confirm]']]},
-  {t:'Contracts & IP',q:[['Who owns the work?','You do. NDA and IP assignment apply from day one.'],['Can I hire someone permanently?','Yes, on your payroll or through Employ Globally.']]},
-  {t:'Employ Globally',q:[['What is an Employer of Record?','We legally employ your team member in their country and handle payroll, tax and benefits for you.'],['How many countries do you cover?','85+ countries. [confirm]']]}
- ]
+ faqs:[] // loaded from the API too
 };
 const IC={
  all:'<path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/>',
@@ -122,7 +119,7 @@ const META={
 
 // ---- card renderers ----
 const R={
- 'case-studies':(x,i)=>window.rbUrl(`<a class="in-card in-case" href="RapidBrains Case Study.html${{saas:'#saas',fintech:'#fintech',automotive:'#automotive',logistics:'#logistics',pharma:'#pharma',pharmaceuticals:'#pharma',biotech:'#pharma',healthcare:'#pharma'}[String(x.ind).toLowerCase()]||''}"><div class="in-img">${img(i,800,460)}<span class="in-badge">${x.ind}</span></div><div class="in-bd"><small class="in-kicker">${x.tp} · ${x.dt.replace(/ \d+,/,"")}</small><h3>${x.t}</h3><p>${x.d}</p><dl>${x.m.map(([v,l])=>`<div><dt>${l}</dt><dd>${v}</dd></div>`).join('')}</dl><span class="in-more">Read case study</span></div></a>`),
+ 'case-studies':(x)=>`<a class="in-card in-case" href="${caseHref(x)}"><div class="in-img">${caseImg(x)}<span class="in-badge">${esc(x.ind)}</span></div><div class="in-bd"><small class="in-kicker">${esc(x.tp)} · ${x.dt.replace(/ \d+,/,"")}</small><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><dl>${x.m.map(([v,l])=>`<div><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><span class="in-more">Read case study</span></div></a>`,
  blogs:(x,i)=>`<a class="in-card in-blog" href="${x.h||'#'}"><div class="in-img">${x.im?`<img src="${x.im}" alt="" loading="lazy" onerror="this.remove()">`:img(i+3,800,460)}${x.ep?`<span class="in-badge in-badge--ep">Editor’s pick</span>`:''}${x.pop&&x.pop<=3?`<span class="in-badge in-badge--pop">★ Popular</span>`:''}</div><div class="in-bd"><small class="in-kicker">${x.c} · ${x.r} min read</small><h3>${x.t}</h3><p>${x.d}</p><div class="in-auth"><span class="in-logo">R</span><div><b>${x.a}</b><small>${x.dt}</small></div></div></div></a>`,
  whitepapers:(x,i)=>`<div class="in-card in-wp"><div class="in-cover in-cover--${i%4}"><span>RapidBrains</span><i></i><i></i><i></i><em>${x.p} pages · PDF</em></div><div class="in-bd"><small class="in-kicker">${x.c}</small><h3>${x.t}</h3><p>${x.d}</p><button class="btn in-dl" type="button" data-gate="${x.t}">Download free</button></div></div>`,
  podcast:(x,i)=>`<div class="in-card in-pod"><span class="in-pod-ph">${ph(i)}</span><div class="in-bd"><small class="in-kicker">Episode ${x.n} · ${x.len}</small><h3>${x.t}</h3><p>${x.g}</p></div><button class="in-play" type="button" aria-label="Play episode ${x.n}" data-play="${x.n}|${x.t}|${x.len}"><i></i></button></div>`,
@@ -131,11 +128,11 @@ const R={
  guides:(x,i)=>`<a class="in-card in-guide" href="#"><span class="in-num">${String(i+1).padStart(2,'0')}</span><small class="in-kicker">${x.c}</small><h3>${x.t}</h3><div class="in-gmeta"><span>${x.ch} chapters</span><span>${x.r} min read</span></div><span class="in-more">Read guide</span></a>`,
  kb:(x)=>`<div class="in-kb"><b>${x.t}</b><ul>${x.a.map(a=>`<li><a href="#">${a}</a></li>`).join('')}</ul><a class="in-more" href="#">All articles</a></div>`,
  'hiring-guides':(x)=>`<a class="in-hg" href="#"><span class="in-mono">${x[0].split(/[\s/]+/).map(w=>w[0]).join('').slice(0,2).toUpperCase()}</span><div><b>How to hire a ${x[0]}</b><small>${x[2]} · ${x[1]}</small></div></a>`,
- faqs:(x)=>`<div class="in-faqcat"><b>${x.t}</b>${x.q.map(([q,a])=>`<div class="faq-item"><div class="faq-question">${q}<span>+</span></div><div class="faq-answer">${a}</div></div>`).join('')}</div>`
+ faqs:(x)=>`<div class="in-faqcat"><b>${esc(x.t)}</b>${x.q.map(([q,a])=>`<div class="faq-item"><div class="faq-question">${esc(q)}<span>+</span></div><div class="faq-answer">${esc(a).replace(/\n/g,'<br>')}</div></div>`).join('')}</div>`
 };
 const flat=v=>Array.isArray(v)?v.map(flat).join(' '):(v&&typeof v==='object')?Object.values(v).map(flat).join(' '):String(v);
 const FEAT={
- 'case-studies':(x,i)=>window.rbUrl(`<a class="in-feat2" href="RapidBrains Case Study.html${{saas:'#saas',fintech:'#fintech',automotive:'#automotive',logistics:'#logistics',pharma:'#pharma',pharmaceuticals:'#pharma',biotech:'#pharma',healthcare:'#pharma'}[String(x.ind).toLowerCase()]||''}"><div class="in-f-vis">${img(i,900,600)}<span class="in-badge">${x.ind}</span></div><div class="in-f-bd"><span class="in-flabel">Featured case study</span><h3>${x.t}</h3><p>${x.d}</p><dl class="in-fm">${x.m.map(([v,l])=>`<div><dd>${v}</dd><dt>${l}</dt></div>`).join('')}</dl><span class="btn">Read case study</span></div></a>`),
+ 'case-studies':(x)=>`<a class="in-feat2" href="${caseHref(x)}"><div class="in-f-vis">${caseImg(x)}<span class="in-badge">${esc(x.ind)}</span></div><div class="in-f-bd"><span class="in-flabel">Featured case study</span><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><dl class="in-fm">${x.m.map(([v,l])=>`<div><dd>${esc(v)}</dd><dt>${esc(l)}</dt></div>`).join('')}</dl><span class="btn">Read case study</span></div></a>`,
  blogs:(x,i)=>`<a class="in-feat2" href="${x.h||'#'}"><div class="in-f-vis">${x.im?`<img src="${x.im}" alt="" loading="lazy" onerror="this.remove()">`:img(i+3,900,600)}</div><div class="in-f-bd"><span class="in-flabel">Featured article · ${x.c}</span><h3>${x.t}</h3><p>${x.d}</p><div class="in-auth"><span class="in-logo">R</span><div><b>${x.a}</b><small>${x.dt} · ${x.r} min read</small></div></div><span class="btn">Read article</span></div></a>`,
  whitepapers:(x,i)=>`<div class="in-feat2"><div class="in-f-vis in-f-cover"><div class="in-bigcover"><span>RapidBrains · ${x.c}</span><b>${x.t}</b><i></i><i></i><i></i><em>${x.p} pages · PDF</em></div></div><div class="in-f-bd"><span class="in-flabel">Featured report</span><h3>${x.t}</h3><p>${x.d}</p><ul class="in-ticks"><li>Hourly rates for 40 roles in 85+ countries</li><li>Time-to-hire benchmarks by region</li><li>Where AI talent is growing fastest</li></ul><button class="btn" type="button" data-gate="${x.t}">Download free</button></div></div>`,
  podcast:(x,i)=>POD_MEDIA[x.n]?`<div class="in-feat2 in-feat-pod in-feat-pod--ban"><div class="in-f-vis in-pod-ban"><img class="in-pod-ban-bg" src="${POD_MEDIA[x.n].img}" alt="" aria-hidden="true"><img class="in-pod-ban-img" src="${POD_MEDIA[x.n].img}" alt="Ep. ${x.n}: ${x.t}"></div><div class="in-f-bd"><span class="in-flabel">Latest episode · ${x.len}</span><h3>Ep. ${x.n}: ${x.t}</h3><p>With ${x.g}. What to hire first, what to outsource and how to keep the bar high as you grow.</p><div class="in-aud"><button class="in-play in-play--lg" type="button" aria-label="Play episode ${x.n}" data-play="${x.n}|${x.t}|${x.len}"><i></i></button><div class="in-aud-main"><div class="in-aud-bar" data-seek="${x.n}" role="slider" tabindex="0" aria-label="Seek episode ${x.n}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i><b></b></div><div class="in-aud-time"><span data-cur="${x.n}">0:00</span><span data-dur="${x.n}">${POD_MEDIA[x.n].dur}</span></div></div></div><span class="in-avail">Also on Spotify · Apple Podcasts · YouTube</span></div></div>`:`<div class="in-feat2 in-feat-pod"><div class="in-f-vis in-f-pod"><span class="in-pod-big">${ph(i)}</span><div class="in-wave">${Array.from({length:28},(_,k)=>`<i style="height:${18+Math.round(Math.abs(Math.sin(k*1.7))*42)}%"></i>`).join('')}</div></div><div class="in-f-bd"><span class="in-flabel">Latest episode · ${x.len}</span><h3>Ep. ${x.n}: ${x.t}</h3><p>With ${x.g}. What to hire first, what to outsource and how to keep the bar high as you grow.</p><div class="in-f-row"><button class="in-play in-play--lg" type="button" aria-label="Play episode ${x.n}" data-play="${x.n}|${x.t}|${x.len}"><i></i></button><span class="in-avail">Also on Spotify · Apple Podcasts · YouTube</span></div></div></div>`,
@@ -199,7 +196,7 @@ function paintBar(){
  $$('.in-tog').forEach(b=>{const on=!!F[b.dataset.tog];b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);b.querySelector('em').textContent=D[tab].filter(x=>match(tab,x)&&pass(tab,x,'ep')&&x.ep).length;});
  $$('.in-dd').forEach(d=>{const f=d.dataset.dd,v=valLabel(f);d.classList.toggle('set',!!v);d.querySelector('.in-ddv').textContent=v;});
  const ch=$('#inChips'); if(ch){const set=(FILTERS[tab]||[]).filter(([f])=>valLabel(f));
-  ch.innerHTML=set.length?set.map(([f,l])=>`<span class="in-chip">${l}: <b>${valLabel(f)}</b><button type="button" data-unset="${f}" aria-label="Remove ${l} filter">×</button></span>`).join('')+(set.length>1?`<button type="button" class="in-clr" data-clear>Clear all</button>`:''):'';}
+  ch.innerHTML=set.length?set.map(([f,l])=>`<span class="in-chip">${l}: <b>${esc(valLabel(f))}</b><button type="button" data-unset="${f}" aria-label="Remove ${l} filter">×</button></span>`).join('')+(set.length>1?`<button type="button" class="in-clr" data-clear>Clear all</button>`:''):'';}
 }
 function refresh(){closePops();paintBar();renderRes();}
 // ---- popovers ----
@@ -208,11 +205,11 @@ function openPop(d){const f=d.dataset.dd,p=d.querySelector('.in-popv');const was
  d.classList.add('open');d.querySelector('.in-ddb').setAttribute('aria-expanded','true');
  if(f==='date'){cal.init();drawCal(p);return;}
  const o=opts(f),cur=F[f]||'all',tot=D[tab].filter(x=>match(tab,x)&&pass(tab,x,f)).length;
- p.innerHTML=`<div class="in-opts">${[['all','All','',tot],...o].map(([v,l,s,n])=>`<button type="button" class="in-opt${v===cur?' on':''}${n===0&&v!=='all'?' dim':''}" data-v="${v}"><i class="in-chk"></i><span>${l}${s?` <small>${s}</small>`:''}</span><em>${n}</em></button>`).join('')}</div>`;
+ p.innerHTML=`<div class="in-opts">${[['all','All','',tot],...o].map(([v,l,s,n])=>`<button type="button" class="in-opt${v===cur?' on':''}${n===0&&v!=='all'?' dim':''}" data-v="${esc(v)}"><i class="in-chk"></i><span>${esc(l)}${s?` <small>${s}</small>`:''}</span><em>${n}</em></button>`).join('')}</div>`;
  qa('.in-opt',p).forEach(b=>b.onclick=()=>{F[f]=b.dataset.v;refresh();});
  const first=p.querySelector('.in-opt.on')||p.querySelector('.in-opt');first&&first.focus();}
 // ---- calendar ----
-const cal={y:0,m:0,s:null,e:null,init(){const v=F.date;const base=v?new Date(v.to):new Date(Math.max(...D[tab].map(dkey)));this.y=base.getFullYear();this.m=base.getMonth();this.s=v?v.from:null;this.e=v?v.to:null;}};
+const cal={y:0,m:0,s:null,e:null,init(){const v=F.date;const base=v?new Date(v.to):new Date(Math.max(...D[tab].map(dkey))||Date.now());this.y=base.getFullYear();this.m=base.getMonth();this.s=v?v.from:null;this.e=v?v.to:null;}};
 function drawCal(p){
  const has=new Set(D[tab].filter(x=>match(tab,x)&&pass(tab,x,'date')).map(x=>{const d=new Date(dkey(x));d.setHours(0,0,0,0);return +d;}));
  const first=new Date(cal.y,cal.m,1),start=(first.getDay()+6)%7,days=new Date(cal.y,cal.m+1,0).getDate();
@@ -238,6 +235,10 @@ document.addEventListener('click',e=>{if(!e.target.closest('.in-dd'))closePops()
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePops();});
 function renderRes(){
  const r=$('#inRes'); if(!r) return;
+ if(LIVE[tab]&&!D[tab].length){const L=LIVE[tab];
+  r.innerHTML=L.state==='loading'?`<div class="in-empty" role="status"><p>Loading ${L.name}…</p></div>`:L.state==='error'?`<div class="in-empty" role="alert"><b>We couldn’t load the ${L.name}.</b><p>Please check your connection and try again.</p><button class="in-viewall" type="button" id="inRetry">Try again</button></div>`:`<div class="in-empty"><b>No ${L.name} yet.</b><p>${L.soon}</p></div>`;
+  const b=$('#inRetry');if(b)b.onclick=()=>loadLive(tab);
+  $$('#inResN,#inCount').forEach(x=>x.innerHTML='');return;}
  let {a,n}=list(tab); let f='';
  if(FEAT[tab]&&a.length>1&&!q&&isDefault()){f=FEAT[tab](a[0],D[tab].indexOf(a[0]));a=a.slice(1);}
  const more=tab==='blogs'&&a.length>blogN; if(tab==='blogs') a=a.slice(0,blogN);
@@ -325,8 +326,8 @@ new MutationObserver(ms=>{if(!au)return;if(ms.some(m=>[...m.addedNodes].some(n=>
 
 // ---- wire up ----
 window.addEventListener('resize',hind);
-const total=Object.values(D).reduce((a,v)=>a+v.length,0);
-$('#inSide').insertAdjacentHTML('beforeend',TABS.map(([k,l])=>`<button type="button" role="tab" data-tab="${k}" aria-selected="false">${ico(k)}<span>${l}</span><em>${k==='all'?total:D[k].length}</em></button>`).join(''));
+const total=()=>Object.values(D).reduce((a,v)=>a+v.length,0);
+$('#inSide').insertAdjacentHTML('beforeend',TABS.map(([k,l])=>`<button type="button" role="tab" data-tab="${k}" aria-selected="false">${ico(k)}<span>${l}</span><em>${k==='all'?total():D[k].length}</em></button>`).join(''));
 
 $$('.in-side-nav button').forEach(b=>b.onclick=()=>go(b.dataset.tab,true));
 $$('.in-side-nl').forEach(f=>f.onsubmit=e=>{e.preventDefault();f.innerHTML='<p class="sf-sent">✓ Subscribed.</p>';});
@@ -369,6 +370,16 @@ window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(D[k]
  setTimeout(spy,60);
 })();
 const h0=window.__rbHash||location.hash.slice(1); if(D[h0]){const m=document.querySelector('main');if(m)m.classList.add('in-direct');} go(D[h0]?h0:'all',false);
+function showLive(k){
+ $$('.in-side-nav button').forEach(b=>{const t=b.dataset.tab;if(t==='all'||t===k)b.querySelector('em').textContent=t==='all'?total():D[t].length;});
+ hind();
+ if(tab==='all'||tab===k)render();
+}
+function loadLive(k){
+ LIVE[k].state='loading';if(tab===k)renderRes();
+ LIVE[k].load().then(rows=>{D[k]=rows;LIVE[k].state='ready';}).catch(e=>{console.error(e);LIVE[k].state='error';}).then(()=>showLive(k));
+}
+Object.keys(LIVE).forEach(loadLive);
 })();
 
 

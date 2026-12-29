@@ -2,6 +2,13 @@
 
 import { useEffect } from "react";
 import { PAGE_ROUTES, SCRIPT_ASSETS } from "@/constants/routes";
+import {
+  caseStudyImage,
+  fetchCaseStudies,
+  showImageCopy,
+  type CaseStudyCard,
+} from "@/lib/case-studies";
+import { fetchFaqs, type FaqCategory } from "@/lib/faqs";
 import { BASE_PATH } from "@/lib/paths";
 
 declare global {
@@ -9,6 +16,10 @@ declare global {
     rbReady: (callback: () => void) => void;
     rbUrl: (value: string) => string;
     rbGo: (url: string) => void;
+    rbCaseStudies: () => Promise<CaseStudyCard[]>;
+    rbFaqs: () => Promise<FaqCategory[]>;
+    rbCaseStudyImage: (url: string) => string;
+    rbImageCopy: (image: HTMLImageElement) => void;
     rbScriptsStarted?: boolean;
   }
 }
@@ -74,6 +85,10 @@ export default function PageScripts({ scripts }: { scripts: string[] }) {
     window.rbReady = (callback) => void queue.push(callback);
     window.rbUrl = rbUrl;
     window.rbGo = (url) => window.location.assign(rbUrl(url));
+    window.rbCaseStudies = fetchCaseStudies;
+    window.rbFaqs = fetchFaqs;
+    window.rbCaseStudyImage = caseStudyImage;
+    window.rbImageCopy = showImageCopy;
     bindInlineHandlers();
     // On window, so it runs after every handler on the form or document.
     window.addEventListener("submit", preventUnhandledSubmit);

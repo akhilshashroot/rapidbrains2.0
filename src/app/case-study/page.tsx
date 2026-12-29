@@ -15,23 +15,20 @@ import type { Metadata } from "next";
 import SiteFonts from "@/components/common/site-fonts";
 import PageScripts from "@/components/common/page-scripts";
 import SiteHeader from "@/components/layout/site-header";
-import HowAGermanPharmaceuticalLeaderScaledSection from "@/components/sections/case-study/how-a-german-pharmaceutical-leader-scaled";
-import SectionBlockSection from "@/components/sections/case-study/section-block";
-import FromExperimentalAiToEnterpriseScaleSection from "@/components/sections/case-study/from-experimental-ai-to-enterprise-scale";
-import RelatedStoriesSection from "@/components/sections/case-study/related-stories";
+import CaseStudyView from "@/components/sections/case-study/case-study-view";
 import CallbackSection from "@/components/common/callback";
 import SiteFooter from "@/components/layout/site-footer";
 
 export const metadata: Metadata = {
   "title": {
-    "absolute": "Case Study: How a German pharmaceutical leader scaled production AI, data and MLOps engineering | RapidBrains"
+    "absolute": "Case Studies | RapidBrains"
   },
   "description": "See how companies scale engineering, AI and data teams with RapidBrains.",
   "alternates": {
     "canonical": "/case-study/"
   },
   "openGraph": {
-    "title": "Case Study: How a German pharmaceutical leader scaled production AI, data and MLOps engineering | RapidBrains",
+    "title": "Case Studies | RapidBrains",
     "description": "See how companies scale engineering, AI and data teams with RapidBrains.",
     "type": "article",
     "url": "/case-study/",
@@ -40,7 +37,7 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Case Study: How a German pharmaceutical leader scaled production AI, data and MLOps engineering | RapidBrains",
+    "title": "Case Studies | RapidBrains",
     "description": "See how companies scale engineering, AI and data teams with RapidBrains."
   }
 };
@@ -52,10 +49,7 @@ export default function CaseStudyPage() {
       <div className="page">
         <SiteHeader />
         <main id="cs">
-          <HowAGermanPharmaceuticalLeaderScaledSection />
-          <SectionBlockSection />
-          <FromExperimentalAiToEnterpriseScaleSection />
-          <RelatedStoriesSection />
+          <CaseStudyView />
         </main>
         <template />
         <CallbackSection />
@@ -64,7 +58,7 @@ export default function CaseStudyPage() {
       <div className="toast" id="toast">
         Thanks — your request has been noted in this demo.
       </div>
-      <PageScripts scripts={["/js/0f0050b4.js", "/js/f3872817.js", "/js/0225c0fd.js", "/js/27223ab1.js", "/js/c9271cb2.js"]} />
+      <PageScripts scripts={["/js/0f0050b4.js", "/js/0225c0fd.js", "/js/27223ab1.js", "/js/c9271cb2.js"]} />
     </>
   );
 }
