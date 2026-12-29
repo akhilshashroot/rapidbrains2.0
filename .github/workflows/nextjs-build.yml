@@ -7,6 +7,10 @@ on:
   pull_request:
     branches:
       - main
+  # Grow publishes, updates or unpublishes a blog post (crm backend: RB2_BLOG_GITHUB_*).
+  repository_dispatch:
+    types: [blog-content-updated]
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -41,19 +45,22 @@ jobs:
       - name: Build Next.js
         env:
           GITHUB_ACTIONS: "true"
+          # Published blog posts are read from Grow at build time (src/lib/blog/api.ts).
+          BLOG_API_URL: ${{ secrets.BLOG_API_URL }}
+          BLOG_API_KEY: ${{ secrets.BLOG_API_KEY }}
         run: npm run build
 
       - name: Add .nojekyll for _next assets
         run: touch out/.nojekyll
 
       - name: Upload Pages Artifact
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./out
 
   deploy:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     environment:

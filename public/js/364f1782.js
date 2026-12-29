@@ -19,19 +19,8 @@ const LIVE={
 const D={
  'case-studies':[], // loaded from the API, see LIVE
  blogs:[
-  {ep:1,pop:1,t:'Scaling Without the Hiring Bottleneck: When a Dedicated Team Makes Sense',c:'Dedicated teams',a:'Treasa Antony Thoppil',dt:'Dec 10, 2026',r:7,d:'When a dedicated development team helps you scale engineering output and avoid long hiring delays.',h:window.rbUrl('RapidBrains Blog Scaling Without the Hiring Bottleneck.html'),im:'https://api.grow.haassh.com/storage/blog/10_Dec_RB_Blog_f29ad699.webp'},
-  {t:'Offshore Team Management Best Practices: How Engineering Leaders Scale Without Friction',c:'Remote teams',a:'Treasa Antony Thoppil',dt:'Dec 7, 2026',r:7,d:'Async work, 30-60-90 day onboarding, Agile inclusion and IP protection for offshore teams.',h:window.rbUrl('RapidBrains Blog Offshore Team Management Best Practices.html'),im:'https://api.grow.haassh.com/storage/blog/09_Dec_RB_Blog_2ffefef6.webp'},
-  {t:'LATAM vs. Eastern Europe vs. India: Where Should Tech Leaders Hire Remote Developers in 2027?',c:'Hiring costs',a:'Treasa Antony Thoppil',dt:'Dec 1, 2026',r:7,d:'The three regions compared on developer rates, time-zone overlap and talent pool size.',h:window.rbUrl('RapidBrains Blog LATAM vs Eastern Europe vs India.html'),im:'https://api.grow.haassh.com/storage/blog/2dec_RB_Blog_e85e7078.webp'},
-  {t:'IT Staff Augmentation vs. Managed Contract Staffing: Control, Overhead and IP',c:'Engagement models',a:'Treasa Antony Thoppil',dt:'Nov 24, 2026',r:8,d:'Engineering control, management effort and IP ownership compared, with four questions to pick a model.',h:window.rbUrl('RapidBrains Blog Staff Augmentation vs Managed Contract Staffing.html'),im:'https://api.grow.haassh.com/storage/blog/24_Nov_RB_BLog_fd169414.webp'},
-  {pop:6,t:'How much does it cost to hire a remote developer in 2026?',c:'Hiring costs',a:'RapidBrains team',dt:'Nov 24, 2026',r:8,d:'Rates by role, region and seniority, plus the hidden costs of local hiring.'},
-  {pop:5,t:'AI-powered vetting: how offshore recruiting is changing',c:'AI talent',a:'RapidBrains team',dt:'Nov 18, 2026',r:7,d:'What AI screening catches, what it misses and why humans still interview.'},
-  {ep:1,t:'Hiring senior backend engineers remotely: what to screen for',c:'Hiring',a:'RapidBrains team',dt:'Nov 10, 2026',r:9,d:'Beyond the resume: system design, ownership and communication signals.'},
-  {pop:2,t:'Contractor vs employee: which is right for your next hire?',c:'EOR & compliance',a:'RapidBrains team',dt:'Nov 3, 2026',r:6,d:'Cost, control and misclassification risk compared.'},
-  {pop:4,t:'7 questions to ask before hiring an offshore dev team',c:'Remote teams',a:'RapidBrains team',dt:'Oct 27, 2026',r:6,d:'A buyer’s checklist for vetting, security and delivery.'},
-  {pop:3,t:'Hiring generative AI developers: skills that matter',c:'AI talent',a:'RapidBrains team',dt:'Oct 20, 2026',r:8,d:'RAG, evaluation and cost control are the new baseline.'},
-  {ep:1,t:'Onboarding remote engineers in 24 hours: a playbook',c:'Remote teams',a:'RapidBrains team',dt:'Oct 13, 2026',r:5,d:'Accounts, access and first tickets, hour by hour.'},
-  {ep:1,t:'Global payroll mistakes that cost companies money',c:'EOR & compliance',a:'RapidBrains team',dt:'Oct 6, 2026',r:7,d:'Tax, benefits and termination rules that catch teams out.'},
-  {t:'Hiring mobile app developers remotely',c:'Hiring',a:'RapidBrains team',dt:'Sep 29, 2026',r:6,d:'Native vs cross-platform, and how to test real skill.'}
+  // Posts written in Grow, newest first (see src/components/blog/insights-blog-data.tsx).
+  ...(()=>{try{return JSON.parse(document.getElementById('rbCmsBlogs')?.textContent||'[]');}catch(e){return [];}})(),
  ],
  whitepapers:[
   {t:'The 2026 Global Tech Talent Report',p:34,c:'Research',d:'Rates, availability and time-to-hire across 85+ countries.'},
@@ -119,8 +108,13 @@ const META={
 
 // ---- card renderers ----
 const R={
+<<<<<<< HEAD
  'case-studies':(x)=>`<a class="in-card in-case" href="${caseHref(x)}"><div class="in-img">${caseImg(x)}<span class="in-badge">${esc(x.ind)}</span></div><div class="in-bd"><small class="in-kicker">${esc(x.tp)} · ${x.dt.replace(/ \d+,/,"")}</small><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><dl>${x.m.map(([v,l])=>`<div><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><span class="in-more">Read case study</span></div></a>`,
  blogs:(x,i)=>`<a class="in-card in-blog" href="${x.h||'#'}"><div class="in-img">${x.im?`<img src="${x.im}" alt="" loading="lazy" onerror="this.remove()">`:img(i+3,800,460)}${x.ep?`<span class="in-badge in-badge--ep">Editor’s pick</span>`:''}${x.pop&&x.pop<=3?`<span class="in-badge in-badge--pop">★ Popular</span>`:''}</div><div class="in-bd"><small class="in-kicker">${x.c} · ${x.r} min read</small><h3>${x.t}</h3><p>${x.d}</p><div class="in-auth"><span class="in-logo">R</span><div><b>${x.a}</b><small>${x.dt}</small></div></div></div></a>`,
+=======
+ 'case-studies':(x,i)=>window.rbUrl(`<a class="in-card in-case" href="RapidBrains Case Study.html${{saas:'#saas',fintech:'#fintech',automotive:'#automotive',logistics:'#logistics',pharma:'#pharma',pharmaceuticals:'#pharma',biotech:'#pharma',healthcare:'#pharma'}[String(x.ind).toLowerCase()]||''}"><div class="in-img">${img(i,800,460)}<span class="in-badge">${x.ind}</span></div><div class="in-bd"><small class="in-kicker">${x.tp} · ${x.dt.replace(/ \d+,/,"")}</small><h3>${x.t}</h3><p>${x.d}</p><dl>${x.m.map(([v,l])=>`<div><dt>${l}</dt><dd>${v}</dd></div>`).join('')}</dl><span class="in-more">Read case study</span></div></a>`),
+ blogs:(x,i)=>`<a class="in-card in-blog" href="${x.h||'#'}"><div class="in-img">${x.im?`<img src="${x.im}" alt="" loading="lazy" onerror="this.remove()">`:img(i+3,800,460)}${x.ep?`<span class="in-badge in-badge--ep">Featured</span>`:''}${x.pop&&x.pop<=3?`<span class="in-badge in-badge--pop">★ Popular</span>`:''}</div><div class="in-bd"><small class="in-kicker">${x.c} · ${x.r} min read</small><h3>${x.t}</h3><p>${x.d}</p><div class="in-auth"><span class="in-logo">R</span><div><b>${x.a}</b><small>${x.dt}</small></div></div></div></a>`,
+>>>>>>> 38ca3b36d93a6604f61646eb09e02795d6856045
  whitepapers:(x,i)=>`<div class="in-card in-wp"><div class="in-cover in-cover--${i%4}"><span>RapidBrains</span><i></i><i></i><i></i><em>${x.p} pages · PDF</em></div><div class="in-bd"><small class="in-kicker">${x.c}</small><h3>${x.t}</h3><p>${x.d}</p><button class="btn in-dl" type="button" data-gate="${x.t}">Download free</button></div></div>`,
  podcast:(x,i)=>`<div class="in-card in-pod"><span class="in-pod-ph">${ph(i)}</span><div class="in-bd"><small class="in-kicker">Episode ${x.n} · ${x.len}</small><h3>${x.t}</h3><p>${x.g}</p></div><button class="in-play" type="button" aria-label="Play episode ${x.n}" data-play="${x.n}|${x.t}|${x.len}"><i></i></button></div>`,
  'video-room':(x,i)=>`<button class="in-card in-vid" type="button" data-video="${x.t}"><div class="in-img">${img(i+6,800,460)}<span class="in-vplay"><i></i></span><span class="in-len">${x.len}</span></div><div class="in-bd"><small class="in-kicker">${x.c}</small><h3>${x.t}</h3></div></button>`,
@@ -132,8 +126,13 @@ const R={
 };
 const flat=v=>Array.isArray(v)?v.map(flat).join(' '):(v&&typeof v==='object')?Object.values(v).map(flat).join(' '):String(v);
 const FEAT={
+<<<<<<< HEAD
  'case-studies':(x)=>`<a class="in-feat2" href="${caseHref(x)}"><div class="in-f-vis">${caseImg(x)}<span class="in-badge">${esc(x.ind)}</span></div><div class="in-f-bd"><span class="in-flabel">Featured case study</span><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><dl class="in-fm">${x.m.map(([v,l])=>`<div><dd>${esc(v)}</dd><dt>${esc(l)}</dt></div>`).join('')}</dl><span class="btn">Read case study</span></div></a>`,
  blogs:(x,i)=>`<a class="in-feat2" href="${x.h||'#'}"><div class="in-f-vis">${x.im?`<img src="${x.im}" alt="" loading="lazy" onerror="this.remove()">`:img(i+3,900,600)}</div><div class="in-f-bd"><span class="in-flabel">Featured article · ${x.c}</span><h3>${x.t}</h3><p>${x.d}</p><div class="in-auth"><span class="in-logo">R</span><div><b>${x.a}</b><small>${x.dt} · ${x.r} min read</small></div></div><span class="btn">Read article</span></div></a>`,
+=======
+ 'case-studies':(x,i)=>window.rbUrl(`<a class="in-feat2" href="RapidBrains Case Study.html${{saas:'#saas',fintech:'#fintech',automotive:'#automotive',logistics:'#logistics',pharma:'#pharma',pharmaceuticals:'#pharma',biotech:'#pharma',healthcare:'#pharma'}[String(x.ind).toLowerCase()]||''}"><div class="in-f-vis">${img(i,900,600)}<span class="in-badge">${x.ind}</span></div><div class="in-f-bd"><span class="in-flabel">Featured case study</span><h3>${x.t}</h3><p>${x.d}</p><dl class="in-fm">${x.m.map(([v,l])=>`<div><dd>${v}</dd><dt>${l}</dt></div>`).join('')}</dl><span class="btn">Read case study</span></div></a>`),
+ blogs:(x,i)=>`<a class="in-feat2" href="${x.h||'#'}"><div class="in-f-vis">${x.im?`<img src="${x.im}" alt="" loading="lazy" onerror="this.remove()">`:img(i+3,900,600)}</div><div class="in-f-bd"><span class="in-flabel">${x.ep?'Featured article':'Latest article'} · ${x.c}</span><h3>${x.t}</h3><p>${x.d}</p><div class="in-auth"><span class="in-logo">R</span><div><b>${x.a}</b><small>${x.dt} · ${x.r} min read</small></div></div><span class="btn">Read article</span></div></a>`,
+>>>>>>> 38ca3b36d93a6604f61646eb09e02795d6856045
  whitepapers:(x,i)=>`<div class="in-feat2"><div class="in-f-vis in-f-cover"><div class="in-bigcover"><span>RapidBrains · ${x.c}</span><b>${x.t}</b><i></i><i></i><i></i><em>${x.p} pages · PDF</em></div></div><div class="in-f-bd"><span class="in-flabel">Featured report</span><h3>${x.t}</h3><p>${x.d}</p><ul class="in-ticks"><li>Hourly rates for 40 roles in 85+ countries</li><li>Time-to-hire benchmarks by region</li><li>Where AI talent is growing fastest</li></ul><button class="btn" type="button" data-gate="${x.t}">Download free</button></div></div>`,
  podcast:(x,i)=>POD_MEDIA[x.n]?`<div class="in-feat2 in-feat-pod in-feat-pod--ban"><div class="in-f-vis in-pod-ban"><img class="in-pod-ban-bg" src="${POD_MEDIA[x.n].img}" alt="" aria-hidden="true"><img class="in-pod-ban-img" src="${POD_MEDIA[x.n].img}" alt="Ep. ${x.n}: ${x.t}"></div><div class="in-f-bd"><span class="in-flabel">Latest episode · ${x.len}</span><h3>Ep. ${x.n}: ${x.t}</h3><p>With ${x.g}. What to hire first, what to outsource and how to keep the bar high as you grow.</p><div class="in-aud"><button class="in-play in-play--lg" type="button" aria-label="Play episode ${x.n}" data-play="${x.n}|${x.t}|${x.len}"><i></i></button><div class="in-aud-main"><div class="in-aud-bar" data-seek="${x.n}" role="slider" tabindex="0" aria-label="Seek episode ${x.n}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i><b></b></div><div class="in-aud-time"><span data-cur="${x.n}">0:00</span><span data-dur="${x.n}">${POD_MEDIA[x.n].dur}</span></div></div></div><span class="in-avail">Also on Spotify · Apple Podcasts · YouTube</span></div></div>`:`<div class="in-feat2 in-feat-pod"><div class="in-f-vis in-f-pod"><span class="in-pod-big">${ph(i)}</span><div class="in-wave">${Array.from({length:28},(_,k)=>`<i style="height:${18+Math.round(Math.abs(Math.sin(k*1.7))*42)}%"></i>`).join('')}</div></div><div class="in-f-bd"><span class="in-flabel">Latest episode · ${x.len}</span><h3>Ep. ${x.n}: ${x.t}</h3><p>With ${x.g}. What to hire first, what to outsource and how to keep the bar high as you grow.</p><div class="in-f-row"><button class="in-play in-play--lg" type="button" aria-label="Play episode ${x.n}" data-play="${x.n}|${x.t}|${x.len}"><i></i></button><span class="in-avail">Also on Spotify · Apple Podcasts · YouTube</span></div></div></div>`,
  'video-room':(x,i)=>`<button class="in-feat2 in-feat-vid" type="button" data-video="${x.t}"><div class="in-f-vis">${img(i+6,1400,700)}<span class="in-vplay"><i></i></span><span class="in-len">${x.len}</span><div class="in-vcap"><span class="in-flabel">${x.c}</span><h3>${x.t}</h3></div></div></button>`,
@@ -145,7 +144,7 @@ let tab='all', q='', blogN=6, F={};
 const qa=(s,r)=>[...r.querySelectorAll(s)];
 const RT=[['q','Quick read','≤ 6 min',r=>r<=6],['m','Medium','7–8 min',r=>r>=7&&r<=8],['l','In-depth','9+ min',r=>r>=9]];
 const FILTERS={
- blogs:[['c','Topic'],['date','Date'],['ep',"Editor's picks"]],
+ blogs:[['c','Topic'],['date','Date'],['ep','Featured']],
  'case-studies':[['tp','Topic'],['ind','Industry'],['date','Date']],
  newsletters:[['tp','Topic'],['date','Date']]
 };
@@ -165,6 +164,8 @@ function match(k,x){return !(q&&!text(k,x).includes(q));}
 function list(k,limit){let a=D[k].filter(x=>match(k,x));
  if(tab===k){a=a.filter(x=>pass(k,x));if(a[0]&&a[0].dt)a=[...a].sort((x,y)=>dkey(y)-dkey(x));
   if(k==='hiring-guides'){if(F.fam&&F.fam!=='all')a=a.filter(x=>x[2]===F.fam);if(F.hq)a=a.filter(x=>(x[0]+' '+x[2]).toLowerCase().includes(F.hq));}}
+ // Overview: the newest featured post leads the Blogs strip (the Blogs tab gives it the large top card).
+ if(k==='blogs'&&tab!==k){const fi=a.findIndex(x=>x.ep);if(fi>0)a=[a[fi],...a.slice(0,fi),...a.slice(fi+1)];}
  const n=a.length;if(limit)a=a.slice(0,limit);return{a,n};}
 function grid(k,a){return `<div class="${LAYOUT[k]}">${a.map((x)=>R[k](x,D[k].indexOf(x))).join('')}</div>`;}
 function nl(){return `<form class="in-nl" data-nl><div><span class="sf-eyebrow">The Talent Brief</span><b>Hiring insights every two weeks.</b><small>Rates, AI talent trends and compliance changes. No spam.</small></div><div class="in-nl-f"><input type="email" required placeholder="Work email" aria-label="Work email"><button class="btn" type="submit">Subscribe</button></div></form>`;}
@@ -184,7 +185,7 @@ function resetF(){F={hq:''};if(tab==='hiring-guides')F.fam='all';(FILTERS[tab]||
 function opts(f){const k=tab;
  if(f==='rt') return RT.map(o=>[o[0],o[1],o[2],D[k].filter(x=>match(k,x)&&pass(k,x,f)&&o[3](x.r)).length]);
  return uniq(k,f).map(v=>[v,v,'',D[k].filter(x=>match(k,x)&&pass(k,x,f)&&x[f]===v).length]);}
-function valLabel(f){const v=F[f];if(!v||v==='all')return '';if(f==='ep')return "Editor's picks";if(f==='date')return v.label;if(f==='rt')return RT.find(o=>o[0]===v)[1];return v;}
+function valLabel(f){const v=F[f];if(!v||v==='all')return '';if(f==='ep')return 'Featured';if(f==='date')return v.label;if(f==='rt')return RT.find(o=>o[0]===v)[1];return v;}
 function toolbar(k){
  if(k==='hiring-guides'){
   const fams=['all','Engineering','Data & AI','Cloud & QA','Design & leadership'];
@@ -240,7 +241,9 @@ function renderRes(){
   const b=$('#inRetry');if(b)b.onclick=()=>loadLive(tab);
   $$('#inResN,#inCount').forEach(x=>x.innerHTML='');return;}
  let {a,n}=list(tab); let f='';
- if(FEAT[tab]&&a.length>1&&!q&&isDefault()){f=FEAT[tab](a[0],D[tab].indexOf(a[0]));a=a.slice(1);}
+ // The top card: for blogs the newest featured post (shown even when it is the only post), else the newest item.
+ if(FEAT[tab]&&!q&&isDefault()){const fi=tab==='blogs'?a.findIndex(x=>x.ep):-1,top=fi>=0?fi:(a.length>1?0:-1);
+  if(top>=0){f=FEAT[tab](a[top],D[tab].indexOf(a[top]));a=a.filter((_,j)=>j!==top);}}
  const more=tab==='blogs'&&a.length>blogN; if(tab==='blogs') a=a.slice(0,blogN);
  let h=f;
   if(f&&a.length) h+=`<div class="in-more-h">More ${META[tab][0].toLowerCase()}</div>`;

@@ -1,7 +1,12 @@
 /* eslint-disable @next/next/no-img-element -- static export serves images unoptimized */
 import { href } from "@/lib/paths";
+import { getPublishedPosts } from "@/lib/blog/api";
 
-export default function InsightsForHiringAndBuildingGlobalSection() {
+export default async function InsightsForHiringAndBuildingGlobalSection() {
+  // The trending blog is the newest post written in Grow; with none published the slot is left out.
+  const [latest] = await getPublishedPosts();
+  const num = (i: number) => String(i + (latest ? 1 : 0)).padStart(2, "0");
+
   return (
     <section className="rb-hg rb-hg-none hod-hero in-hero">
       {" "}
@@ -59,31 +64,35 @@ export default function InsightsForHiringAndBuildingGlobalSection() {
             </div>
             {" "}
             <ol>
-              <li>
-                <a href="#blogs" data-tab-link="blogs">
-                  <span className="tr-n">
-                    01
-                  </span>
-                  <span className="tr-img">
-                    <img src={"https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=300&h=300&q=70"} alt="" loading="lazy" data-rb-onerror="this.remove()" decoding="async" />
-                  </span>
-                  <span className="tr-t">
-                    <em>
-                      Blog
-                    </em>
-                    <b>
-                      How much does it cost to hire a remote developer in 2026?
-                    </b>
-                    <small>
-                      8 min read
-                    </small>
-                  </span>
-                </a>
-              </li>
+              {latest && (
+                <li>
+                  <a href={href(`/blog/${latest.slug}/`)}>
+                    <span className="tr-n">
+                      01
+                    </span>
+                    {latest.hero_image_url && (
+                      <span className="tr-img">
+                        <img src={latest.hero_image_url} alt="" loading="lazy" data-rb-onerror="this.remove()" decoding="async" />
+                      </span>
+                    )}
+                    <span className="tr-t">
+                      <em>
+                        Blog
+                      </em>
+                      <b>
+                        {latest.title}
+                      </b>
+                      <small>
+                        {latest.reading_minutes} min read
+                      </small>
+                    </span>
+                  </a>
+                </li>
+              )}
               <li>
                 <a href="#whitepapers" data-tab-link="whitepapers">
                   <span className="tr-n">
-                    02
+                    {num(1)}
                   </span>
                   <span className="tr-img">
                     <img src={"https://images.unsplash.com/photo-1573496267526-08a69e46a409?auto=format&fit=crop&w=300&h=300&q=70"} alt="" loading="lazy" data-rb-onerror="this.remove()" decoding="async" />
@@ -104,7 +113,7 @@ export default function InsightsForHiringAndBuildingGlobalSection() {
               <li>
                 <a href="#podcast" data-tab-link="podcast">
                   <span className="tr-n">
-                    03
+                    {num(2)}
                   </span>
                   <span className="tr-img">
                     <img src={"https://images.unsplash.com/photo-1758691737060-3814f16d5aba?auto=format&fit=crop&w=300&h=300&q=70"} alt="" loading="lazy" data-rb-onerror="this.remove()" decoding="async" />
@@ -125,7 +134,7 @@ export default function InsightsForHiringAndBuildingGlobalSection() {
               <li>
                 <a href="#case-studies" data-tab-link="case-studies">
                   <span className="tr-n">
-                    04
+                    {num(3)}
                   </span>
                   <span className="tr-img">
                     <img src={"https://images.unsplash.com/photo-1758691736804-4e88c52ad58b?auto=format&fit=crop&w=300&h=300&q=70"} alt="" loading="lazy" data-rb-onerror="this.remove()" decoding="async" />
