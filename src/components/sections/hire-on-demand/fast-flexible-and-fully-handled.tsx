@@ -54,7 +54,7 @@ export default function FastFlexibleAndFullyHandledSection() {
               </b>
               {" "}
               <p>
-                Hourly, part-time or full-time. Extend, pause or end as plans change.
+                Hire IT contractors hourly, part-time or full-time. Extend, pause or end as plans change.
               </p>
               {" "}
             </div>

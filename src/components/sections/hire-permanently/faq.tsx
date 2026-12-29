@@ -26,7 +26,7 @@ export default function FaqSection() {
               </span>
             </div>
             <div className="faq-answer">
-              A one-time fee of 9% of the hire’s annual gross base salary, invoiced when they start. There is no retainer or upfront fee.
+              A one-time fee of 9% of the hire’s annual gross salary, invoiced when they start. There is no retainer or upfront fee.
             </div>
           </div>
           {" "}

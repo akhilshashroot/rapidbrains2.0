@@ -35,7 +35,7 @@ export default function ECommerceEngineersAndProductTeamsSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Pick what you’re building, see the team it needs and what it costs. Every engineer is vetted on commerce platforms, performance and the integrations that keep orders flowing.
+            Hire e-commerce developers for what you’re building: see the team it needs and what it costs. Every engineer is vetted on commerce platforms, performance and the integrations that keep orders flowing.
           </p>
           {" "}
           <div className="hod-hero-ctas">

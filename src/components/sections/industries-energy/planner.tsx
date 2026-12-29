@@ -12,7 +12,7 @@ export default function PlannerSection() {
               for your initiative.
             </h2>
             <p>
-              Pick an initiative to load a typical energy software team, then make it yours.
+              Pick an initiative to load a typical team of energy and utilities software engineers, then make it yours.
             </p>
           </div>
           <p className="hod-split-aside">

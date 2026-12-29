@@ -35,7 +35,7 @@ export default function LogisticsEngineersAndProductTeamsOnboardedSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Pick what you’re building, see the team it needs and what it costs. Every engineer is vetted on the systems behind shipments, warehouses and routes, where uptime and data accuracy matter.
+            Hire logistics software developers for what you’re building: see the team it needs and what it costs. Every engineer is vetted on the systems behind shipments, warehouses and routes, where uptime and data accuracy matter.
           </p>
           {" "}
           <div className="hod-hero-ctas">

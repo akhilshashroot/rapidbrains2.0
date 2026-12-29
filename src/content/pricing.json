@@ -1,0 +1,595 @@
+{
+  "header": {
+    "title": "Simple pricing for",
+    "title_muted": "every way you hire.",
+    "intro": "Tech talent pricing for four ways to work with RapidBrains, each with one clear price. No upfront fees and no hidden costs.",
+    "stat_setup": "Upfront or setup fees",
+    "stat_contract": "Contract talent, by location",
+    "stat_eor": "EOR per employee from",
+    "stat_invoice": "in EUR, USD or GBP",
+    "seo_title": "Pricing: Contract Developers, Dedicated Teams, Permanent Hiring & EOR | RapidBrains",
+    "seo_description": "Transparent pricing for every way you hire: contract developers with location-based hourly rates, dedicated teams, permanent hiring and Employer of Record. No upfront fees, no hidden costs."
+  },
+  "prices": {
+    "regions": [
+      {
+        "code": "de",
+        "name": "Germany",
+        "on_request": false,
+        "hourly_eur": 99,
+        "hourly_usd": 108,
+        "hourly_gbp": 83,
+        "permanent_fee": 12,
+        "eor_usd": 549
+      },
+      {
+        "code": "uk",
+        "name": "UK",
+        "on_request": false,
+        "hourly_eur": 79,
+        "hourly_usd": 86,
+        "hourly_gbp": 66,
+        "permanent_fee": 12,
+        "eor_usd": 499
+      },
+      {
+        "code": "ee",
+        "name": "Eastern Europe",
+        "on_request": false,
+        "hourly_eur": 49,
+        "hourly_usd": 54,
+        "hourly_gbp": 41,
+        "permanent_fee": 10,
+        "eor_usd": 349
+      },
+      {
+        "code": "us",
+        "name": "United States",
+        "on_request": false,
+        "hourly_eur": 99,
+        "hourly_usd": 108,
+        "hourly_gbp": 83,
+        "permanent_fee": 15,
+        "eor_usd": 599
+      },
+      {
+        "code": "latam",
+        "name": "LATAM",
+        "on_request": false,
+        "hourly_eur": 39,
+        "hourly_usd": 43,
+        "hourly_gbp": 33,
+        "permanent_fee": 10,
+        "eor_usd": 299
+      },
+      {
+        "code": "in",
+        "name": "India",
+        "on_request": false,
+        "hourly_eur": 23,
+        "hourly_usd": 25,
+        "hourly_gbp": 19,
+        "permanent_fee": 9,
+        "eor_usd": 199
+      },
+      {
+        "code": "sea",
+        "name": "SE Asia",
+        "on_request": false,
+        "hourly_eur": 35,
+        "hourly_usd": 38,
+        "hourly_gbp": 30,
+        "permanent_fee": 9,
+        "eor_usd": 249
+      },
+      {
+        "code": "mena",
+        "name": "MENA",
+        "on_request": true,
+        "hourly_eur": null,
+        "hourly_usd": null,
+        "hourly_gbp": null,
+        "permanent_fee": null,
+        "eor_usd": null
+      }
+    ]
+  },
+  "plans": {
+    "label": "HIRING MODELS",
+    "title": "Four ways to hire.",
+    "title_muted": "Transparent pricing for every model.",
+    "region_label": "Talent based in",
+    "contract": {
+      "name": "Contract talent",
+      "badge": "",
+      "description": "Vetted technology professionals on flexible hourly, part-time or full-time contracts.",
+      "price_before": "Starts From",
+      "price_after": "/hr",
+      "note": "All-inclusive rate, billed monthly",
+      "features": [
+        "Matched profiles in as little as 24 hours",
+        "Contracts and contractor payments managed",
+        "Replacement support as per agreed terms",
+        "Zero placement fees"
+      ],
+      "button": "Hire contract talent"
+    },
+    "teams": {
+      "name": "Dedicated teams",
+      "badge": "Popular for scale-ups",
+      "description": "Cross-functional engineering teams aligned with your product roadmap.",
+      "price_before": "From",
+      "price_after": "/tech/month",
+      "note": "Teams of three or more, billed monthly",
+      "features": [
+        "Team shortlist in 3–5 days",
+        "Dedicated account manager",
+        "Flexible team composition",
+        "One consolidated monthly invoice"
+      ],
+      "button": "Build a dedicated team"
+    },
+    "permanent": {
+      "name": "Permanent hiring",
+      "badge": "",
+      "description": "Find and hire permanent talent directly onto your payroll.",
+      "price_before": "One-time",
+      "price_after": "of annual gross salary",
+      "note": "Of the hire's annual gross salary, paid on hire",
+      "features": [
+        "Search, screening and technical assessment",
+        "Interview and offer management",
+        "Pay only upon successful hire",
+        "90-day replacement window"
+      ],
+      "button": "Hire permanently"
+    },
+    "eor": {
+      "name": "Employer of Record",
+      "badge": "",
+      "description": "Employ talent internationally without setting up a local entity.",
+      "price_before": "From",
+      "price_after": "/mo",
+      "note": "Flat fee per employee",
+      "features": [
+        "Local employment contracts and onboarding",
+        "Payroll, taxes and benefits administration",
+        "Local employment compliance support",
+        "Optional talent sourcing and vetting"
+      ],
+      "button": "Employ globally"
+    }
+  },
+  "comparison": {
+    "label": "COMPARE SERVICES",
+    "title": "Compare the costs.",
+    "title_muted": "",
+    "rows": [
+      {
+        "label": "Hiring fee",
+        "contract": {
+          "type": "text",
+          "text": "**{$0}**"
+        },
+        "teams": {
+          "type": "text",
+          "text": "**{$0}**"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "**{fee}** of annual gross salary, one-time"
+        },
+        "eor": {
+          "type": "text",
+          "text": "**{$0}**"
+        }
+      },
+      {
+        "label": "Starting price",
+        "contract": {
+          "type": "text",
+          "text": "{hourly}/hr"
+        },
+        "teams": {
+          "type": "text",
+          "text": "{monthly}/tech/month"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "Paid only when you hire"
+        },
+        "eor": {
+          "type": "text",
+          "text": "{eor}/employee/mo"
+        }
+      },
+      {
+        "label": "How you pay",
+        "contract": {
+          "type": "text",
+          "text": "Hourly, billed monthly"
+        },
+        "teams": {
+          "type": "text",
+          "text": "Monthly, per tech"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "One fee, on hire"
+        },
+        "eor": {
+          "type": "text",
+          "text": "Flat monthly fee per employee"
+        }
+      },
+      {
+        "label": "Talent's salary",
+        "contract": {
+          "type": "text",
+          "text": "Included in the rate"
+        },
+        "teams": {
+          "type": "text",
+          "text": "Included in the price"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "Paid by you, on your payroll"
+        },
+        "eor": {
+          "type": "text",
+          "text": "Paid by you, run through our payroll"
+        }
+      },
+      {
+        "label": "Setup fees",
+        "contract": {
+          "type": "text",
+          "text": "None"
+        },
+        "teams": {
+          "type": "text",
+          "text": "None"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "None"
+        },
+        "eor": {
+          "type": "text",
+          "text": "None"
+        }
+      },
+      {
+        "label": "Sourcing and vetting",
+        "contract": {
+          "type": "yes",
+          "text": ""
+        },
+        "teams": {
+          "type": "yes",
+          "text": ""
+        },
+        "permanent": {
+          "type": "yes",
+          "text": ""
+        },
+        "eor": {
+          "type": "yes",
+          "text": ""
+        }
+      },
+      {
+        "label": "Payroll, taxes and benefits",
+        "contract": {
+          "type": "yes",
+          "text": ""
+        },
+        "teams": {
+          "type": "yes",
+          "text": ""
+        },
+        "permanent": {
+          "type": "no",
+          "text": "Your payroll"
+        },
+        "eor": {
+          "type": "yes",
+          "text": ""
+        }
+      },
+      {
+        "label": "Contracts and compliance",
+        "contract": {
+          "type": "yes",
+          "text": ""
+        },
+        "teams": {
+          "type": "yes",
+          "text": ""
+        },
+        "permanent": {
+          "type": "no",
+          "text": "Your contract"
+        },
+        "eor": {
+          "type": "yes",
+          "text": ""
+        }
+      },
+      {
+        "label": "Replacement",
+        "contract": {
+          "type": "text",
+          "text": "Free"
+        },
+        "teams": {
+          "type": "text",
+          "text": "Free"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "90-day window"
+        },
+        "eor": {
+          "type": "no",
+          "text": ""
+        }
+      },
+      {
+        "label": "Minimum commitment",
+        "contract": {
+          "type": "text",
+          "text": "None, no lock-in"
+        },
+        "teams": {
+          "type": "text",
+          "text": "3 months"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "None"
+        },
+        "eor": {
+          "type": "text",
+          "text": "None, from 1 employee"
+        }
+      },
+      {
+        "label": "Notice to end",
+        "contract": {
+          "type": "text",
+          "text": "2 weeks"
+        },
+        "teams": {
+          "type": "text",
+          "text": "30 days"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "Not applicable"
+        },
+        "eor": {
+          "type": "text",
+          "text": "As per local law"
+        }
+      },
+      {
+        "label": "Move to full-time",
+        "contract": {
+          "type": "text",
+          "text": "No fee after 6 months"
+        },
+        "teams": {
+          "type": "text",
+          "text": "Yes, per member"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "Already full-time"
+        },
+        "eor": {
+          "type": "text",
+          "text": "Already full-time"
+        }
+      },
+      {
+        "label": "Time to start",
+        "contract": {
+          "type": "text",
+          "text": "Onboarded 24 hours after your brief"
+        },
+        "teams": {
+          "type": "text",
+          "text": "2–3 weeks"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "3–4 weeks to offer"
+        },
+        "eor": {
+          "type": "text",
+          "text": "5–10 days"
+        }
+      },
+      {
+        "label": "Invoice",
+        "contract": {
+          "type": "text",
+          "text": "One monthly invoice"
+        },
+        "teams": {
+          "type": "text",
+          "text": "One monthly invoice"
+        },
+        "permanent": {
+          "type": "text",
+          "text": "One invoice, on hire"
+        },
+        "eor": {
+          "type": "text",
+          "text": "One monthly invoice"
+        }
+      }
+    ]
+  },
+  "estimate": {
+    "label": "ESTIMATE YOUR COST",
+    "title": "See your monthly cost",
+    "title_muted": "before you talk to us.",
+    "intro": "Use the hiring cost calculator for indicative figures. Your exact quote depends on the role, seniority and country.",
+    "levels": [
+      {
+        "name": "Junior",
+        "factor": 1.0
+      },
+      {
+        "name": "Mid-level",
+        "factor": 1.05
+      },
+      {
+        "name": "Senior",
+        "factor": 1.2
+      },
+      {
+        "name": "Lead",
+        "factor": 1.4
+      }
+    ],
+    "included": {
+      "contract": [
+        "Professional's pay and vetting",
+        "Payroll, taxes and compliance",
+        "Account manager and free replacement"
+      ],
+      "teams": [
+        "A vetted team that works only on your product",
+        "Payroll and compliance for every member",
+        "Account manager and one monthly invoice"
+      ],
+      "permanent": [
+        "Search, screening and technical assessment",
+        "Interview and offer management",
+        "90-day replacement window"
+      ],
+      "eor": [
+        "Local employment contract",
+        "Payroll, taxes and benefits admin",
+        "Compliance and offboarding"
+      ]
+    },
+    "button": "Get an exact quote"
+  },
+  "included": {
+    "label": "WHAT'S INCLUDED",
+    "title": "No hidden fees.",
+    "title_muted": "Everything in one price.",
+    "items": [
+      {
+        "icon": "✦",
+        "title": "Lens AI matching",
+        "text": "AI search plus recruiter review"
+      },
+      {
+        "icon": "◎",
+        "title": "Vetting and assessment",
+        "text": "Skills, background and references"
+      },
+      {
+        "icon": "▤",
+        "title": "Contracts, NDA and IP",
+        "text": "Local, compliant and e-signed"
+      },
+      {
+        "icon": "⚖",
+        "title": "Payroll and compliance",
+        "text": "Taxes and benefits in 85+ countries"
+      },
+      {
+        "icon": "☺",
+        "title": "Account manager",
+        "text": "One contact from start to exit"
+      },
+      {
+        "icon": "⇄",
+        "title": "Free replacement",
+        "text": "With a handover overlap"
+      },
+      {
+        "icon": "€",
+        "title": "One monthly invoice",
+        "text": "In EUR, USD or GBP"
+      },
+      {
+        "icon": "✕",
+        "title": "No setup fees",
+        "text": "No setup or onboarding fees"
+      }
+    ]
+  },
+  "market": {
+    "label": "VS THE MARKET",
+    "title": "What the same hire",
+    "title_muted": "usually costs elsewhere.",
+    "intro": "Typical market prices for each model, next to ours.",
+    "market_name": "Typical market",
+    "rapidbrains_name": "RapidBrains",
+    "rows": [
+      {
+        "label": "Recruitment agency fee",
+        "market": "15–25% of first-year salary",
+        "rapidbrains": "**{fee_min}** of annual gross salary, paid on hire"
+      },
+      {
+        "label": "Employer of Record",
+        "market": "{$599}+ per employee per month",
+        "rapidbrains": "**{eor_min}** per employee per month"
+      },
+      {
+        "label": "Senior developer, Germany",
+        "market": "About €78,000 a year plus ~21% employer costs",
+        "rapidbrains": "**From {hourly_min}/hr**, all-inclusive"
+      },
+      {
+        "label": "Setup fees",
+        "market": "Often charged at onboarding",
+        "rapidbrains": "**None**"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Pricing",
+    "title_muted": "questions.",
+    "intro": "Short answers about costs, billing and terms.",
+    "items": [
+      {
+        "question": "Are there any upfront or hidden fees?",
+        "answer": "No. There are no setup fees or charges for profiles and interviews. You pay only once someone starts working for you."
+      },
+      {
+        "question": "What does the hourly rate include?",
+        "answer": "The professional's pay, vetting, contracts, payroll, taxes, compliance, account management and free replacement. One all-inclusive rate."
+      },
+      {
+        "question": "How does billing work?",
+        "answer": "You receive one invoice per month, in EUR, USD or GBP, covering everyone working with you. Payment terms are 15 days."
+      },
+      {
+        "question": "What if the hire doesn't work out?",
+        "answer": "For contract talent and dedicated teams, we replace them free of charge. Permanent hires come with a 90-day replacement window."
+      },
+      {
+        "question": "Can I move a contractor to full-time?",
+        "answer": "Yes. After 6 months you can employ them directly or keep them employed through our EOR."
+      },
+      {
+        "question": "Do you offer discounts for larger teams?",
+        "answer": "Yes. Teams of 5 or more get volume pricing. Ask for a quote."
+      },
+      {
+        "question": "How much notice do I need to give?",
+        "answer": "Two weeks for contract talent and 30 days for dedicated teams. EOR employment ends according to local law."
+      }
+    ]
+  }
+}

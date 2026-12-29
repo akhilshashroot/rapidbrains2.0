@@ -12,7 +12,7 @@ export default function PlannerSection() {
               for what you’re building.
             </h2>
             <p>
-              Pick an initiative to load a typical fintech team, then make it yours.
+              Pick an initiative to load a typical fintech development team, then make it yours.
             </p>
           </div>
           <p className="hod-split-aside">

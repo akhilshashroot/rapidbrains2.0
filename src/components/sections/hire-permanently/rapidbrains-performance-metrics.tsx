@@ -26,7 +26,7 @@ export default function RapidbrainsPerformanceMetricsSection() {
               </small>
             </div>
             <div className="rb-perf-label">
-              Of annual gross base salary
+              Of annual gross salary
             </div>
             <div className="rb-perf-desc">
               Agencies typically charge 15–25%

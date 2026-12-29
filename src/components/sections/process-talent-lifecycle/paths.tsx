@@ -23,7 +23,7 @@ export default function PathsSection() {
           </div>
           {" "}
           <p className="rbh-lede">
-            {"Open a path to see its four steps, how long each takes and what's included."}
+            {"Open a path to see the hiring process steps, how long each takes and what's included."}
           </p>
           {" "}
         </div>

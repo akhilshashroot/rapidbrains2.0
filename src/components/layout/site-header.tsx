@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- static export serves images unoptimized */
 import ContactPopup from "@/components/layout/contact-popup";
+import LanguageMenu from "@/components/layout/language-menu";
 import { asset, href } from "@/lib/paths";
 
 function cx(current: number[], index: number, base: string) {
@@ -387,6 +388,8 @@ export default function SiteHeader({ current = [], brandHref = href("/") }: Site
               </div>
             </div>
           </div>
+          {" "}
+          <LanguageMenu />
           {" "}
           <a className="nav-cta" href="#contact">
             Find Talent

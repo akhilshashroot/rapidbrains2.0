@@ -153,7 +153,7 @@ const pairs=links.map(a=>[a,document.querySelector(a.getAttribute('href'))]).fil
 const subnav=document.querySelector('.hod-subnav'),subLinks=document.querySelector('.hod-subnav-links'),firstSec=document.getElementById('what'),hdr=document.querySelector('header');
 function hodSpy(){const hv=hdr?hdr.offsetHeight:78;document.documentElement.style.setProperty('--hh',hv+'px');
  if(subnav&&firstSec)subnav.classList.toggle('show',firstSec.getBoundingClientRect().top<=hv+120);
- const y=scrollY+180;let cur=null;pairs.forEach(p=>{if(p[1].getBoundingClientRect().top+scrollY<=y)cur=p[0]});
+ const y=scrollY+180;let cur=null;pairs.forEach(p=>{if(rbNavReached(p[1]))cur=p[0]});
  const last=pairs.length&&pairs[pairs.length-1][1];if(last&&y>last.getBoundingClientRect().top+scrollY+last.offsetHeight)cur=null;
  pairs.forEach(p=>{const on=p[0]===cur;if(on&&!p[0].classList.contains('active')&&subLinks)subLinks.scrollTo({left:rbNavX(subLinks,p[0]),behavior:'smooth'});p[0].classList.toggle('active',on)});}
 addEventListener('scroll',()=>requestAnimationFrame(hodSpy),{passive:true});addEventListener('resize',hodSpy);hodSpy();

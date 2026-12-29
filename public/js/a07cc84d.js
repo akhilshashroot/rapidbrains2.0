@@ -44,12 +44,80 @@ function rbAdvanceInsightText(){T++;var a=document.querySelector('[data-insight]
 document.querySelectorAll('#insightCards .case-card').forEach(function(card,c){var idx=(c+T)%n,x=items[idx],parts=x[0].split(' · ');var cc=card.querySelector('.case-content'),b=card.querySelector('.case-image b');if(!cc)return;cc.style.transition='opacity .3s ease';cc.style.opacity='0';
 setTimeout(function(){cc.innerHTML='<div class="case-client">'+parts[0].toUpperCase()+' <span>'+parts.slice(1).join(' · ')+'</span></div><h3>'+x[1]+'</h3><p>'+x[2]+'</p>';if(b)b.textContent=String(idx+1).padStart(2,'0')+' / '+String(n).padStart(2,'0');cc.style.opacity='1';},300);});}})();
 const faqData=[
-[['What is RapidBrains?','RapidBrains is a technology talent platform. We source, screen and match technology professionals to your requirements, and support you through onboarding and beyond.'],['How is RapidBrains different from a typical recruitment agency?','We focus on fit, not volume. Every shortlist is created through a structured process, LENS-assisted matching and review by our team, so you meet candidates who match your requirement.'],['Who makes the final hiring decision?','You do. We recommend you interview and decide.']],
-[['Can you hire for roles in other countries?','Yes. Our Employer of Record and payroll services help you employ talent without setting up a local entity.'],['What happens after someone joins my team?','We support onboarding and stay in touch. Extended services such as payroll, compliance and HR support are available if you need them.']],
-[['What is LENS?','LENS is our matching tool. It scores profiles against your requirement using weighted criteria and produces a report showing matched skills, gaps and a summary. Our team reviews every match before it reaches you.'],['How quickly can I see a shortlist?','Shortlists are typically shared within 24 hours of finalising your requirement. Timing depends on the role and availability.'],['What technologies and roles do you cover?','Front-end, back-end, full-stack, DevOps, data, AI and machine learning, cybersecurity and cloud, across technologies including React.js, Python, Java, Node.js and .NET.']],
-[['What engagement models do you offer?','Talent as a Service, staff augmentation, contract staffing, dedicated teams, on-demand talent, permanent, project and multi-role recruitment. We will help you choose the one that fits.']]
+ [
+  [
+   "What is RapidBrains?",
+   "RapidBrains is a global tech talent platform with built-in Employer of Record. We help companies hire remote tech talent, from <a href=\"RapidBrains Hire on Demand v11.html\">contract developers</a> and <a href=\"RapidBrains Dedicated Teams.html\">dedicated development teams</a> to <a href=\"RapidBrains Hire Permanently.html\">permanent hires</a>, and we handle contracts, payroll and compliance in 85+ countries."
+  ],
+  [
+   "How is RapidBrains different from a recruitment agency or freelance platform?",
+   "Agencies send CVs and freelance platforms leave vetting to you. We pre-screen every professional through a 5-step vetting process, match them to your brief with <a href=\"RapidBrains Lens AI.html\">Lens AI</a>, have a recruiter check every match, and stay with you after the hire for payroll, compliance and replacements."
+  ],
+  [
+   "Does your talent communicate well and work in my time zone?",
+   "Yes. Written and verbal communication is assessed during vetting, and we match on working hours, so your talent can work your hours, overlap with CET or US time zones, or follow a shifted schedule."
+  ],
+  [
+   "How do you protect our code, data and IP?",
+   "Every engagement includes an NDA and IP assignment to you, signed before day one. Contracts are GDPR-compliant, and access to your systems is granted at onboarding and removed at offboarding."
+  ]
+ ],
+ [
+  [
+   "Which hiring models can I choose from?",
+   "Four. <a href=\"RapidBrains Hire on Demand v11.html\">Hire on Demand</a> for contract developers by the hour, part-time or full-time. <a href=\"RapidBrains Dedicated Teams.html\">Dedicated Teams</a> for a full development team. <a href=\"RapidBrains Hire Permanently.html\">Hire Permanently</a> for direct hires on your payroll. <a href=\"RapidBrains Employer of Record.html\">Employer of Record</a> to employ someone you’ve already chosen. You can combine models and switch as plans change."
+  ],
+  [
+   "Can I hire talent in other countries without a local entity?",
+   "Yes. Our <a href=\"RapidBrains Employer of Record.html\">employer of record</a> employs your hire in their country and runs contracts, payroll, taxes and benefits, so you can hire employees abroad without setting up an entity. We cover 85+ countries."
+  ],
+  [
+   "Can I choose onshore, nearshore or offshore talent?",
+   "Yes. Tell us where you want talent based, or the time-zone overlap you need. We source onshore, nearshore and offshore tech talent, and rates vary by location. <a href=\"RapidBrains Pricing.html\">See developer rates by location</a>."
+  ],
+  [
+   "What happens after someone joins my team?",
+   "We manage the full <a href=\"RapidBrains Process Talent Lifecycle v9.html\">talent lifecycle</a>: onboarding, timesheets, payroll, performance check-ins, contract renewals and offboarding. If a contractor isn’t the right fit, we find a free replacement with a 5-day handover overlap."
+  ]
+ ],
+ [
+  [
+   "How do you vet tech talent?",
+   "Every candidate goes through a 5-step vetting process: profile and experience review, communication check, technical assessment, structured technical interview and credential verification. Only those who pass every step join our global talent pool."
+  ],
+  [
+   "How quickly can I see a shortlist?",
+   "Matched profiles are typically shared within 24 hours of finalising your requirement. Contract talent can be onboarded in as little as 24 hours, depending on availability, interview scheduling and approvals on your side."
+  ],
+  [
+   "Which technologies and roles do you cover?",
+   "Frontend, backend, full-stack, mobile, DevOps, cloud, data, AI and machine learning, QA, cybersecurity and UI/UX design, across 40+ technologies including React.js, Python, Java, Node.js and .NET. <a href=\"RapidBrains Discover Browse by Technology.html\">Browse by technology</a> or <a href=\"RapidBrains Discover Browse by Role.html\">by role</a>."
+  ],
+  [
+   "Who makes the final hiring decision?",
+   "You do. Lens AI ranks profiles and our recruiters check every match, but you interview the candidates and choose who joins your team."
+  ]
+ ],
+ [
+  [
+   "How much does it cost to hire remote tech talent?",
+   "It depends on the model and location: contract talent from $25/hour, dedicated teams from $3,999 per tech per month, permanent hiring for a one-time 9% fee, and Employer of Record from $199 per employee per month, plus employment costs. <a href=\"RapidBrains Pricing.html\">See tech talent pricing</a>."
+  ],
+  [
+   "Are there any upfront or hidden fees?",
+   "No. There are no setup fees, and profiles and interviews are free. Contract rates are all-inclusive, and you pay only once your hire starts."
+  ],
+  [
+   "How much can I save compared with a local hire?",
+   "Savings depend on location, seniority and team mix. Companies save up to 70% compared with hiring locally when they choose offshore or nearshore talent. Use the cost estimator on this page to compare."
+  ],
+  [
+   "Is there a minimum commitment or lock-in?",
+   "There’s no lock-in on contract talent. Hire hourly, part-time or full-time, and extend, pause or end as plans change. Dedicated teams start at three members, and permanent hires come with a 90-day replacement window."
+  ]
+ ]
 ];
-function renderFaq(i){document.getElementById('faqList').innerHTML=faqData[i].map((x,n)=>'<div class="faq-item '+(n===0?'open':'')+'"><div class="faq-question">'+x[0]+'<span>+</span></div><div class="faq-answer">'+x[1]+'</div></div>').join('');document.querySelectorAll('.faq-question').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')))}
+function renderFaq(i){document.getElementById('faqList').innerHTML=faqData[i].map((x,n)=>'<div class="faq-item '+(n===0?'open':'')+'"><div class="faq-question">'+x[0]+'<span>+</span></div><div class="faq-answer">'+rbUrl(x[1])+'</div></div>').join('');document.querySelectorAll('.faq-question').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')))}
 document.querySelectorAll('[data-faq]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-faq]').forEach(x=>x.classList.remove('active'));b.classList.add('active');renderFaq(+b.dataset.faq)}));
 document.querySelectorAll('.faq-question').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
 

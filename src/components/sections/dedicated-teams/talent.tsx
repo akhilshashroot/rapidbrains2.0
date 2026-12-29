@@ -15,7 +15,7 @@ export default function TalentSection() {
               </span>
             </h2>
             <p>
-              A sample of engineers available for dedicated team engagements. Rates are indicative.
+              A sample of onshore, nearshore and offshore engineers available for dedicated team engagements. Rates are indicative.
             </p>
           </div>
           {" "}

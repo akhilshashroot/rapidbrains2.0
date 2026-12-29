@@ -24,7 +24,7 @@ export default function SecuritySection() {
             </h2>
             {" "}
             <p style={{ margin: "0", maxWidth: "500px", fontSize: "17px", lineHeight: "1.6", color: "#85858b", textWrap: "pretty" }}>
-              Compliance is built into every hire, contract and payment on RapidBrains, so you can scale your tech team across borders with confidence.
+              Compliance is built into every hire, contract and payment on RapidBrains, so you can scale your tech team across borders with secure offshore talent and full confidence.
             </p>
             {" "}
             <p style={{ margin: "0", fontSize: "15px", lineHeight: "1.5", fontWeight: "700", color: "#111114" }}>

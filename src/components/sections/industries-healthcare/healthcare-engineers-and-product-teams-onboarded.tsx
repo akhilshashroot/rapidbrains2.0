@@ -35,7 +35,7 @@ export default function HealthcareEngineersAndProductTeamsOnboardedSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Pick what you’re building, see the team it needs and what it costs. Every engineer is vetted on interoperability, privacy and the quality evidence regulated health software requires.
+            Hire healthcare software developers for what you’re building: see the team it needs and what it costs. Every engineer is vetted on interoperability, privacy and the quality evidence regulated health software requires.
           </p>
           {" "}
           <div className="hod-hero-ctas">

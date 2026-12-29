@@ -37,7 +37,7 @@ export default function HireByTechnologyFrom500kVettedSection() {
             </h1>
             {" "}
             <p className="hod-lede">
-              Pick a language, framework or platform to see available talent, typical rates and how fast you can start. Every profile has passed 5-stage vetting, and talent can be onboarded in 24 hours.
+              Hire remote developers by technology. Pick a language, framework or platform to see available talent, typical rates and how fast you can start. Every profile has passed 5-stage vetting, and talent can be onboarded in 24 hours.
             </p>
             {" "}
           </div>

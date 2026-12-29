@@ -37,7 +37,7 @@ export default function TalentThatAlreadyKnowsYourIndustrySection() {
             </h1>
             {" "}
             <p className="hod-lede">
-              Find engineers who have built products in your sector and understand its rules, from PSD2 in payments to HIPAA and GDPR in healthcare. Less onboarding, fewer compliance surprises.
+              Find developers with industry experience who have built products in your sector and understand its rules, from PSD2 in payments to HIPAA and GDPR in healthcare. Less onboarding, fewer compliance surprises.
             </p>
             {" "}
           </div>

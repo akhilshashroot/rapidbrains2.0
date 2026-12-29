@@ -35,7 +35,7 @@ export default function EmployAnyoneAnywhereWithoutALocalSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Our Employer of Record service employs your chosen hire in their country, compliantly. We run the contract, payroll, taxes and benefits, and help you manage your hire. You direct the work and pay one flat monthly fee.
+            Our global Employer of Record service employs your chosen hire in their country, compliantly, so you can hire employees abroad without a local entity. We run the contract, payroll, taxes and benefits, and help you manage your hire. You direct the work and pay one flat monthly fee.
           </p>
           {" "}
           <div className="hod-actions">

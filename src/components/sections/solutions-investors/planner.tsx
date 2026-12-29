@@ -12,7 +12,7 @@ export default function PlannerSection() {
               for the deal stage.
             </h2>
             <p>
-              Pick a stage to load a typical team for a portfolio company, then make it yours.
+              Pick a stage to load typical engineering talent for portfolio companies, then make it yours.
             </p>
           </div>
           <p className="hod-split-aside">

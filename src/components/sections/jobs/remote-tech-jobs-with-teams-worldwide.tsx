@@ -35,7 +35,7 @@ export default function RemoteTechJobsWithTeamsWorldwideSection() {
           </h1>
           {" "}
           <p className="jb-lede">
-            Contract and full-time roles with companies in Germany, Europe, the US and beyond. Get vetted once, then apply with one profile.
+            Remote developer jobs, contract and full-time, with companies in Germany, Europe, the US and beyond. Get vetted once, then apply with one profile.
           </p>
           {" "}
           <form className="jb-search" id="jbSearch" role="search">

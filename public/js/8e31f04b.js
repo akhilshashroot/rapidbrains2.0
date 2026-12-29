@@ -13,7 +13,7 @@ $$('#faqList .faq-item').forEach(function(q){var h=$('.faq-question',q);function
 var form=$('#rbCbForm');
 if(form)form.addEventListener('submit',function(e){e.preventDefault();var bad=$$('input',form).filter(function(i){return !i.value.trim()||(i.type==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(i.value))});$$('input',form).forEach(function(i){i.classList.toggle('err',bad.indexOf(i)>-1)});if(bad.length){bad[0].focus();return}form.reset();toast("Thanks. We'll call you back within one business day. (Demo)")});
 var links=$$('.rbh-subnav a').map(function(a){return [a,document.getElementById(a.getAttribute('href').slice(1))]}).filter(function(p){return p[1]}),sn=$('.rbh-subnav'),first=(links[0]||[])[1],subIn=$('.rbh-subnav-in');
-function spy(){var y=scrollY+180,cur=null;links.forEach(function(p){if(p[1].getBoundingClientRect().top+scrollY<=y)cur=p[0]});var last=links[links.length-1][1];if(y>last.getBoundingClientRect().top+scrollY+last.offsetHeight)cur=null;
+function spy(){var y=scrollY+180,cur=null;links.forEach(function(p){if(rbNavReached(p[1]))cur=p[0]});var last=links[links.length-1][1];if(y>last.getBoundingClientRect().top+scrollY+last.offsetHeight)cur=null;
  links.forEach(function(p){var on=p[0]===cur;if(on&&!p[0].classList.contains('on')&&subIn)subIn.scrollTo({left:rbNavX(subIn,p[0]),behavior:'smooth'});p[0].classList.toggle('on',on)});
  var hv=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hh'))||78;if(sn)sn.classList.toggle('show',scrollY>8)}
 addEventListener('scroll',function(){requestAnimationFrame(spy)},{passive:true});spy();

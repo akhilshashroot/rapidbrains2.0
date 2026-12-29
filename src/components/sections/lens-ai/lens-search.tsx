@@ -18,7 +18,7 @@ export default function LensSearchSection() {
           </h2>
           {" "}
           <p>
-            Recruiters describe the role the way you would. Lens pulls out skills, seniority, location and headcount, then widens each skill to the technologies that matter, so strong candidates aren’t missed because of one keyword.
+            AI talent search starts in plain English. Recruiters describe the role the way you would. Lens pulls out skills, seniority, location and headcount, then widens each skill to the technologies that matter, so strong candidates aren’t missed because of one keyword.
           </p>
           {" "}
           <ul className="lx-points">

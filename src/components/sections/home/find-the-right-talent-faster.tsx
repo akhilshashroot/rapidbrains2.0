@@ -14,9 +14,9 @@ export default function FindTheRightTalentFasterSection() {
       </h1>
       {" "}
       <p className="hero-copy">
-        RapidBrains is an all-in-one platform to find, hire, and scale with the world’s top talent in 24 hours.
+        RapidBrains is an all-in-one talent platform to find, hire, and scale with the world’s top talent in 24 hours.
         <br />
-        Build global engineering teams through streamlined sourcing, vetting, onboarding, and ongoing support.
+        Hire remote tech talent and build global engineering teams, from sourcing and vetting to onboarding and ongoing support.
       </p>
       {" "}
       <a className="btn" href="#contact">

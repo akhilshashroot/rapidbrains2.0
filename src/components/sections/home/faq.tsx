@@ -1,3 +1,5 @@
+import { href } from "@/lib/paths";
+
 export default function FaqSection() {
   return (
     <section className="content-section" id="faq">
@@ -41,31 +43,59 @@ export default function FaqSection() {
               </span>
             </div>
             <div className="faq-answer">
-              RapidBrains is a technology talent platform. We source, screen and match technology professionals to your requirements, and support you through onboarding and beyond.
+              {"RapidBrains is a global tech talent platform with built-in Employer of Record. We help companies hire remote tech talent, from "}
+              <a href={href("/hire-on-demand/")}>
+                contract developers
+              </a>
+              {" and "}
+              <a href={href("/dedicated-teams/")}>
+                dedicated development teams
+              </a>
+              {" to "}
+              <a href={href("/hire-permanently/")}>
+                permanent hires
+              </a>
+              , and we handle contracts, payroll and compliance in 85+ countries.
             </div>
           </div>
           {" "}
           <div className="faq-item">
             <div className="faq-question">
-              How is RapidBrains different from a typical recruitment agency?
+              How is RapidBrains different from a recruitment agency or freelance platform?
               <span>
                 +
               </span>
             </div>
             <div className="faq-answer">
-              We focus on fit, not volume. Every shortlist is created through a structured process, LENS-assisted matching and review by our team, so you meet candidates who match your requirement.
+              {"Agencies send CVs and freelance platforms leave vetting to you. We pre-screen every professional through a 5-step vetting process, match them to your brief with "}
+              <a href={href("/lens-ai/")}>
+                Lens AI
+              </a>
+              , have a recruiter check every match, and stay with you after the hire for payroll, compliance and replacements.
             </div>
           </div>
           {" "}
           <div className="faq-item">
             <div className="faq-question">
-              Who makes the final hiring decision?
+              Does your talent communicate well and work in my time zone?
               <span>
                 +
               </span>
             </div>
             <div className="faq-answer">
-              You do. We recommend you interview and decide.
+              Yes. Written and verbal communication is assessed during vetting, and we match on working hours, so your talent can work your hours, overlap with CET or US time zones, or follow a shifted schedule.
+            </div>
+          </div>
+          {" "}
+          <div className="faq-item">
+            <div className="faq-question">
+              How do you protect our code, data and IP?
+              <span>
+                +
+              </span>
+            </div>
+            <div className="faq-answer">
+              Every engagement includes an NDA and IP assignment to you, signed before day one. Contracts are GDPR-compliant, and access to your systems is granted at onboarding and removed at offboarding.
             </div>
           </div>
           {" "}

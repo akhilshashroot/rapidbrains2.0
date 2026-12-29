@@ -54,7 +54,7 @@ export default function FasterShortlistsAFairerFeeSection() {
               </b>
               {" "}
               <p>
-                Developers, architects, data and AI specialists, engineering managers and technology leaders.
+                Direct hire recruitment for developers, architects, data and AI specialists, engineering managers and technology leaders.
               </p>
               {" "}
             </div>
@@ -128,7 +128,7 @@ export default function FasterShortlistsAFairerFeeSection() {
               </b>
               {" "}
               <p>
-                9% of annual gross base salary, invoiced when your hire starts, with a replacement guarantee.
+                9% of annual gross salary, invoiced when your hire starts, with a replacement guarantee.
               </p>
               {" "}
             </div>

@@ -20,7 +20,7 @@ export default function ScreeningSection() {
           </h2>
           {" "}
           <p>
-            Lens writes five role-specific questions from your job description, each with what a strong answer sounds like. An AI voice interviewer then runs the first-round screen at a time the candidate chooses, and returns the transcript, summary and scorecard.
+            For AI candidate screening, Lens writes five role-specific questions from your job description, each with what a strong answer sounds like. An AI voice interviewer then runs the first-round screen at a time the candidate chooses, and returns the transcript, summary and scorecard.
           </p>
           {" "}
           <ul className="lx-points">

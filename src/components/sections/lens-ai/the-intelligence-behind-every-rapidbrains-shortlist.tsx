@@ -34,7 +34,7 @@ export default function TheIntelligenceBehindEveryRapidbrainsShortlistSection() 
           </h1>
           {" "}
           <p className="hod-lede">
-            Lens AI is our in-house talent intelligence engine. It reads, matches, scores and screens talent against your exact requirements, and our recruiters review every profile before it reaches you.
+            Lens AI is our in-house talent intelligence engine for AI talent matching. It reads, matches, scores and screens talent against your exact requirements, and our recruiters review every profile before it reaches you.
           </p>
           {" "}
           <div className="hod-hero-ctas">

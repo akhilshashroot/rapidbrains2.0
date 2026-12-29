@@ -24,7 +24,7 @@ export default function TestimonialsSection() {
             </h2>
             {" "}
             <p>
-              RapidBrains is a trusted talent sourcing partner for more than 1.5K customers across 85+ countries.
+              RapidBrains is a trusted tech talent partner for more than 1.5K customers across 85+ countries, giving them access to global tech talent.
               <br className="tm-br" />
               Take a look at what Founders, CTOs, and talent leaders have to say about working with RapidBrains.
             </p>

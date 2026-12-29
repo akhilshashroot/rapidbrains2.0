@@ -35,7 +35,7 @@ export default function EnergySoftwareEngineersOnboardedIn24Section() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Pick your initiative, see the team it needs and what it costs. Every engineer is vetted on grid, metering and energy data systems, built to utility standards and security rules.
+            Hire energy software engineers for your initiative: see the team it needs and what it costs. Every engineer is vetted on grid, metering and energy data systems, built to utility standards and security rules.
           </p>
           {" "}
           <div className="hod-hero-ctas">
