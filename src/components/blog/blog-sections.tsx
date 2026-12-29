@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- static export serves images unoptimized */
 import type { BlogSection } from "@/lib/blog/types";
+import { imageSrc } from "@/lib/paths";
 import { Inline, Paragraphs, linkTarget } from "@/lib/blog/inline";
 
 /**
@@ -247,7 +248,7 @@ export function BlogSectionView({
       return (
         <figure className="bp-figure">
           <img
-            src={section.url}
+            src={imageSrc(section.url)}
             alt={section.alt}
             width={section.width ?? undefined}
             height={section.height ?? undefined}

@@ -1,6 +1,7 @@
 import "server-only";
 import http from "node:http";
 import https from "node:https";
+import { localizePostImages } from "./images";
 import type { BlogPost } from "./types";
 
 /**
@@ -60,7 +61,8 @@ async function fetchPosts(): Promise<BlogPost[]> {
   const posts = await getJson(`${base}/posts`, { "X-Blog-Key": key, Accept: "application/json" });
   if (!Array.isArray(posts)) throw new Error("Blog API sent an unexpected response.");
 
-  return posts as BlogPost[];
+  // Images are served by the site itself (public/blog/images), never from Grow.
+  return localizePostImages(posts as BlogPost[]);
 }
 
 /**

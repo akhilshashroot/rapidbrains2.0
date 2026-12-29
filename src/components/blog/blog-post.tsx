@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- static export serves images unoptimized */
 import { siteConfig } from "@/config/site";
-import { href } from "@/lib/paths";
+import { absoluteUrl, href, imageSrc } from "@/lib/paths";
 import { plainText } from "@/lib/blog/inline";
 import type { BlogCard, BlogPost, BlogSection } from "@/lib/blog/types";
 import { BlogSectionView } from "./blog-sections";
@@ -153,7 +153,7 @@ export function BlogPostHero({ post }: { post: BlogPost }) {
         {post.hero_image_url ? (
           <figure className="bp-banner">
             <img
-              src={post.hero_image_url}
+              src={imageSrc(post.hero_image_url)}
               alt={post.hero_image_alt || post.title}
               width={post.hero_image_width ?? 1200}
               height={post.hero_image_height ?? 630}
@@ -274,7 +274,7 @@ export function RelatedPosts({ posts }: { posts: BlogCard[] }) {
             <a className="bp-rel" key={p.slug} href={href(`/blog/${p.slug}/`)}>
               <div className="bp-rel-img">
                 {p.hero_image_url ? (
-                  <img src={p.hero_image_url} alt={p.hero_image_alt || p.title} loading="lazy" decoding="async" />
+                  <img src={imageSrc(p.hero_image_url)} alt={p.hero_image_alt || p.title} loading="lazy" decoding="async" />
                 ) : null}
               </div>
               <div>
@@ -323,7 +323,7 @@ export function blogJsonLd(post: BlogPost, url: string): object[] {
       image: post.hero_image_url
         ? {
             "@type": "ImageObject",
-            url: post.hero_image_url,
+            url: absoluteUrl(post.hero_image_url),
             width: post.hero_image_width ?? undefined,
             height: post.hero_image_height ?? undefined,
           }

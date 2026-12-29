@@ -1,4 +1,4 @@
-import { href } from "@/lib/paths";
+import { href, imageSrc } from "@/lib/paths";
 import { getPublishedPosts } from "@/lib/blog/api";
 
 /**
@@ -28,7 +28,7 @@ export default async function InsightsBlogData() {
     r: p.reading_minutes,
     d: escapeHtml(p.excerpt || ""),
     h: escapeHtml(href(`/blog/${p.slug}/`)),
-    ...(p.hero_image_url ? { im: escapeHtml(p.hero_image_url) } : {}),
+    ...(p.hero_image_url ? { im: escapeHtml(imageSrc(p.hero_image_url)) } : {}),
   }));
 
   const json = JSON.stringify(cards).replace(/</g, "\\u003c").replace(/\u2028|\u2029/g, "");

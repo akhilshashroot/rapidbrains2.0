@@ -24,6 +24,7 @@ import CallbackSection from "@/components/common/callback";
 import SiteFooter from "@/components/layout/site-footer";
 import { BlogPostBody, BlogPostHero, RelatedPosts, blogJsonLd, pickRelated } from "@/components/blog/blog-post";
 import { getPost, getPublishedPosts } from "@/lib/blog/api";
+import { absoluteUrl } from "@/lib/paths";
 
 /**
  * Blog posts written in Grow. Every published post is rendered to static HTML at build time;
@@ -53,7 +54,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const images = post.hero_image_url
     ? [
         {
-          url: post.hero_image_url,
+          url: absoluteUrl(post.hero_image_url),
           width: post.hero_image_width ?? undefined,
           height: post.hero_image_height ?? undefined,
           alt: post.hero_image_alt || post.title,

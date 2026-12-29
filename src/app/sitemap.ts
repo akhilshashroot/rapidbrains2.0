@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
 import { SITE_PATHS } from "@/constants/routes";
 import { getPublishedPosts } from "@/lib/blog/api";
+import { absoluteUrl } from "@/lib/paths";
 
 export const dynamic = "force-static";
 
@@ -20,7 +21,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: p.updated_at || p.published_at,
       changeFrequency: "monthly",
       priority: 0.7,
-      images: p.hero_image_url ? [p.hero_image_url] : undefined,
+      images: p.hero_image_url ? [absoluteUrl(p.hero_image_url)] : undefined,
     }));
 
   return [...pages, ...posts];

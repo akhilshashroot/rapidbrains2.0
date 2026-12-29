@@ -43,3 +43,6 @@ next-env.d.ts
 # env files must never be committed
 .env
 .env.*
+
+# blog images downloaded from Grow at build time (src/lib/blog/images.ts)
+/public/blog/images/
