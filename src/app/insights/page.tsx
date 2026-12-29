@@ -22,6 +22,7 @@ import LibrarySection from "@/components/sections/insights/library";
 import InplayerSection from "@/components/sections/insights/inplayer";
 import CallbackSection from "@/components/common/callback";
 import SiteFooter from "@/components/layout/site-footer";
+import InsightsBlogData from "@/components/blog/insights-blog-data";
 
 export const metadata: Metadata = {
   "title": {
@@ -56,6 +57,7 @@ export default function InsightsPage() {
         <main id="top" className="in-h-page">
           <InsightsForHiringAndBuildingGlobalSection />
           <LibrarySection />
+          <InsightsBlogData />
         </main>
         <div className="sf-scrim" id="inScrim" />
         <div className="sf-modal in-modal" id="inModal" role="dialog" aria-modal="true" aria-label="Details">
