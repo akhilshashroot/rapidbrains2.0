@@ -20,7 +20,7 @@ export default function RolesSection() {
           </div>
           {" "}
           <p>
-            Pick a category to see typical salaries by seniority for remote talent. Your one-time fee is 9% of the hire’s annual gross base salary.
+            Pick a category to see typical salaries by seniority for remote talent. Your one-time fee is 9% of the hire’s annual gross salary.
           </p>
           {" "}
         </div>
@@ -129,7 +129,7 @@ export default function RolesSection() {
             </label>
             {" "}
             <label>
-              {"Annual gross base salary "}
+              {"Annual gross salary "}
               <output id="cmpSalOut">
                 —
               </output>

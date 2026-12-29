@@ -1,0 +1,38 @@
+.rb-lang{position:relative;display:inline-flex;align-items:center}
+.rb-lang-btn{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:8px 10px;margin:0 -2px;border-radius:999px;cursor:pointer;font:inherit;color:inherit;line-height:1}
+.rb-lang-btn:hover,.rb-lang.open .rb-lang-btn{background:rgba(17,17,20,.06)}
+.rb-lang-btn:focus-visible{outline:2px solid #111;outline-offset:2px}
+.rb-lang-menu{position:absolute;right:0;top:calc(100% + 10px);min-width:210px;background:#fff;border-radius:14px;padding:6px;box-shadow:0 0 0 1px rgba(17,17,20,.07),0 18px 44px rgba(20,20,30,.14);display:none;z-index:60}
+.rb-lang.open .rb-lang-menu{display:block}
+.rb-lang-menu a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:9px 12px;border-radius:9px;font-size:14px;font-weight:500;color:#1a1a1e;text-decoration:none;white-space:nowrap}
+.rb-lang-menu a:hover{background:#f4f4f6}
+.rb-lang-menu a.on{font-weight:600}
+.rb-lang-menu i{font-style:normal;color:#111}
+.rb-lang-menu small{font-size:11px;font-weight:500;color:#9a9aa2}
+.rb-lang-note{font-size:12px;color:#8b8b93;padding:8px 12px 4px;display:none}
+.rb-lang-menu .rb-lang-note.show{display:block}
+@media(max-width:760px){.rb-lang{width:100%;flex-direction:column;align-items:flex-start}
+.rb-lang-menu{position:static;box-shadow:none;padding:4px 0 0;min-width:0;width:100%}
+.rb-lang-btn{margin:0;padding:6px 0}}
+.rb-lang-h{margin:0;padding:8px 12px 4px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#9a9aa2}
+.rb-lang-h2{margin-top:6px;border-top:1px solid rgba(17,17,20,.07);padding-top:12px}
+.rb-lang-cur{display:flex;gap:4px;padding:2px 8px 8px}
+.rb-lang-cur button{all:unset;cursor:pointer;font-size:13px;font-weight:500;color:#55555c;padding:7px 11px;border-radius:999px;white-space:nowrap;transition:background .2s,color .2s}
+.rb-lang-cur button i{font-style:normal;color:inherit}
+.rb-lang-cur button:hover{background:#f3f1f7;color:#111114}
+.rb-lang-cur button.on{background:#111114;color:#fff}
+.rb-lang-cur button:focus-visible{outline:2px solid #111114;outline-offset:2px}
+.rb-curpill{position:fixed;right:14px;top:50%;z-index:55;display:flex;flex-direction:column;gap:2px;padding:3px;border-radius:14px;background:rgba(255,255,255,.96);box-shadow:0 0 0 1px rgba(17,17,20,.08),0 6px 18px rgba(40,30,90,.08);font-family:inherit;opacity:0;pointer-events:none;transform:translate(8px,-50%);transition:opacity .25s,transform .25s}
+.rb-curpill.show{opacity:1;pointer-events:auto;transform:translate(0,-50%)}
+.rb-curpill>span{display:none}
+.rb-curpill button{all:unset;box-sizing:border-box;cursor:pointer;height:28px;padding:0 9px;border-radius:11px;display:flex;align-items:center;gap:4px;color:#6b6b72;font-size:11.5px;font-weight:600;letter-spacing:.02em;line-height:1;white-space:nowrap;transition:background .2s,color .2s}
+.rb-curpill button b{font-size:12px;font-weight:600;width:8px;text-align:center}
+.rb-curpill button small{font-size:inherit;font-weight:inherit}
+.rb-curpill button:hover{background:#f3f1f7;color:#111114}
+.rb-curpill button.on{background:#111114;color:#fff}
+.rb-curpill button:focus-visible{outline:2px solid #111114;outline-offset:2px}
+@media(max-width:760px){.rb-curpill{right:8px}
+.rb-curpill button{height:26px;padding:0 7px;font-size:11px}
+.rb-lang-cur{padding:2px 0 8px}
+.rb-lang-h{padding-left:0}
+.rb-lang-h2{padding-top:10px}}

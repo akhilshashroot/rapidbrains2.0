@@ -64,11 +64,11 @@ export default function ProofSection() {
             <div className="proof-banner-content" data-comment-anchor="cba8b50aa2-div">
               {" "}
               <h3>
-                Right Talent for the Right Project
+                Find Tech Talent That Fits Your Project
               </h3>
               {" "}
               <p style={{ maxWidth: "min(92%,780px)", lineHeight: "1.55" }}>
-                With Lens Ai, RapidBrains instantly matches your requirements with the right tech talent that possess the needed expertise and qualifications to take on your project.
+                RapidBrains instantly matches your requirements with pre-screened remote tech talent, from engineers and designers to data and AI specialists, with the expertise to take on your project.
               </p>
               {" "}
               <a className="btn" href="#contact">

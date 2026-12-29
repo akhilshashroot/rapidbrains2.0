@@ -35,7 +35,7 @@ export default function SaasEngineersAndProductTeamsOnboardedSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Pick what you’re building, see the team it needs, what it costs and how much further your engineering budget goes. Every engineer is vetted on SaaS stacks, multi-tenant architecture and secure delivery.
+            Hire SaaS developers for what you’re building: see the team it needs, what it costs and how much further your engineering budget goes. Every engineer is vetted on SaaS stacks, multi-tenant architecture and secure delivery.
           </p>
           {" "}
           <div className="hod-hero-ctas">

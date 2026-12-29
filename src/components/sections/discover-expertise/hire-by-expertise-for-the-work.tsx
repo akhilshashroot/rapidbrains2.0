@@ -37,7 +37,7 @@ export default function HireByExpertiseForTheWorkSection() {
             </h1>
             {" "}
             <p className="hod-lede">
-              Start from the job to be done: a cloud migration, a security review, an ERP rollout. We match specialists who have delivered the same kind of project before, with references to prove it.
+              Hire technology specialists by the job to be done: a cloud migration, a security review, an ERP rollout. We match specialists who have delivered the same kind of project before, with references to prove it.
             </p>
             {" "}
           </div>

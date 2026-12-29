@@ -12,7 +12,7 @@ export default function PlannerSection() {
               for the gap you need to fill.
             </h2>
             <p>
-              Pick a goal to load a typical specialist team, then make it yours.
+              Pick a goal to load a typical team of specialist engineers for software companies, then make it yours.
             </p>
           </div>
           <p className="hod-split-aside">

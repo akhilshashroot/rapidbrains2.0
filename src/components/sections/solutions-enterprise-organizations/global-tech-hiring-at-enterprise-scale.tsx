@@ -35,7 +35,7 @@ export default function GlobalTechHiringAtEnterpriseScaleSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            One partner for contract, team and permanent tech hiring in 85+ countries, with one contract, consolidated reporting and employment that passes procurement and audit.
+            One partner for enterprise IT staffing: contract, team and permanent tech hiring in 85+ countries, with one contract, consolidated reporting and employment that passes procurement and audit.
           </p>
           {" "}
           <div className="hod-hero-ctas">

@@ -22,25 +22,25 @@ export default function TermsBuiltForFoundersSection() {
           {" "}
           <div>
             <b>
-              24 h
+              24h
             </b>
             <span>
-              Talent onboarded
+              Matched talent
             </span>
             <p>
-              Matched, interviewed and working in your tools by hour 24.
+              Receive matched contract profiles in as little as 24 hours.
             </p>
           </div>
           {" "}
           <div>
             <b>
-              20 h
+              20h
             </b>
             <span>
-              Minimum per week
+              Part-time flexibility
             </span>
             <p>
-              Start part-time and scale to full-time when you’re ready. [confirm]
+              Start with 20 hours per week and scale to full-time as needed.
             </p>
           </div>
           {" "}
@@ -49,10 +49,10 @@ export default function TermsBuiltForFoundersSection() {
               $0
             </b>
             <span>
-              Hiring fee
+              Placement fees
             </span>
             <p>
-              Pay for time worked, not for the search.
+              Pay for contracted hours, not the recruitment process.
             </p>
           </div>
           {" "}
@@ -61,10 +61,10 @@ export default function TermsBuiltForFoundersSection() {
               Monthly
             </b>
             <span>
-              Billing, no lock-in
+              Predictable billing
             </span>
             <p>
-              One invoice a month. Scale up or down any month.
+              One monthly invoice, with flexibility to scale under agreed terms. No lock-in.
             </p>
           </div>
           {" "}
@@ -73,22 +73,22 @@ export default function TermsBuiltForFoundersSection() {
               Free
             </b>
             <span>
-              Replacement
+              Replacement support
             </span>
             <p>
-              Not the right fit? We replace them at no cost. [confirm terms]
+              If a contractor isn’t the right fit, we help find a replacement without an additional recruitment fee, subject to agreed terms.
             </p>
           </div>
           {" "}
           <div>
             <b>
-              100%
+              Your IP
             </b>
             <span>
-              Your IP
+              Protected by design
             </span>
             <p>
-              NDA and IP assignment to you from day one.
+              Confidentiality agreements and IP assignment for deliverables under your contract.
             </p>
           </div>
           {" "}

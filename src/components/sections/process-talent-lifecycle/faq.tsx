@@ -62,11 +62,7 @@ export default function FaqSection() {
               </span>
             </div>
             <div className="faq-answer">
-              {"Yes. After "}
-              <mark className="ph" title="Sample data, confirm before launch">
-                3 months
-              </mark>
-              {" you can move a contractor to your payroll or keep them employed through our EOR."}
+              Yes. After 6 months you can move a contractor to your payroll or keep them employed through our EOR.
             </div>
           </div>
           {" "}

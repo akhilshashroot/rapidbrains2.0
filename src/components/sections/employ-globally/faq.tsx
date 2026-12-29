@@ -38,7 +38,7 @@ export default function FaqSection() {
               </span>
             </div>
             <div className="faq-answer">
-              Yes. Our EOR service starts from a minimum of 10 employees. A short minimum term applies, then billing runs month to month, with no long lock-in.
+              No. You can employ a single person through our EOR. A short minimum term applies, then billing runs month to month, with no long lock-in.
             </div>
           </div>
           {" "}

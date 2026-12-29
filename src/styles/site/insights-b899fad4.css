@@ -17,3 +17,10 @@ html body .in-feat-pod--ban .in-pod-ban .in-pod-ban-img{object-fit:contain;objec
 html body #inPlayer.has-audio .in-p-bar{display:block!important;cursor:pointer;height:5px}
 html body #inPlayer .in-p-time{display:none;font-size:12px;font-weight:600;color:#8b8b93;font-variant-numeric:tabular-nums;white-space:nowrap}
 html body #inPlayer.has-audio .in-p-time{display:inline}
+.in-soon{flex:none;font-size:11.5px;font-weight:700;color:#6b6b72;background:#f4f3f6;border-radius:999px;padding:7px 12px;white-space:nowrap}
+div.in-vid,div.in-feat-vid{cursor:default}
+.in-vframe--on{overflow:hidden;padding:0;background:#111114;align-items:center}
+.in-vframe--on iframe,.in-vframe--on video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.in-soon--wp{margin-top:auto;align-self:flex-start}
+.in-modal .in-gate-err{margin:0;font-size:13px;color:#b3261e}
+.sf-mform .btn:disabled{opacity:.6;cursor:default}

@@ -9,7 +9,9 @@ import {
   type CaseStudyCard,
 } from "@/lib/case-studies";
 import { fetchFaqs, type FaqCategory } from "@/lib/faqs";
+import { fetchMedia, showCoverCopy, type Media, type MediaKind } from "@/lib/media";
 import { BASE_PATH } from "@/lib/paths";
+import { fetchWhitepapers, requestWhitepaper, type Whitepaper } from "@/lib/whitepapers";
 
 declare global {
   interface Window {
@@ -18,6 +20,10 @@ declare global {
     rbGo: (url: string) => void;
     rbCaseStudies: () => Promise<CaseStudyCard[]>;
     rbFaqs: () => Promise<FaqCategory[]>;
+    rbWhitepapers: () => Promise<Whitepaper[]>;
+    rbRequestWhitepaper: typeof requestWhitepaper;
+    rbMedia: (kind: MediaKind) => Promise<Media[]>;
+    rbCoverCopy: (image: HTMLImageElement) => void;
     rbCaseStudyImage: (url: string) => string;
     rbImageCopy: (image: HTMLImageElement) => void;
     rbScriptsStarted?: boolean;
@@ -87,13 +93,19 @@ export default function PageScripts({ scripts }: { scripts: string[] }) {
     window.rbGo = (url) => window.location.assign(rbUrl(url));
     window.rbCaseStudies = fetchCaseStudies;
     window.rbFaqs = fetchFaqs;
+    window.rbMedia = fetchMedia;
+    window.rbWhitepapers = fetchWhitepapers;
+    window.rbRequestWhitepaper = requestWhitepaper;
+    window.rbCoverCopy = showCoverCopy;
     window.rbCaseStudyImage = caseStudyImage;
     window.rbImageCopy = showImageCopy;
     bindInlineHandlers();
     // On window, so it runs after every handler on the form or document.
     window.addEventListener("submit", preventUnhandledSubmit);
 
-    let pending = scripts.length;
+    // The currency switch comes last: it converts what the page's own scripts wrote in dollars.
+    const sources = [...scripts, "/js/currency.js"];
+    let pending = sources.length;
     const done = () => {
       if (--pending) return;
       window.rbReady = (callback) => callback();
@@ -104,7 +116,7 @@ export default function PageScripts({ scripts }: { scripts: string[] }) {
       if (location.hash) setTimeout(scrollToHash, 250);
     };
 
-    for (const src of scripts) {
+    for (const src of sources) {
       const script = document.createElement("script");
       script.src = BASE_PATH + src;
       script.async = false;

@@ -35,7 +35,7 @@ export default function PermanentTechHiresForAOneSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            We find, vet and help you close permanent engineers, specialists and technology leaders for your own payroll. You get a shortlist in days and pay only when your hire starts.
+            We find, vet and help you hire full-time developers, permanent engineers, specialists and technology leaders for your own payroll. You get a shortlist in days and pay only when your hire starts.
           </p>
           {" "}
           <div className="hod-actions">
@@ -74,7 +74,7 @@ export default function PermanentTechHiresForAOneSection() {
                 <dd>
                   9%
                   <small>
-                    {" of annual gross base salary, one-time"}
+                    {" of annual gross salary, one-time"}
                   </small>
                 </dd>
               </div>

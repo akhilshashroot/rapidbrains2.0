@@ -35,7 +35,7 @@ export default function SpecialistEngineersForTechCompaniesOnboardedSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Add the specialists your teams are missing, from AI and platform to security and data, without pausing delivery or lowering your hiring bar.
+            Add engineering capacity with the specialists your teams are missing, from AI and platform to security and data, without pausing delivery or lowering your hiring bar.
           </p>
           {" "}
           <div className="hod-hero-ctas">

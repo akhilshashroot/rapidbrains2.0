@@ -15,7 +15,7 @@ export default function TalentSection() {
               </span>
             </h2>
             <p>
-              A sample of engineers open to on-demand engagements. Rates are indicative.
+              A sample of on-demand developers and engineers open to contract work. Rates are indicative.
             </p>
           </div>
           {" "}

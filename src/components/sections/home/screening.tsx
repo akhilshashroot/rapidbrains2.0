@@ -67,7 +67,7 @@ export default function ScreeningSection() {
                 Only the best make it to our talent pool.
               </h3>
               <p>
-                RapidBrains follows a rigorous 5-step vetting process led by industry experts ensuring every talent added to our talent pool passes our standard or requirements pre-set for each role and expertise.
+                RapidBrains follows a rigorous 5-step vetting process led by industry experts, ensuring every professional added to our global talent pool meets the standards set for each role and area of expertise.
               </p>
               <div className="feature-points">
                 <span>
@@ -167,7 +167,7 @@ export default function ScreeningSection() {
                 RapidBrains Talent
               </h3>
               <p>
-                Candidates who pass every step are then added into our talent pool.
+                Candidates who pass every step are added to our talent pool.
               </p>
             </article>
             {" "}

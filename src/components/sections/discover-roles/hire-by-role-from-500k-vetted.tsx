@@ -37,7 +37,7 @@ export default function HireByRoleFrom500kVettedSection() {
             </h1>
             {" "}
             <p className="hod-lede">
-              Choose the role you need to fill, from backend engineers to solutions architects. Each profile is assessed against the responsibilities of that role, not only the tools on the CV.
+              Hire engineers by role, from backend engineers to solutions architects. Each profile is assessed against the responsibilities of that role, not only the tools on the CV.
             </p>
             {" "}
           </div>

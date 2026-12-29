@@ -42,9 +42,7 @@ export const PAGE_ROUTES: Record<string, string> = {
 export const SCRIPT_ASSETS: Record<string, string> = {
   "__RBA_0__": "/assets/12771775.jpg",
   "__RBA_1__": "/assets/63f76d4e.jpg",
-  "__RBA_2__": "/assets/896d7c01.jpg",
-  "__RBD_b0d24a1a9e__": "/assets/53398026.jpg",
-  "__RBKEY_a0d24f1a2e": "/assets/6d71b56e.mp3"
+  "__RBA_2__": "/assets/896d7c01.jpg"
 };
 
 export const SITE_PATHS = [

@@ -519,7 +519,7 @@ export default function WhatTeamsUseOurEorToSection() {
                   Hourly, all-inclusive
                 </div>
                 <div className="cmp-cell cmp-last">
-                  9% of annual gross base salary, one-time
+                  9% of annual gross salary, one-time
                 </div>
                 <div className="cmp-cell cmp-rb cmp-last">
                   From $199 per employee/month, plus employment costs

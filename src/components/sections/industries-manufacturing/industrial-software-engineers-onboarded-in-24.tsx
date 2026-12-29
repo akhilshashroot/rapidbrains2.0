@@ -35,7 +35,7 @@ export default function IndustrialSoftwareEngineersOnboardedIn24Section() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Pick your initiative, see the team it needs and what it costs. Every engineer is vetted on shop-floor systems, industrial data and the integration work that links plant and enterprise.
+            Hire manufacturing software engineers for your initiative: see the team it needs and what it costs. Every engineer is vetted on shop-floor systems, industrial data and the integration work that links plant and enterprise.
           </p>
           {" "}
           <div className="hod-hero-ctas">

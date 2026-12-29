@@ -513,7 +513,7 @@ export default function FromProductLaunchToLongTermSection() {
                   Hourly, all-inclusive
                 </div>
                 <div className="cmp-cell cmp-last">
-                  9% of annual gross base salary, one-time
+                  9% of annual gross salary, one-time
                 </div>
                 <div className="cmp-cell cmp-rb cmp-last">
                   From $3,999/engineer/month

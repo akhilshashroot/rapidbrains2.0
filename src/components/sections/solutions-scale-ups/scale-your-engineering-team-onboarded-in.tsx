@@ -35,7 +35,7 @@ export default function ScaleYourEngineeringTeamOnboardedInSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Your roadmap is growing faster than recruiting can keep up. Add vetted engineers, whole squads and engineering leaders on predictable monthly costs.
+            Your roadmap is growing faster than recruiting can keep up. Hire tech talent for scale-ups: vetted engineers, whole engineering squads and engineering leaders on predictable monthly costs.
           </p>
           {" "}
           <div className="hod-hero-ctas">

@@ -43,7 +43,7 @@ export default function TheStartupOptionsComparedSection() {
               </div>
               {" "}
               <div className="cmp-label">
-                Time to first engineer
+                Time to first engineer shortlist
               </div>
               <div className="cmp-cell">
                 Days, you screen
@@ -107,19 +107,19 @@ export default function TheStartupOptionsComparedSection() {
               </div>
               {" "}
               <div className="cmp-label cmp-last">
-                Path to full team
+                Long-term team scaling
               </div>
               <div className="cmp-cell cmp-last">
-                None
+                Build and coordinate freelancers individually
               </div>
               <div className="cmp-cell cmp-last">
-                Stays with agency
+                Expand through the agency’s delivery model
               </div>
               <div className="cmp-cell cmp-last">
-                You build it
+                Build and manage your team in-house
               </div>
               <div className="cmp-cell cmp-rb cmp-last">
-                Teams, permanent and EOR built in
+                Scale from individual contractors to dedicated teams, permanent hires and EOR, through one partner
               </div>
               {" "}
             </div>

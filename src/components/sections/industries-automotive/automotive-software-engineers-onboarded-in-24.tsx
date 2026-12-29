@@ -35,7 +35,7 @@ export default function AutomotiveSoftwareEngineersOnboardedIn24Section() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Pick your programme, see the team it needs and what it costs. Every engineer is vetted on embedded, safety-critical and connected-vehicle work, from ECU to cloud.
+            Hire automotive software engineers for your programme: see the team it needs and what it costs. Every engineer is vetted on embedded, safety-critical and connected-vehicle work, from ECU to cloud.
           </p>
           {" "}
           <div className="hod-hero-ctas">

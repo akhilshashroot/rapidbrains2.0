@@ -15,7 +15,7 @@ export default function TalentSection() {
               </span>
             </h2>
             <p>
-              A sample of vetted candidates looking for permanent positions. Expected salaries are indicative.
+              A sample of pre-vetted developers looking for permanent positions. Expected salaries are indicative.
             </p>
           </div>
           {" "}

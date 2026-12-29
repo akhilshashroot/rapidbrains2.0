@@ -35,7 +35,7 @@ export default function FintechEngineersAndProductTeamsOnboardedSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Pick what you’re building, see the team it needs and what it costs. Every engineer is vetted on payment flows, ledgers, security and the compliance work regulated finance demands.
+            Hire fintech developers for what you’re building: see the team it needs and what it costs. Every engineer is vetted on payment flows, ledgers, security and the compliance work regulated finance demands.
           </p>
           {" "}
           <div className="hod-hero-ctas">

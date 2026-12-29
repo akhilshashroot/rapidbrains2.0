@@ -18,7 +18,7 @@ export default function StagesSection() {
             </h2>
           </div>
           <p>
-            Six stages from your first click to ongoing work.
+            Six stages from your first click to ongoing work: our developer application process, explained.
           </p>
         </div>
         {" "}

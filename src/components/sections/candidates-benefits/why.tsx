@@ -58,7 +58,7 @@ export default function WhySection() {
                 Serious clients
               </b>
               <p>
-                Funded start-ups, scale-ups and enterprises with real, long-term work.
+                Work with international companies: funded start-ups, scale-ups and enterprises with real, long-term work.
               </p>
             </div>
             {" "}

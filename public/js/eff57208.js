@@ -123,7 +123,7 @@ if(form)form.addEventListener('submit',function(e){e.preventDefault();var bad=$$
 /* scroll spy + sticky bar */
 var groups=[$$('.rbh-subnav a'),$$('.rbh-toc > a')].map(function(ls){return ls.map(function(a){return [a,document.getElementById(a.getAttribute('href').slice(1))]}).filter(function(p){return p[1]})});
 var bar=$('#rbhBar'),hero=$('#hire-hero'),cbs=$('#callback'),subIn=$('.rbh-subnav-in');
-function spy(){var y=scrollY+180;groups.forEach(function(g,gi){var cur=null;g.forEach(function(p){if(p[1].getBoundingClientRect().top+scrollY<=y)cur=p[0]});
+function spy(){var y=scrollY+180;groups.forEach(function(g,gi){var cur=null;g.forEach(function(p){if(rbNavReached(p[1]))cur=p[0]});
  if(gi===0&&g.length){var last=g[g.length-1][1];if(y>last.getBoundingClientRect().top+scrollY+last.offsetHeight)cur=null}
  g.forEach(function(p){var on=p[0]===cur;if(on&&gi===0&&!p[0].classList.contains('on')&&subIn)subIn.scrollTo({left:rbNavX(subIn,p[0]),behavior:'smooth'});p[0].classList.toggle('on',on)})});
  var sn=$('.rbh-subnav'),why=$('#why-rapidbrains');if(sn&&why){var hv=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hh'))||78;sn.classList.toggle('show',why.getBoundingClientRect().top<=hv+120)}

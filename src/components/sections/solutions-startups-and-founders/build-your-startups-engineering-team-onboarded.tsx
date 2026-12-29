@@ -28,19 +28,19 @@ export default function BuildYourStartupsEngineeringTeamOnboardedSection() {
           </nav>
           {" "}
           <h1>
-            {"Build your startup’s engineering team, "}
+            {"Build your engineering team. "}
             <span>
-              onboarded in 24 hours.
+              Extend your runway.
             </span>
           </h1>
           {" "}
           <p className="hod-lede">
-            Pick your stage, see the team you need, what it costs and how much runway it saves. Then grow with one partner, from your first engineer to a full team, permanent hires and global employment.
+            Pick your stage, see the team you need, what it costs and how much runway it saves. From your first engineer to a dedicated product team, access vetted global talent that aligns with your growth stage, budget and product roadmap. Accelerate development, preserve capital and scale with one trusted talent partner.
           </p>
           {" "}
           <div className="hod-hero-ctas">
-            <a className="btn" href="#callback">
-              Book a Call
+            <a className="btn" href="#planner">
+              Explore Your Team Options
             </a>
           </div>
           {" "}
@@ -52,9 +52,8 @@ export default function BuildYourStartupsEngineeringTeamOnboardedSection() {
             <span className="bz-eb">
               Seed / MVP team
             </span>
-            <span className="bz-live">
-              <i />
-              Ready in 24 h
+            <span className="bz-live" style={{ color: "#6b6b73" }}>
+              Illustrative team configuration
             </span>
           </div>
           {" "}
@@ -78,9 +77,9 @@ export default function BuildYourStartupsEngineeringTeamOnboardedSection() {
               73%
             </strong>
             <span>
-              lower monthly cost
+              estimated monthly saving
               <br />
-              than hiring locally
+              vs hiring the same team locally
             </span>
           </div>
           {" "}
@@ -115,6 +114,10 @@ export default function BuildYourStartupsEngineeringTeamOnboardedSection() {
             </div>
             {" "}
           </div>
+          {" "}
+          <p className="bz-note" style={{ margin: "16px 0 0", fontSize: "11.5px", lineHeight: "1.5", color: "#8b8b93" }}>
+            Estimated cost comparison: mid- to senior-level RapidBrains talent based in India, compared with US salaries plus 25% employer costs and a 20% recruitment fee.
+          </p>
           {" "}
         </div>
         {" "}

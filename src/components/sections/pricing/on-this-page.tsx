@@ -3,7 +3,7 @@ export default function OnThisPageSection() {
     <nav className="rbh-subnav" aria-label="On this page">
       <div className="rbh-subnav-in">
         <a href="#plans">
-          Plans
+          Hiring models
         </a>
         <a href="#comparison">
           Compare services
@@ -20,29 +20,6 @@ export default function OnThisPageSection() {
         <a href="#faq">
           FAQ
         </a>
-        <div className="pr-cur-sn" role="group" aria-label="Currency">
-          <span>
-            Prices in
-          </span>
-          <button type="button" data-c="EUR" aria-label="Euro">
-            EUR
-            <i>
-              {" €"}
-            </i>
-          </button>
-          <button type="button" data-c="USD" aria-label="US dollar">
-            USD
-            <i>
-              {" $"}
-            </i>
-          </button>
-          <button type="button" data-c="GBP" aria-label="British pound">
-            GBP
-            <i>
-              {" £"}
-            </i>
-          </button>
-        </div>
       </div>
     </nav>
   );

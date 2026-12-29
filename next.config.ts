@@ -8,7 +8,24 @@ const basePath =
   isGitHubActions && repository && !isUserSite ? `/${repository}` : "";
 
 const nextConfig: NextConfig = {
-  output: "export",
+  // GitHub Pages can only host static files. Everywhere else the site runs as a Node server
+  // (`next start`), which receives the files uploaded in the CRM: src/app/api/media.
+  ...(isGitHubActions
+    ? { output: "export" as const }
+    : {
+        // Files named *.server.ts are routes only when there is a server.
+        pageExtensions: ["tsx", "ts", "jsx", "js", "server.ts"],
+        rewrites: async () => ({
+          beforeFiles: [],
+          afterFiles: [],
+          fallback: [
+            {
+              source: "/assets/:folder(insights-media|case-studies|whitepapers)/:file",
+              destination: "/api/media/:folder/:file",
+            },
+          ],
+        }),
+      }),
   images: { unoptimized: true },
   trailingSlash: true,
 

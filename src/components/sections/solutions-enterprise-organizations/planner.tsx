@@ -12,7 +12,7 @@ export default function PlannerSection() {
               for your programme.
             </h2>
             <p>
-              Pick a programme to load a typical enterprise team, then make it yours.
+              Pick a programme to load a typical enterprise staff augmentation team, then make it yours.
             </p>
           </div>
           <p className="hod-split-aside">

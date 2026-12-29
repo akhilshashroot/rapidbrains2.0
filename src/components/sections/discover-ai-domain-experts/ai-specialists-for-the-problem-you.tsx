@@ -37,7 +37,7 @@ export default function AiSpecialistsForTheProblemYouSection() {
             </h1>
             {" "}
             <p className="hod-lede">
-              Find people who have shipped AI to production, not only built demos. Match on the use case, from RAG search and agents to vision and forecasting, plus domain evaluators for model training.
+              Hire AI engineers who have shipped AI to production, not only built demos. Match on the use case, from RAG search and agents to vision and forecasting, plus domain evaluators for model training.
             </p>
             {" "}
           </div>

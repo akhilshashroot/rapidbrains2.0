@@ -272,7 +272,7 @@ export default function WhatTeamsUsePermanentHiringToSection() {
                 </em>
               </strong>
               <p>
-                Of the hire’s annual gross base salary, one-time.
+                Of the hire’s annual gross salary, one-time.
               </p>
             </div>
             {" "}
@@ -519,7 +519,7 @@ export default function WhatTeamsUsePermanentHiringToSection() {
                   From $199 per employee/month, plus employment costs
                 </div>
                 <div className="cmp-cell cmp-rb cmp-last">
-                  9% of annual gross base salary, one-time
+                  9% of annual gross salary, one-time
                 </div>
                 {" "}
               </div>
@@ -592,7 +592,7 @@ export default function WhatTeamsUsePermanentHiringToSection() {
                   Posting fees
                 </div>
                 <div className="cmp-cell cmp-rb">
-                  9% of annual gross base salary
+                  9% of annual gross salary
                 </div>
                 {" "}
                 <div className="cmp-label">

@@ -35,7 +35,7 @@ export default function DedicatedEngineeringTeamsBuiltAroundYourSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            Build a dedicated, cross-functional team of vetted engineers from across the globe. Integrated into your workflows, aligned with your product priorities and scalable as your business evolves. We manage talent acquisition, onboarding and workforce administration, while you retain control of your product and technical direction.
+            Hire dedicated development teams of vetted, cross-functional engineers from across the globe. Integrated into your workflows, aligned with your product priorities and scalable as your business evolves. We manage talent acquisition, onboarding and workforce administration, while you retain control of your product and technical direction.
           </p>
           {" "}
           <div className="hod-actions">

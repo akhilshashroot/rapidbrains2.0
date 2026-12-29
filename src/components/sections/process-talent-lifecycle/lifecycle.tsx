@@ -21,7 +21,7 @@ export default function LifecycleSection() {
           </div>
           {" "}
           <p className="rbh-lede">
-            17 sub-processes across four stages. Pick a stage, then a step, to see what we check, what you get and who owns it.
+            Talent lifecycle management across four stages and 17 sub-processes. Pick a stage, then a step, to see what we check, what you get and who owns it.
           </p>
           {" "}
         </div>

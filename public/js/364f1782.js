@@ -2,18 +2,22 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const U=(id,w=800,h=500)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=75`;
 const IMG=['1522071820081-009f0129c71c','1552664730-d307ca884978','1497366754035-f200968a6e72','1521737604893-d14cc237f11d','1551434678-e076c223a692','1553877522-43269d4ea984','1504384308090-c894fdcc538d','1517694712202-14dd9538aa97','1600880292203-757bb62b4baf','1531482615713-2afd69097998','1556761175-5973dc0f32e7','1542744173-8e7e53415bb0'];
-const PH=['1500648767791-00dcc994a43e','1573496359142-b8d87734a5a2','1507003211169-0a1dd7228f2d','1580489944761-15a19d654956','1506794778202-cad84cf45f1d','1494790108377-be9c29b29330','1519085360753-af0119f7cbe7','1438761681033-6461ffad8d80'];
 const img=(i,w,h)=>`<img src="${U(IMG[i%IMG.length],w,h)}" alt="" loading="lazy" onerror="this.remove()">`;
-const ph=i=>`<img src="${U(PH[i%PH.length],160,160)}" alt="" loading="lazy" onerror="this.remove()">`;
 
-// ---- case studies and FAQs come from the CRM; their text is escaped wherever it is put in HTML ----
+// ---- case studies, FAQs, podcast, videos and whitepapers come from the CRM; their text is escaped wherever it is put in HTML ----
 const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const caseHref=x=>window.rbUrl('RapidBrains Case Study.html')+'#'+encodeURIComponent(x.slug);
 const caseImg=x=>x.im?`<img src="${esc(x.im)}" alt="${esc(x.alt)}" loading="lazy" onerror="rbImageCopy(this)">`:'';
 const caseDate=iso=>iso?new Date(iso+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'';
+const minutes=len=>{const p=len.split(':').map(Number);if(p.length<2)return '';const m=p.length===3?p[0]*60+p[1]:p[0];return m?m+' min':p[p.length-1]+' sec';};
+const mediaImg=x=>x.im?`<img src="${esc(x.im)}" alt="" loading="lazy" onerror="rbCoverCopy(this)">`:'';
+const mediaRow=x=>({id:String(x.id),n:x.number,t:x.title,g:x.guest,c:x.category,d:x.description,len:x.duration,src:x.media_url,embed:x.embed_url,im:x.image_url});
 const LIVE={
  'case-studies':{name:'case studies',soon:'New client stories will appear here.',load:()=>window.rbCaseStudies().then(rows=>rows.filter(c=>c.on_insights).map(c=>({slug:c.slug,dt:caseDate(c.published_on),t:c.card_title,ind:c.industry,tp:c.topic,d:c.summary,m:c.metrics.map(m=>[m.value,m.label]),im:window.rbCaseStudyImage(c.image_url),alt:c.image_alt})))},
- faqs:{name:'FAQs',soon:'Answers to common questions will appear here.',load:()=>window.rbFaqs().then(rows=>rows.map(c=>({t:c.category,q:c.items.map(i=>[i.question,i.answer])})))}
+ faqs:{name:'FAQs',soon:'Answers to common questions will appear here.',load:()=>window.rbFaqs().then(rows=>rows.map(c=>({t:c.category,q:c.items.map(i=>[i.question,i.answer])})))},
+ whitepapers:{name:'whitepapers',soon:'New reports will appear here.',load:()=>window.rbWhitepapers().then(rows=>rows.map(x=>({id:String(x.id),t:x.title,d:x.description,c:x.category,p:x.pages,hl:x.highlights,ok:x.available})))},
+ podcast:{name:'episodes',soon:'New episodes will appear here.',load:()=>window.rbMedia('podcast').then(rows=>rows.map(mediaRow))},
+ 'video-room':{name:'videos',soon:'New videos will appear here.',load:()=>window.rbMedia('video').then(rows=>rows.map(mediaRow))}
 };
 // ---- sample content (placeholders for preview) ----
 const D={
@@ -22,28 +26,9 @@ const D={
   // Posts written in Grow, newest first (see src/components/blog/insights-blog-data.tsx).
   ...(()=>{try{return JSON.parse(document.getElementById('rbCmsBlogs')?.textContent||'[]');}catch(e){return [];}})(),
  ],
- whitepapers:[
-  {t:'The 2026 Global Tech Talent Report',p:34,c:'Research',d:'Rates, availability and time-to-hire across 85+ countries.'},
-  {t:'The CFO’s guide to workforce cost',p:22,c:'Finance',d:'Total cost of employment vs contract and EOR models.'},
-  {t:'Building compliant global teams',p:28,c:'EOR & compliance',d:'Classification, IP and data rules by region.'},
-  {t:'AI talent market outlook',p:18,c:'AI talent',d:'Which AI skills are scarce, and what they cost.'}
- ],
- podcast:[
-  {n:24,t:'Hiring your first 10 engineers',g:'Priya S., CTO, Series A fintech',len:'18 min'},
-  {n:23,t:'What AI can and can’t do in recruiting',g:'Daniel M., Head of Talent',len:'42 min'},
-  {n:22,t:'Running a team across 6 time zones',g:'Ana R., VP Engineering',len:'35 min'},
-  {n:21,t:'EOR explained for founders',g:'Omar H., Global employment lead',len:'29 min'},
-  {n:20,t:'Retaining remote engineers',g:'Sofia L., People partner',len:'33 min'},
-  {n:19,t:'From freelancer to dedicated team',g:'Lucas C., Founder',len:'31 min'}
- ],
- 'video-room':[
-  {t:'RapidBrains in 90 seconds',len:'1:32',c:'Product'},
-  {t:'How our 5-stage vetting works',len:'4:10',c:'Process'},
-  {t:'Lens AI: matching talent in minutes',len:'3:05',c:'Product'},
-  {t:'Webinar: building AI teams in 2026',len:'46:20',c:'Webinar'},
-  {t:'Client story: scaling after a Series A',len:'5:48',c:'Client story'},
-  {t:'Employ Globally walkthrough',len:'6:12',c:'Product'}
- ],
+ whitepapers:[], // loaded from the API
+ podcast:[], // loaded from the API
+ 'video-room':[], // loaded from the API
  newsletters:[
   {tp:'AI talent',t:'The Talent Brief #48: AI engineers are the new full-stack',dt:'Nov 26, 2026'},
   {tp:'Hiring',t:'The Talent Brief #47: what a 24-hour onboarding looks like',dt:'Nov 12, 2026'},
@@ -88,7 +73,6 @@ const IC={
  'hiring-guides':'<circle cx="9" cy="8" r="3.5"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 11l2 2 4-4"/>',
  faqs:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>'
 };
-const POD_MEDIA={24:{img:window.rbUrl('__RBD_b0d24a1a9e__'),audio:'a0d24f1a2e',dur:'18:23'}};
 const ico=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
 const SUB={all:'Everything, newest first','case-studies':'Client results',blogs:'Ideas & how-tos',whitepapers:'Research reports',podcast:'Listen in','video-room':'Watch & learn',newsletters:'The Talent Brief',guides:'Step by step',kb:'Help articles','hiring-guides':'Hire by role',faqs:'Quick answers'};
 const UNIT={'case-studies':'stories',blogs:'articles',whitepapers:'reports',podcast:'episodes','video-room':'videos',newsletters:'issues',guides:'guides',kb:'topics','hiring-guides':'roles',faqs:'topics'};
@@ -107,12 +91,18 @@ const META={
 };
 
 // ---- card renderers ----
+// An episode or video with no file yet is announced as "Coming soon".
+const epLine=x=>[`Episode ${x.n}`,minutes(x.len)].filter(Boolean).join(' · ');
+const pdfLine=x=>x.p?`${x.p} pages · PDF`:'PDF';
+const gateBtn=(x,cls)=>x.ok?`<button class="${cls}" type="button" data-gate="${esc(x.id)}">Download free</button>`:'<span class="in-soon in-soon--wp">Coming soon</span>';
+const playBtn=(x,lg)=>x.src?`<button class="in-play${lg?' in-play--lg':''}" type="button" aria-label="Play episode ${x.n}" data-play="${esc(x.id)}"><i></i></button>`:'<span class="in-soon">Coming soon</span>';
+const vidOver=x=>x.src?`<span class="in-vplay"><i></i></span>${x.len?`<span class="in-len">${esc(x.len)}</span>`:''}`:'<span class="in-len">Coming soon</span>';
 const R={
  'case-studies':(x,i)=>window.rbUrl(`<a class="in-card in-case" href="RapidBrains Case Study.html${{saas:'#saas',fintech:'#fintech',automotive:'#automotive',logistics:'#logistics',pharma:'#pharma',pharmaceuticals:'#pharma',biotech:'#pharma',healthcare:'#pharma'}[String(x.ind).toLowerCase()]||''}"><div class="in-img">${img(i,800,460)}<span class="in-badge">${x.ind}</span></div><div class="in-bd"><small class="in-kicker">${x.tp} · ${x.dt.replace(/ \d+,/,"")}</small><h3>${x.t}</h3><p>${x.d}</p><dl>${x.m.map(([v,l])=>`<div><dt>${l}</dt><dd>${v}</dd></div>`).join('')}</dl><span class="in-more">Read case study</span></div></a>`),
  blogs:(x,i)=>`<a class="in-card in-blog" href="${x.h||'#'}"><div class="in-img">${x.im?`<img src="${x.im}" alt="" loading="lazy" onerror="this.remove()">`:img(i+3,800,460)}${x.ep?`<span class="in-badge in-badge--ep">Featured</span>`:''}${x.pop&&x.pop<=3?`<span class="in-badge in-badge--pop">★ Popular</span>`:''}</div><div class="in-bd"><small class="in-kicker">${x.c} · ${x.r} min read</small><h3>${x.t}</h3><p>${x.d}</p><div class="in-auth"><span class="in-logo">R</span><div><b>${x.a}</b><small>${x.dt}</small></div></div></div></a>`,
- whitepapers:(x,i)=>`<div class="in-card in-wp"><div class="in-cover in-cover--${i%4}"><span>RapidBrains</span><i></i><i></i><i></i><em>${x.p} pages · PDF</em></div><div class="in-bd"><small class="in-kicker">${x.c}</small><h3>${x.t}</h3><p>${x.d}</p><button class="btn in-dl" type="button" data-gate="${x.t}">Download free</button></div></div>`,
- podcast:(x,i)=>`<div class="in-card in-pod"><span class="in-pod-ph">${ph(i)}</span><div class="in-bd"><small class="in-kicker">Episode ${x.n} · ${x.len}</small><h3>${x.t}</h3><p>${x.g}</p></div><button class="in-play" type="button" aria-label="Play episode ${x.n}" data-play="${x.n}|${x.t}|${x.len}"><i></i></button></div>`,
- 'video-room':(x,i)=>`<button class="in-card in-vid" type="button" data-video="${x.t}"><div class="in-img">${img(i+6,800,460)}<span class="in-vplay"><i></i></span><span class="in-len">${x.len}</span></div><div class="in-bd"><small class="in-kicker">${x.c}</small><h3>${x.t}</h3></div></button>`,
+ whitepapers:(x,i)=>`<div class="in-card in-wp"><div class="in-cover in-cover--${i%4}"><span>RapidBrains</span><i></i><i></i><i></i><em>${pdfLine(x)}</em></div><div class="in-bd"><small class="in-kicker">${esc(x.c)}</small><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p>${gateBtn(x,'btn in-dl')}</div></div>`,
+ podcast:(x)=>`<div class="in-card in-pod"><span class="in-pod-ph">${mediaImg(x)}</span><div class="in-bd"><small class="in-kicker">${epLine(x)}</small><h3>${esc(x.t)}</h3><p>${esc(x.g)}</p></div>${playBtn(x)}</div>`,
+ 'video-room':(x)=>{const el=x.src?'button':'div';return `<${el} class="in-card in-vid"${x.src?` type="button" data-video="${esc(x.id)}"`:''}><div class="in-img">${mediaImg(x)}${vidOver(x)}</div><div class="in-bd"><small class="in-kicker">${esc(x.c)}</small><h3>${esc(x.t)}</h3></div></${el}>`;},
  newsletters:(x)=>`<a class="in-issue" href="#"><small>${x.dt}</small><div><b>${x.t}</b><em class="in-tp">${x.tp}</em></div><span class="in-more">Read issue</span></a>`,
  guides:(x,i)=>`<a class="in-card in-guide" href="#"><span class="in-num">${String(i+1).padStart(2,'0')}</span><small class="in-kicker">${x.c}</small><h3>${x.t}</h3><div class="in-gmeta"><span>${x.ch} chapters</span><span>${x.r} min read</span></div><span class="in-more">Read guide</span></a>`,
  kb:(x)=>`<div class="in-kb"><b>${x.t}</b><ul>${x.a.map(a=>`<li><a href="#">${a}</a></li>`).join('')}</ul><a class="in-more" href="#">All articles</a></div>`,
@@ -123,9 +113,9 @@ const flat=v=>Array.isArray(v)?v.map(flat).join(' '):(v&&typeof v==='object')?Ob
 const FEAT={
  'case-studies':(x)=>`<a class="in-feat2" href="${caseHref(x)}"><div class="in-f-vis">${caseImg(x)}<span class="in-badge">${esc(x.ind)}</span></div><div class="in-f-bd"><span class="in-flabel">Featured case study</span><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><dl class="in-fm">${x.m.map(([v,l])=>`<div><dd>${esc(v)}</dd><dt>${esc(l)}</dt></div>`).join('')}</dl><span class="btn">Read case study</span></div></a>`,
  blogs:(x,i)=>`<a class="in-feat2" href="${x.h||'#'}"><div class="in-f-vis">${x.im?`<img src="${x.im}" alt="" loading="lazy" onerror="this.remove()">`:img(i+3,900,600)}</div><div class="in-f-bd"><span class="in-flabel">Featured article · ${x.c}</span><h3>${x.t}</h3><p>${x.d}</p><div class="in-auth"><span class="in-logo">R</span><div><b>${x.a}</b><small>${x.dt} · ${x.r} min read</small></div></div><span class="btn">Read article</span></div></a>`,
- whitepapers:(x,i)=>`<div class="in-feat2"><div class="in-f-vis in-f-cover"><div class="in-bigcover"><span>RapidBrains · ${x.c}</span><b>${x.t}</b><i></i><i></i><i></i><em>${x.p} pages · PDF</em></div></div><div class="in-f-bd"><span class="in-flabel">Featured report</span><h3>${x.t}</h3><p>${x.d}</p><ul class="in-ticks"><li>Hourly rates for 40 roles in 85+ countries</li><li>Time-to-hire benchmarks by region</li><li>Where AI talent is growing fastest</li></ul><button class="btn" type="button" data-gate="${x.t}">Download free</button></div></div>`,
- podcast:(x,i)=>POD_MEDIA[x.n]?`<div class="in-feat2 in-feat-pod in-feat-pod--ban"><div class="in-f-vis in-pod-ban"><img class="in-pod-ban-bg" src="${POD_MEDIA[x.n].img}" alt="" aria-hidden="true"><img class="in-pod-ban-img" src="${POD_MEDIA[x.n].img}" alt="Ep. ${x.n}: ${x.t}"></div><div class="in-f-bd"><span class="in-flabel">Latest episode · ${x.len}</span><h3>Ep. ${x.n}: ${x.t}</h3><p>With ${x.g}. What to hire first, what to outsource and how to keep the bar high as you grow.</p><div class="in-aud"><button class="in-play in-play--lg" type="button" aria-label="Play episode ${x.n}" data-play="${x.n}|${x.t}|${x.len}"><i></i></button><div class="in-aud-main"><div class="in-aud-bar" data-seek="${x.n}" role="slider" tabindex="0" aria-label="Seek episode ${x.n}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i><b></b></div><div class="in-aud-time"><span data-cur="${x.n}">0:00</span><span data-dur="${x.n}">${POD_MEDIA[x.n].dur}</span></div></div></div><span class="in-avail">Also on Spotify · Apple Podcasts · YouTube</span></div></div>`:`<div class="in-feat2 in-feat-pod"><div class="in-f-vis in-f-pod"><span class="in-pod-big">${ph(i)}</span><div class="in-wave">${Array.from({length:28},(_,k)=>`<i style="height:${18+Math.round(Math.abs(Math.sin(k*1.7))*42)}%"></i>`).join('')}</div></div><div class="in-f-bd"><span class="in-flabel">Latest episode · ${x.len}</span><h3>Ep. ${x.n}: ${x.t}</h3><p>With ${x.g}. What to hire first, what to outsource and how to keep the bar high as you grow.</p><div class="in-f-row"><button class="in-play in-play--lg" type="button" aria-label="Play episode ${x.n}" data-play="${x.n}|${x.t}|${x.len}"><i></i></button><span class="in-avail">Also on Spotify · Apple Podcasts · YouTube</span></div></div></div>`,
- 'video-room':(x,i)=>`<button class="in-feat2 in-feat-vid" type="button" data-video="${x.t}"><div class="in-f-vis">${img(i+6,1400,700)}<span class="in-vplay"><i></i></span><span class="in-len">${x.len}</span><div class="in-vcap"><span class="in-flabel">${x.c}</span><h3>${x.t}</h3></div></div></button>`,
+ whitepapers:(x)=>`<div class="in-feat2"><div class="in-f-vis in-f-cover"><div class="in-bigcover"><span>RapidBrains${x.c?` · ${esc(x.c)}`:''}</span><b>${esc(x.t)}</b><i></i><i></i><i></i><em>${pdfLine(x)}</em></div></div><div class="in-f-bd"><span class="in-flabel">Featured report</span><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p>${x.hl.length?`<ul class="in-ticks">${x.hl.map(l=>`<li>${esc(l)}</li>`).join('')}</ul>`:''}${gateBtn(x,'btn')}</div></div>`,
+ podcast:(x)=>`<div class="in-feat2 in-feat-pod in-feat-pod--ban"><div class="in-f-vis in-pod-ban">${x.im?`<img class="in-pod-ban-bg" src="${esc(x.im)}" alt="" aria-hidden="true" onerror="rbCoverCopy(this)"><img class="in-pod-ban-img" src="${esc(x.im)}" alt="" onerror="rbCoverCopy(this)">`:''}</div><div class="in-f-bd"><span class="in-flabel">${['Latest episode',minutes(x.len)].filter(Boolean).join(' · ')}</span><h3>Ep. ${x.n}: ${esc(x.t)}</h3><p>${[x.g&&`With ${esc(x.g)}.`,esc(x.d)].filter(Boolean).join(' ')}</p>${x.src?`<div class="in-aud">${playBtn(x,true)}<div class="in-aud-main"><div class="in-aud-bar" data-seek="${esc(x.id)}" role="slider" tabindex="0" aria-label="Seek episode ${x.n}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i><b></b></div><div class="in-aud-time"><span data-cur="${esc(x.id)}">0:00</span><span data-dur="${esc(x.id)}">${esc(x.len)}</span></div></div></div>`:`<div class="in-f-row">${playBtn(x)}</div>`}</div></div>`,
+ 'video-room':(x)=>{const el=x.src?'button':'div';return `<${el} class="in-feat2 in-feat-vid"${x.src?` type="button" data-video="${esc(x.id)}"`:''}><div class="in-f-vis">${mediaImg(x)}${vidOver(x)}<div class="in-vcap"><span class="in-flabel">${esc(x.c)}</span><h3>${esc(x.t)}</h3></div></div></${el}>`;},
  guides:(x,i)=>`<a class="in-feat2" href="#"><div class="in-f-vis in-f-toc"><span class="in-flabel">Inside this guide</span><ol>${['Why hire remotely','Where to find talent','How to vet skills','Rates and budgets','Contracts and compliance','Onboarding in 24 hours','Managing the team','Checklist'].slice(0,x.ch).map(c=>`<li>${c}</li>`).join('')}</ol></div><div class="in-f-bd"><span class="in-flabel">Featured guide · ${x.ch} chapters</span><h3>${x.t}</h3><p>Everything in one place, from finding and vetting talent to onboarding and paying them. ${x.r} min read, or download the PDF.</p><span class="btn">Start reading</span></div></a>`
 };
 const text=(k,x)=>flat(x).toLowerCase();
@@ -276,42 +266,37 @@ function go(k,scroll){tab=k;blogN=6;resetF();
 }
 // ---- modals ----
 function modal(html){$('#inModalBody').innerHTML=html;$('#inModal').classList.add('open');$('#inScrim').classList.add('on');setTimeout(()=>$('#inModalClose').focus(),50);}
-function closeModal(){$('#inModal').classList.remove('open');$('#inScrim').classList.remove('on');}
-function openGate(t){modal(`<span class="sf-eyebrow">Free whitepaper</span><h3>${t}</h3><p>Enter your work email and we’ll send the PDF straight away.</p><form class="sf-mform" id="inGate"><input required placeholder="Your name" aria-label="Your name"><input required type="email" placeholder="Work email" aria-label="Work email"><button class="btn" type="submit">Send me the PDF</button></form>`);
- $('#inGate').onsubmit=e=>{e.preventDefault();$('#inGate').innerHTML='<p class="sf-sent">✓ Sent. Check your inbox in a minute.</p>';};}
-function openVideo(t){modal(`<div class="in-vframe"><span class="in-vplay"><i></i></span><small>Video placeholder: embed the YouTube or Vimeo player here.</small></div><h3>${t}</h3>`);}
-// ---- podcast player: real audio where we have it, preview timer otherwise ----
-let timer=null,pos=0,au=null,auEp=null;
-const fmtT=t=>{t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+String(t%60).padStart(2,'0');};
-function audioSrc(n){const m=POD_MEDIA[n];return m?window.rbUrl('__RBKEY_'+m.audio):''}
+function closeModal(){$('#inModal').classList.remove('open');$('#inScrim').classList.remove('on');if($('#inModalBody .in-vframe'))$('#inModalBody').innerHTML='';} // also stops the video
+function openGate(id){const x=D.whitepapers.find(w=>w.id===id);if(!x)return;
+ modal(`<span class="sf-eyebrow">Free whitepaper</span><h3>${esc(x.t)}</h3><p>Enter your work email and we’ll send the PDF straight away.</p><form class="sf-mform" id="inGate"><input required name="name" maxlength="100" autocomplete="name" placeholder="Your name" aria-label="Your name"><input required name="email" type="email" maxlength="191" autocomplete="email" placeholder="Work email" aria-label="Work email"><p class="in-gate-err" id="inGateErr" role="alert" hidden></p><button class="btn" type="submit">Send me the PDF</button></form>`);
+ const f=$('#inGate'),b=f.querySelector('button'),err=$('#inGateErr');
+ f.onsubmit=e=>{e.preventDefault();if(b.disabled)return;b.disabled=true;b.textContent='Sending…';err.hidden=true;
+  window.rbRequestWhitepaper(id,f.elements.name.value,f.elements.email.value).then(s=>{f.innerHTML=`<p class="sf-sent" role="status">✓ ${s==='already_sent'?'We’ve already sent this one. Please check your inbox and spam folder.':'On its way. Check your inbox in a minute.'}</p>`;})
+   .catch(e=>{err.textContent=e.message;err.hidden=false;b.disabled=false;b.textContent='Send me the PDF';});};}
+function openVideo(id){const x=D['video-room'].find(v=>v.id===id);if(!x||!x.src)return;if(au)au.pause();
+ modal(`<div class="in-vframe in-vframe--on">${x.embed?`<iframe src="${esc(x.embed)}${x.embed.includes('?')?'&':'?'}autoplay=1" title="${esc(x.t)}" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:`<video src="${esc(x.src)}"${x.im?` poster="${esc(x.im)}"`:''} controls autoplay playsinline></video>`}</div><h3>${esc(x.t)}</h3>${x.d?`<p>${esc(x.d).replace(/\n/g,'<br>')}</p>`:''}`);
+ const v=$('#inModalBody video');if(v)v.onerror=()=>{v.parentElement.innerHTML='<small role="alert">This video can’t be played right now.</small>';};}
+// ---- podcast player ----
+let au=null,auEp=null; // the audio element and the id of its episode
+const fmtT=t=>{t=Math.max(0,Math.floor(Number.isFinite(t)?t:0));const h=Math.floor(t/3600),m=Math.floor(t/60)%60,p=v=>String(v).padStart(2,'0');return (h?h+':'+p(m):m)+':'+p(t%60);};
+const episode=id=>D.podcast.find(x=>x.id===id);
 function syncUI(){const p=$('#inPlayer');const playing=!!(au&&!au.paused);const pct=au&&au.duration?au.currentTime/au.duration*100:0;
- $$('.in-play').forEach(x=>{const n=x.dataset.play.split('|')[0];if(n===auEp)x.classList.toggle('playing',playing);else if(playing)x.classList.remove('playing');});
- if(p.classList.contains('has-audio')){p.querySelector('.in-pp').classList.toggle('playing',playing);p.querySelector('.in-p-bar i').style.width=pct+'%';}
+ $$('.in-play').forEach(x=>{if(x.dataset.play===auEp)x.classList.toggle('playing',playing);else if(playing)x.classList.remove('playing');});
+ p.querySelector('.in-pp').classList.toggle('playing',playing);p.querySelector('.in-p-bar i').style.width=pct+'%';
  $$(`.in-aud-bar[data-seek="${auEp}"]`).forEach(b=>{b.style.setProperty('--p',pct+'%');b.setAttribute('aria-valuenow',Math.round(pct));});
  $$(`[data-cur="${auEp}"]`).forEach(x=>x.textContent=fmtT(au?au.currentTime:0));
  if(au&&au.duration)$$(`[data-dur="${auEp}"]`).forEach(x=>x.textContent=fmtT(au.duration));
- const t=p.querySelector('.in-p-time');if(t)t.textContent=au?fmtT(au.currentTime)+' / '+fmtT(au.duration||0):'';}
-function getAudio(n){if(au&&auEp===n)return au;if(au){au.pause();}const src=audioSrc(n);if(!src)return null;
- au=new Audio(src);au.preload='auto';auEp=n;['timeupdate','play','pause','loadedmetadata','ended'].forEach(ev=>au.addEventListener(ev,syncUI));return au;}
+ const t=p.querySelector('.in-p-time');if(t)t.textContent=au&&au.error?'Can’t be played right now':au?fmtT(au.currentTime)+' / '+fmtT(au.duration||0):'';}
+function getAudio(n){if(au&&auEp===n)return au;if(au){au.pause();}const x=episode(n);if(!x||!x.src)return null;
+ au=new Audio(x.src);auEp=n;['timeupdate','play','pause','loadedmetadata','ended','error'].forEach(ev=>au.addEventListener(ev,syncUI));return au;}
 function seekFrom(bar,clientX){const n=bar.dataset.seek||auEp;const a=getAudio(n);if(!a)return;const r=bar.getBoundingClientRect();const f=Math.min(1,Math.max(0,(clientX-r.left)/r.width));
  const go=()=>{a.currentTime=f*a.duration;syncUI();};if(a.duration)go();else a.addEventListener('loadedmetadata',go,{once:true});}
-function play(b){const [n,t,len]=b.dataset.play.split('|');const p=$('#inPlayer');
- clearInterval(timer);timer=null;
- if(POD_MEDIA[n]){const a=getAudio(n);if(a){
-   p.dataset.ep=n;p.classList.add('on','has-audio');p.querySelector('.in-p-t').innerHTML=`<small>Episode ${n} · ${len}</small><b>${t}</b>`;
-   if(a.paused)a.play().catch(()=>{});else a.pause();syncUI();return;}}
- if(au){au.pause();}p.classList.remove('has-audio');
- const same=p.dataset.ep===n&&p.classList.contains('on')&&b.classList.contains('playing');
- $$('.in-play').forEach(x=>x.classList.remove('playing'));
- if(same){p.querySelector('.in-pp').classList.remove('playing');return;}
- p.dataset.ep=n;pos=0;p.classList.add('on');b.classList.add('playing');
- p.querySelector('.in-p-t').innerHTML=`<small>Episode ${n} · ${len}</small><b>${t}</b>`;
- p.querySelector('.in-pp').classList.add('playing');
- timer=setInterval(()=>{pos=Math.min(100,pos+.4);p.querySelector('.in-p-bar i').style.width=pos+'%';},250);}
-$('#inPlayer .in-pp').onclick=()=>{const ep=$('#inPlayer').dataset.ep;if(au&&auEp===ep){if(au.paused)au.play().catch(()=>{});else au.pause();return;}
- const b=$(`.in-play[data-play^="${ep}|"]`);if(b)play(b);else{clearInterval(timer);timer=null;$('#inPlayer .in-pp').classList.remove('playing');}};
-$('#inPlayer .in-p-x').onclick=()=>{clearInterval(timer);timer=null;if(au)au.pause();$('#inPlayer').classList.remove('on');$$('.in-play').forEach(x=>x.classList.remove('playing'));};
-$('#inPlayer .in-p-bar').addEventListener('click',e=>{if(!$('#inPlayer').classList.contains('has-audio'))return;const bar=e.currentTarget;bar.dataset.seek=auEp;seekFrom(bar,e.clientX);});
+function play(b){const id=b.dataset.play,x=episode(id),a=getAudio(id);if(!a)return;const p=$('#inPlayer');
+ p.classList.add('on','has-audio');p.querySelector('.in-p-t').innerHTML=`<small>${epLine(x)}</small><b>${esc(x.t)}</b>`;toggleAudio();}
+function toggleAudio(){if(!au)return;if(au.error)au.load();if(au.paused)au.play().catch(()=>{});else au.pause();syncUI();}
+$('#inPlayer .in-pp').onclick=toggleAudio;
+$('#inPlayer .in-p-x').onclick=()=>{if(au)au.pause();$('#inPlayer').classList.remove('on');};
+$('#inPlayer .in-p-bar').addEventListener('click',e=>{const bar=e.currentTarget;bar.dataset.seek=auEp;seekFrom(bar,e.clientX);});
 document.addEventListener('click',e=>{const bar=e.target.closest&&e.target.closest('.in-aud-bar');if(bar)seekFrom(bar,e.clientX);});
 document.addEventListener('keydown',e=>{const bar=e.target.closest&&e.target.closest('.in-aud-bar');if(!bar||!au||auEp!==bar.dataset.seek||!au.duration)return;
  if(e.key==='ArrowRight'){au.currentTime=Math.min(au.duration,au.currentTime+10);e.preventDefault();}if(e.key==='ArrowLeft'){au.currentTime=Math.max(0,au.currentTime-10);e.preventDefault();}if(e.key===' '||e.key==='Enter'){au.paused?au.play():au.pause();e.preventDefault();}syncUI();});

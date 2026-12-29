@@ -29,7 +29,7 @@ export default function CompareSection() {
             placement success
           </span>
           <p style={{ margin: "0", fontSize: "clamp(13px,.9vw,18px)", lineHeight: "1.5", color: "#929298" }}>
-            Our flexible hiring models help companies across industries to scale globally.
+            Our flexible hiring models help companies across industries to scale globally with onshore, nearshore and offshore tech talent.
           </p>
         </div>
       </div>
@@ -48,7 +48,7 @@ export default function CompareSection() {
             </h3>
             <div className="more">
               <p>
-                Hire expert offshore developers without the long term commitment.
+                Hire vetted contract tech talent and offshore developers without the long-term commitment.
               </p>
             </div>
           </div>
