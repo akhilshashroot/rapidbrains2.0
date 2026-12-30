@@ -1,0 +1,466 @@
+{
+ "header": {
+  "title": "Knowledge Base",
+  "intro": "Step-by-step help for companies and talent working with RapidBrains: accounts, hiring, timesheets, billing, contracts and EOR.",
+  "seo_title": "Knowledge Base: Help for Companies and Talent | RapidBrains",
+  "seo_description": "Help articles for companies and talent working with RapidBrains: getting started, hiring and interviews, timesheets, billing and invoices, contracts, EOR and Lens AI."
+ },
+ "help": {
+  "title": "Still need help?",
+  "links": [
+   {
+    "title": "Read the FAQs",
+    "text": "Short answers about how RapidBrains works, pricing and hiring models.",
+    "url": "/insights/#faqs"
+   },
+   {
+    "title": "Browse the guides",
+    "text": "In-depth guides on hiring, hiring models, EOR and remote teams.",
+    "url": "/guides/"
+   },
+   {
+    "title": "Contact support",
+    "text": "Write to us and the right team will reply.",
+    "url": "/contact/"
+   }
+  ]
+ },
+ "topics": [
+  {
+   "code": "start",
+   "audience": "companies",
+   "name": "Getting started",
+   "description": "Set up your account, share your first brief and see how matching works.",
+   "icon": "arrow",
+   "articles": [
+    {
+     "title": "Create your account",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Share your first brief",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Invite your team",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "How matching works",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Choosing a hiring model",
+     "url": "",
+     "popular": false
+    }
+   ]
+  },
+  {
+   "code": "hiring",
+   "audience": "companies",
+   "name": "Hiring & interviews",
+   "description": "Review shortlists, schedule interviews and make offers.",
+   "icon": "candidate",
+   "articles": [
+    {
+     "title": "Reviewing shortlists and profiles",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Scheduling interviews",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Making an offer",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Requesting a replacement",
+     "url": "",
+     "popular": true
+    }
+   ]
+  },
+  {
+   "code": "team",
+   "audience": "companies",
+   "name": "Managing your team",
+   "description": "Onboarding, timesheets, leave and changing team size.",
+   "icon": "team",
+   "articles": [
+    {
+     "title": "Onboarding a new hire",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Approving timesheets",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Leave and public holidays",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Scaling your team up or down",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Ending an engagement",
+     "url": "",
+     "popular": false
+    }
+   ]
+  },
+  {
+   "code": "billing",
+   "audience": "companies",
+   "name": "Billing & invoices",
+   "description": "How you are billed, invoices, payment methods and rates.",
+   "icon": "card",
+   "articles": [
+    {
+     "title": "How billing works",
+     "url": "/knowledge-base/how-billing-works/",
+     "popular": true
+    },
+    {
+     "title": "Downloading invoices",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Payment methods",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Rates and rate changes",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Billing currencies",
+     "url": "",
+     "popular": false
+    }
+   ]
+  },
+  {
+   "code": "legal",
+   "audience": "companies",
+   "name": "Contracts & compliance",
+   "description": "NDA, IP ownership, data protection and contract terms.",
+   "icon": "document",
+   "articles": [
+    {
+     "title": "NDA and IP assignment",
+     "url": "",
+     "popular": true
+    },
+    {
+     "title": "Data processing and GDPR",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Contract terms",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Security and system access",
+     "url": "",
+     "popular": false
+    }
+   ]
+  },
+  {
+   "code": "eor",
+   "audience": "companies",
+   "name": "Employ Globally (EOR)",
+   "description": "Employing people abroad through our Employer of Record service.",
+   "icon": "globe",
+   "articles": [
+    {
+     "title": "Onboarding an EOR employee",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Benefits by country",
+     "url": "",
+     "popular": true
+    },
+    {
+     "title": "Payroll calendar",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Offboarding an employee",
+     "url": "",
+     "popular": false
+    }
+   ]
+  },
+  {
+   "code": "platform",
+   "audience": "companies",
+   "name": "Lens AI & platform",
+   "description": "Search with Lens AI, skill assessments and your candidate pipeline.",
+   "icon": "star",
+   "articles": [
+    {
+     "title": "Using Lens AI search",
+     "url": "",
+     "popular": true
+    },
+    {
+     "title": "Skill assessments",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Your candidate pipeline",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Integrations",
+     "url": "",
+     "popular": false
+    }
+   ]
+  },
+  {
+   "code": "profile",
+   "audience": "talent",
+   "name": "Your profile",
+   "description": "Create a profile that gets you matched to the right roles.",
+   "icon": "person",
+   "articles": [
+    {
+     "title": "Creating your profile",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Skills and assessments",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Availability and rates",
+     "url": "",
+     "popular": false
+    }
+   ]
+  },
+  {
+   "code": "apply",
+   "audience": "talent",
+   "name": "Applying & interviews",
+   "description": "Apply for roles, prepare for interviews and accept offers.",
+   "icon": "checkbox",
+   "articles": [
+    {
+     "title": "How it works for talent",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Applying for roles",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Preparing for interviews",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "After you receive an offer",
+     "url": "",
+     "popular": false
+    }
+   ]
+  },
+  {
+   "code": "work",
+   "audience": "talent",
+   "name": "Timesheets & leave",
+   "description": "Log your hours and request time off.",
+   "icon": "clock",
+   "articles": [
+    {
+     "title": "Submitting timesheets",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Requesting leave",
+     "url": "",
+     "popular": false
+    }
+   ]
+  },
+  {
+   "code": "paid",
+   "audience": "talent",
+   "name": "Getting paid",
+   "description": "Payment schedule, payment methods and tax documents.",
+   "icon": "dollar",
+   "articles": [
+    {
+     "title": "Payment schedule",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Payment methods",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Tax documents",
+     "url": "",
+     "popular": false
+    }
+   ]
+  },
+  {
+   "code": "tacontract",
+   "audience": "talent",
+   "name": "Your contract",
+   "description": "Your contract, benefits and ending an engagement.",
+   "icon": "document",
+   "articles": [
+    {
+     "title": "Your contract",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Candidate benefits",
+     "url": "",
+     "popular": false
+    },
+    {
+     "title": "Ending an engagement",
+     "url": "",
+     "popular": false
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "slug": "how-billing-works",
+   "title": "How billing works",
+   "topic": "billing",
+   "intro": "What you pay for, when invoices arrive and how to pay them.",
+   "read_minutes": 3,
+   "updated_on": "2026-12-29",
+   "seo_title": "How Billing Works | RapidBrains Knowledge Base",
+   "seo_description": "How RapidBrains billing works: monthly invoices, hourly and monthly rates, permanent hiring and EOR fees, currencies and rate changes.",
+   "summary": "You get one invoice a month covering everyone who works for you through RapidBrains. Rates are all-inclusive, with no hiring fee for contract developers.",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "What you are billed for"
+    },
+    {
+     "type": "table",
+     "columns": [
+      "Service",
+      "How it is billed"
+     ],
+     "rows": [
+      [
+       "Contract developers",
+       "Hourly rate × approved hours for the month. Rates start at $25/hr."
+      ],
+      [
+       "Dedicated teams",
+       "A fixed monthly fee per team member, from $3,999 per tech per month (teams of 3 or more)."
+      ],
+      [
+       "Permanent hiring",
+       "A one-time fee of 9% of the hire’s annual gross salary, invoiced when the hire starts. Includes a 90-day replacement window."
+      ],
+      [
+       "Employ Globally (EOR)",
+       "A monthly fee from $199 per employee, plus the employee’s salary and employment costs in their country."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "When invoices arrive"
+    },
+    {
+     "type": "steps",
+     "items": [
+      "At the end of each month, your team’s hours are approved in the platform.",
+      "We issue your invoice in the following month.",
+      "Payment is due by the date shown on the invoice."
+     ]
+    },
+    {
+     "type": "text",
+     "text": "You can see and download every invoice from your account. See *Downloading invoices* (coming soon)."
+    },
+    {
+     "type": "heading",
+     "text": "Currency"
+    },
+    {
+     "type": "text",
+     "text": "Your invoice currency is agreed when you sign your contract."
+    },
+    {
+     "type": "heading",
+     "text": "Rate changes"
+    },
+    {
+     "type": "text",
+     "text": "Your rate is fixed in your contract. If a rate needs to change, for example when a developer moves to a more senior role, we agree it with you in writing before it applies."
+    },
+    {
+     "type": "heading",
+     "text": "Questions about an invoice"
+    },
+    {
+     "type": "text",
+     "text": "Email [contact@rapidbrains.com](mailto:contact@rapidbrains.com) with the invoice number."
+    }
+   ],
+   "related": [
+    {
+     "title": "Pricing",
+     "url": "/pricing/"
+    },
+    {
+     "title": "Hiring models explained",
+     "url": "/guides/hiring-models-explained/"
+    },
+    {
+     "title": "Payment methods",
+     "url": ""
+    }
+   ]
+  }
+ ]
+}

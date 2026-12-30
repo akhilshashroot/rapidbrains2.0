@@ -74,8 +74,6 @@ export const SITE_PATHS = [
   "/industries/logistics/",
   "/industries/energy/",
   "/insights/",
-  "/knowledge-base/",
-  "/knowledge-base/how-billing-works/",
   "/contact/",
   ...LEGAL_DOCUMENTS.map(({ path }) => path),
   "/jobs/",

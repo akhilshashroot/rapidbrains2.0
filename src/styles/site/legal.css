@@ -2,6 +2,7 @@
 .lg-hero{padding:clamp(48px,6vw,96px) 0 clamp(26px,3vw,44px)}
 .lg-hero h1{font-size:clamp(34px,4.4vw,58px);line-height:1.05;letter-spacing:-.035em;margin:0 0 14px;font-weight:600}
 .lg-hero p{margin:0;color:#6b6b73;font-size:15px}
+.lg-hero p a{color:#111114}
 .lg-wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(32px,5vw,88px);padding-bottom:clamp(56px,6vw,96px);align-items:start}
 .lg-side{position:sticky;top:96px;display:flex;flex-direction:column;gap:26px}
 .lg-side h4{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8b8b93;margin:0 0 10px}

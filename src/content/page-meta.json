@@ -1,0 +1,34 @@
+{
+ "/insights/": {
+  "title": "Insights: Case Studies, Guides, Research & Hiring Resources | RapidBrains",
+  "description": "Case studies, blogs, whitepapers, podcast, videos, guides, hiring guides and FAQs on hiring developers and building global teams."
+ },
+ "/guides/": {
+  "title": "Guides: Hiring, Hiring Models, Global Employment & Remote Teams | RapidBrains",
+  "description": "Practical guides to hiring tech talent: how to hire by role and tech stack, choosing a hiring model, Employer of Record and payroll, and managing remote engineering teams."
+ },
+ "/case-study/": {
+  "title": "Case Studies | RapidBrains",
+  "description": "See how companies scale engineering, AI and data teams with RapidBrains."
+ },
+ "/privacy-policy/": {
+  "title": "RapidBrains Privacy Policy",
+  "description": "Protecting your privacy is our top priority. Learn about our policies for data protection, information usage, and user rights at RapidBrains."
+ },
+ "/non-disclosure-agreement/": {
+  "title": "RapidBrains NDA: Safeguard Secrets & Innovations",
+  "description": "Protect sensitive information with our Non Disclosure Agreement. Learn about our policies for confidential data handling at RapidBrains."
+ },
+ "/acceptable-user-policy/": {
+  "title": "Acceptable User Policy | Responsible Usage Guidelines",
+  "description": "Learn about our responsible usage guidelines in the Acceptable User Policy. Prohibited actions, user obligations, and consequences for violations."
+ },
+ "/information-audit-document/": {
+  "title": "Info Audit Document: Assess & Manage Your Data | RapidBrains",
+  "description": "Find information about our data processing activities in the Information Audit Document. Learn how we collect, use, and store your data at RapidBrains."
+ },
+ "/data-processing-agreement/": {
+  "title": "Data Processing Agreement | RapidBrains",
+  "description": "Our Data Processing Agreement ensures secure handling of your data. Learn about our policies for data protection and confidentiality at RapidBrains."
+ }
+}

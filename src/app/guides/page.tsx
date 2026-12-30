@@ -3,16 +3,12 @@ import "@/styles/site/guides.css";
 import FeaturedGuide from "@/components/sections/guides/featured-guide";
 import GuideBrowser from "@/components/sections/guides/guide-browser";
 import { getGuideCategories, getGuides, toCard } from "@/lib/guides.server";
-import { pageMetadata } from "@/lib/page-metadata";
+import { getPageMeta } from "@/lib/page-meta.server";
 
 // Rebuilt at once after an edit in the CRM (src/app/api/refresh), and every 5 minutes in case that call is missed.
 export const revalidate = 300;
 
-export const metadata = pageMetadata({
-  title: "Guides: Hiring, Hiring Models, Global Employment & Remote Teams | RapidBrains",
-  description: "Practical guides to hiring tech talent: how to hire by role and tech stack, choosing a hiring model, Employer of Record and payroll, and managing remote engineering teams.",
-  path: "/guides/",
-});
+export const generateMetadata = () => getPageMeta("/guides/");
 
 const TRAIL = [{ name: "Home", path: "/" }, { name: "Insights", path: "/insights/" }, { name: "Guides" }];
 

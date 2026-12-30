@@ -1,4 +1,4 @@
-/** The legal documents, as listed in the footer and beside each document. */
+/** The legal documents, as listed in the footer. Their text comes from the CRM: src/lib/legal-documents.ts. */
 export const LEGAL_DOCUMENTS = [
   { name: "Privacy Policy", path: "/privacy-policy/" },
   { name: "Non-Disclosure Agreement", path: "/non-disclosure-agreement/" },
