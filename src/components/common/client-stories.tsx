@@ -1,7 +1,8 @@
 /* eslint-disable @next/next/no-img-element -- static export serves images unoptimized */
 import { asset } from "@/lib/paths";
 
-export default function TestimonialsSection() {
+/** Client stories: the same on every page that shows them. The slides are in public/js/f2edea09.js. */
+export default function ClientStoriesSection() {
   return (
     <section className="tm-section" id="testimonials" aria-label="Client testimonials">
       {" "}

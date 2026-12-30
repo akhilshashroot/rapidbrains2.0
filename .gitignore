@@ -46,3 +46,4 @@ next-env.d.ts
 
 # blog images downloaded from Grow at build time (src/lib/blog/images.ts)
 /public/blog/images/
+/public/hire/images/

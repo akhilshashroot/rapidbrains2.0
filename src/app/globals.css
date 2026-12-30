@@ -15,3 +15,10 @@
     min-height: 100vh;
   }
 }
+
+/* Client stories intro: one flowing paragraph on small screens, on every page that shows it. */
+@media (max-width: 1023px) {
+  .tm-br {
+    display: none;
+  }
+}

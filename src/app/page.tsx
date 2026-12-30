@@ -27,7 +27,7 @@ import ComparisonSection from "@/components/sections/home/comparison";
 import SecuritySection from "@/components/sections/home/security";
 import AwardsSection from "@/components/sections/home/awards";
 import InsightsSection from "@/components/sections/home/insights";
-import TestimonialsSection from "@/components/sections/home/testimonials";
+import ClientStoriesSection from "@/components/common/client-stories";
 import FaqSection from "@/components/sections/home/faq";
 import CallbackSection from "@/components/common/callback";
 import SiteFooter from "@/components/layout/site-footer";
@@ -79,7 +79,7 @@ export default function HomePage() {
           <AwardsSection />
           <InsightsSection />
           <template />
-          <TestimonialsSection />
+          <ClientStoriesSection />
           <template />
           <FaqSection />
         </main>

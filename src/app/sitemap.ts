@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/config/site";
 import { SITE_PATHS } from "@/constants/routes";
 import { getPublishedPosts } from "@/lib/blog/api";
+import { getHirePages } from "@/lib/hire/api";
 import { absoluteUrl } from "@/lib/paths";
 
 export const dynamic = "force-static";
@@ -24,5 +25,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       images: p.hero_image_url ? [absoluteUrl(p.hero_image_url)] : undefined,
     }));
 
-  return [...pages, ...posts];
+  // Hire pages written in Grow, with the same rule.
+  const hirePages: MetadataRoute.Sitemap = (await getHirePages())
+    .filter((p) => !p.noindex && !p.canonical_url)
+    .map((p) => ({
+      url: `${siteConfig.url}/hire/${p.slug}/`,
+      lastModified: p.updated_at || p.published_at || undefined,
+      changeFrequency: "monthly",
+      priority: 0.8,
+      images: p.content.hero.image.url ? [absoluteUrl(p.content.hero.image.url)] : undefined,
+    }));
+
+  return [...pages, ...posts, ...hirePages];
 }

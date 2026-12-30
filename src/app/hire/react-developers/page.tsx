@@ -21,7 +21,7 @@ import SiteFonts from "@/components/common/site-fonts";
 import PageScripts from "@/components/common/page-scripts";
 import SiteHeader from "@/components/layout/site-header";
 import HireHeroSection from "@/components/sections/hire-react-developers/hire-hero";
-import ClientLogosSection from "@/components/sections/hire-react-developers/client-logos";
+import ClientLogosSection from "@/components/common/client-logos";
 import OnThisPageSection from "@/components/sections/hire-react-developers/on-this-page";
 import WhyRapidbrainsSection from "@/components/sections/hire-react-developers/why-rapidbrains";
 import ProfilesSection from "@/components/sections/hire-react-developers/profiles";
@@ -33,7 +33,7 @@ import ModelsSection from "@/components/sections/hire-react-developers/models";
 import TimeZonesSection from "@/components/sections/hire-react-developers/time-zones";
 import GermanySection from "@/components/sections/hire-react-developers/germany";
 import SkillsSection from "@/components/sections/hire-react-developers/skills";
-import TestimonialsSection from "@/components/sections/hire-react-developers/testimonials";
+import ClientStoriesSection from "@/components/common/client-stories";
 import GuideSection from "@/components/sections/hire-react-developers/guide";
 import FaqSection from "@/components/sections/hire-react-developers/faq";
 import RelatedHiringPagesSection from "@/components/sections/hire-react-developers/related-hiring-pages";
@@ -85,7 +85,7 @@ export default function HireReactDevelopersPage() {
         <GermanySection />
         <SkillsSection />
         <template />
-        <TestimonialsSection />
+        <ClientStoriesSection />
         <GuideSection />
         <FaqSection />
         <RelatedHiringPagesSection />
