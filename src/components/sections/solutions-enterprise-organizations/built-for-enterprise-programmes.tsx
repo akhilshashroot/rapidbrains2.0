@@ -43,10 +43,10 @@ export default function BuiltForEnterpriseProgrammesSection() {
             </i>
             <div>
               <b>
-                85+ countries
+                Global employment
               </b>
               <p>
-                Compliant employment, payroll and tax worldwide.
+                Compliant employment, payroll and tax through our EOR.
               </p>
               <small>
                 EOR · payroll · compliance

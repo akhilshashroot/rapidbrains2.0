@@ -11,13 +11,13 @@ export default function ProfilesSection() {
           {" "}
           <div>
             <h2>
-              {"React.js developers "}
+              {"Vetted engineers "}
               <span className="muted-word">
                 ready to interview.
               </span>
             </h2>
             <p>
-              Pick the kind of React.js developer you need. A sample of vetted developers open to new engagements this week; rates are indicative.
+              A sample of engineers who passed our 5-stage vetting this month, across every stack we hire for. Each profile shows how they scored, not just what they list. Rates are indicative.
             </p>
           </div>
           {" "}
@@ -36,27 +36,27 @@ export default function ProfilesSection() {
           {" "}
           <div className="rbh-filters">
             {" "}
-            <div className="hod-chips" id="talentChips" role="group" aria-label="Developer type">
+            <div className="hod-chips" id="talentChips" role="group" aria-label="Engineer type">
               <button type="button" className="on" data-f="all">
                 All
               </button>
               <button type="button" data-f="frontend">
                 Front-end
               </button>
-              <button type="button" data-f="fullstack">
-                Full-stack
+              <button type="button" data-f="backend">
+                Back-end
               </button>
-              <button type="button" data-f="nextjs">
-                Next.js
+              <button type="button" data-f="mobile">
+                Mobile
               </button>
-              <button type="button" data-f="dashboards">
-                Dashboards
+              <button type="button" data-f="cloud">
+                {"Cloud & DevOps"}
               </button>
-              <button type="button" data-f="migration">
-                {"Migration & performance"}
+              <button type="button" data-f="data">
+                {"Data & AI"}
               </button>
-              <button type="button" data-f="design">
-                Design systems
+              <button type="button" data-f="qa">
+                {"QA & testing"}
               </button>
             </div>
             {" "}
@@ -71,13 +71,11 @@ export default function ProfilesSection() {
               {" "}
               <select id="fCountry" aria-label="Country">
                 <option value="all">{"All countries"}</option>
-                <option value="india">{"India"}</option>
                 <option value="brazil">{"Brazil"}</option>
                 <option value="mexico">{"Mexico"}</option>
+                <option value="philippines">{"Philippines"}</option>
                 <option value="poland">{"Poland"}</option>
                 <option value="romania">{"Romania"}</option>
-                <option value="philippines">{"Philippines"}</option>
-                <option value="kenya">{"Kenya"}</option>
               </select>
               {" "}
               <select id="fTz" aria-label="Time-zone overlap">
@@ -117,123 +115,48 @@ export default function ProfilesSection() {
         {" "}
         <div className="talent-grid hod-slider" id="talentGrid">
           {" "}
-          <article className="talent-card dc-bcard" data-type="frontend nextjs dashboards migration" data-level="Senior" data-country="india" data-tz="eu apac" data-eng="contract fulltime">
+          <article className="talent-card dc-bcard" data-type="frontend backend" data-level="Senior" data-country="poland" data-tz="eu" data-eng="contract fulltime">
             <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1629425733761-caae3b5f2e50?auto=format&fit=crop&crop=faces&w=300&h=400&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
+              <img src={asset("/assets/d2742940.jpg")} alt="Sample engineer photo" loading="lazy" decoding="async" />
             </div>
             <div className="dc-b-bd">
               <div className="dc-b-top">
                 <b>
-                  Arjun R.
+                  Tomasz K.
                 </b>
                 <span className="dc-b-dot">
                   Available
                 </span>
               </div>
               <h3>
-                Senior React.js Developer
-              </h3>
-              <small>
-                Bengaluru, India · 7 years · CET hours
-              </small>
-              <div className="skill-tags">
-                <span>
-                  React.js
-                </span>
-                <span>
-                  Next.js
-                </span>
-                <span>
-                  TypeScript
-                </span>
-                <span>
-                  Redux Toolkit
-                </span>
-              </div>
-              <div className="dc-b-ft">
-                <div>
-                  <strong>
-                    $32–38
-                  </strong>
-                  <small>
-                    /hr
-                  </small>
-                </div>
-                <a href="#callback">
-                  View profile
-                </a>
-              </div>
-            </div>
-          </article>
-          {" "}
-          <article className="talent-card dc-bcard" data-type="design frontend" data-level="Lead" data-country="brazil" data-tz="us" data-eng="contract fulltime">
-            <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1633116179568-0183958979e9?auto=format&fit=crop&crop=faces&w=300&h=400&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
-            </div>
-            <div className="dc-b-bd">
-              <div className="dc-b-top">
-                <b>
-                  Lucas M.
-                </b>
-                <span className="dc-b-dot">
-                  Available
-                </span>
-              </div>
-              <h3>
-                Lead React.js Engineer
-              </h3>
-              <small>
-                São Paulo, Brazil · 10 years · US hours
-              </small>
-              <div className="skill-tags">
-                <span>
-                  React.js
-                </span>
-                <span>
-                  Design systems
-                </span>
-                <span>
-                  Storybook
-                </span>
-                <span>
-                  TypeScript
-                </span>
-              </div>
-              <div className="dc-b-ft">
-                <div>
-                  <strong>
-                    $46–52
-                  </strong>
-                  <small>
-                    /hr
-                  </small>
-                </div>
-                <a href="#callback">
-                  View profile
-                </a>
-              </div>
-            </div>
-          </article>
-          {" "}
-          <article className="talent-card dc-bcard" data-type="fullstack" data-level="Senior" data-country="poland" data-tz="eu" data-eng="contract fulltime parttime">
-            <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1685760259914-ee8d2c92d2e0?auto=format&fit=crop&crop=faces&w=300&h=400&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
-            </div>
-            <div className="dc-b-bd">
-              <div className="dc-b-top">
-                <b>
-                  Kasia W.
-                </b>
-                <span className="dc-b-dot">
-                  Available
-                </span>
-              </div>
-              <h3>
-                Full-Stack React.js + Node.js
+                Senior Full-Stack Engineer
               </h3>
               <small>
                 Kraków, Poland · 8 years · CET hours
               </small>
+              <div className="dc-b-vet" aria-label="Vetting results">
+                <span>
+                  <i>
+                    ✓
+                  </i>
+                  5-stage vetted
+                </span>
+                <span>
+                  {"Tech score "}
+                  <b>
+                    94/100
+                  </b>
+                </span>
+                <span>
+                  {"English "}
+                  <b>
+                    C1
+                  </b>
+                </span>
+                <span className="dc-b-top3">
+                  Top 3%
+                </span>
+              </div>
               <div className="skill-tags">
                 <span>
                   React.js
@@ -242,7 +165,7 @@ export default function ProfilesSection() {
                   Node.js
                 </span>
                 <span>
-                  MongoDB
+                  TypeScript
                 </span>
                 <span>
                   AWS
@@ -264,107 +187,9 @@ export default function ProfilesSection() {
             </div>
           </article>
           {" "}
-          <article className="talent-card dc-bcard" data-type="frontend" data-level="Mid-level" data-country="india" data-tz="eu apac" data-eng="contract parttime">
+          <article className="talent-card dc-bcard" data-type="backend" data-level="Senior" data-country="romania" data-tz="eu" data-eng="contract fulltime parttime">
             <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1749700332031-cf99864959ea?auto=format&fit=crop&crop=faces&w=300&h=400&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
-            </div>
-            <div className="dc-b-bd">
-              <div className="dc-b-top">
-                <b>
-                  Sneha P.
-                </b>
-                <span className="dc-b-dot">
-                  Available
-                </span>
-              </div>
-              <h3>
-                React.js Developer
-              </h3>
-              <small>
-                Kochi, India · 4 years · CET hours
-              </small>
-              <div className="skill-tags">
-                <span>
-                  React.js
-                </span>
-                <span>
-                  TanStack Query
-                </span>
-                <span>
-                  Tailwind CSS
-                </span>
-                <span>
-                  Vitest
-                </span>
-              </div>
-              <div className="dc-b-ft">
-                <div>
-                  <strong>
-                    $24–30
-                  </strong>
-                  <small>
-                    /hr
-                  </small>
-                </div>
-                <a href="#callback">
-                  View profile
-                </a>
-              </div>
-            </div>
-          </article>
-          {" "}
-          <article className="talent-card dc-bcard" data-type="nextjs frontend" data-level="Senior" data-country="mexico" data-tz="us" data-eng="contract fulltime">
-            <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1705645930353-0e335311ef20?auto=format&fit=crop&crop=faces&w=300&h=400&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
-            </div>
-            <div className="dc-b-bd">
-              <div className="dc-b-top">
-                <b>
-                  Diego G.
-                </b>
-                <span className="dc-b-dot">
-                  Available
-                </span>
-              </div>
-              <h3>
-                Senior Next.js Developer
-              </h3>
-              <small>
-                Guadalajara, Mexico · 6 years · US hours
-              </small>
-              <div className="skill-tags">
-                <span>
-                  Next.js
-                </span>
-                <span>
-                  React.js
-                </span>
-                <span>
-                  Headless commerce
-                </span>
-                <span>
-                  Vercel
-                </span>
-              </div>
-              <div className="dc-b-ft">
-                <div>
-                  <strong>
-                    $36–42
-                  </strong>
-                  <small>
-                    /hr
-                  </small>
-                </div>
-                <a href="#callback">
-                  View profile
-                </a>
-              </div>
-            </div>
-          </article>
-          {" "}
-          <article className="talent-card dc-bcard" data-type="frontend migration design" data-level="Senior" data-country="romania" data-tz="eu" data-eng="contract fulltime">
-            <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1770058443069-e384cd001e9b?auto=format&fit=crop&crop=faces&w=300&h=400&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
+              <img src={asset("/assets/34cb0a12.jpg")} alt="Sample engineer photo" loading="lazy" decoding="async" />
             </div>
             <div className="dc-b-bd">
               <div className="dc-b-top">
@@ -376,29 +201,52 @@ export default function ProfilesSection() {
                 </span>
               </div>
               <h3>
-                Senior React.js Engineer, Accessibility
+                Senior Backend Engineer
               </h3>
               <small>
-                Cluj-Napoca, Romania · 7 years · CET hours
+                Cluj-Napoca, Romania · 9 years · CET hours
               </small>
+              <div className="dc-b-vet" aria-label="Vetting results">
+                <span>
+                  <i>
+                    ✓
+                  </i>
+                  5-stage vetted
+                </span>
+                <span>
+                  {"Tech score "}
+                  <b>
+                    96/100
+                  </b>
+                </span>
+                <span>
+                  {"English "}
+                  <b>
+                    C2
+                  </b>
+                </span>
+                <span className="dc-b-top3">
+                  Top 2%
+                </span>
+              </div>
               <div className="skill-tags">
                 <span>
-                  React.js
+                  Java
                 </span>
                 <span>
-                  GraphQL
+                  Spring Boot
                 </span>
                 <span>
-                  WCAG 2.2
+                  Kafka
                 </span>
                 <span>
-                  Playwright
+                  PostgreSQL
                 </span>
               </div>
               <div className="dc-b-ft">
                 <div>
                   <strong>
-                    $34–40
+                    $40–48
                   </strong>
                   <small>
                     /hr
@@ -411,9 +259,153 @@ export default function ProfilesSection() {
             </div>
           </article>
           {" "}
-          <article className="talent-card dc-bcard" data-type="frontend" data-level="Mid-level" data-country="philippines" data-tz="apac us" data-eng="contract parttime">
+          <article className="talent-card dc-bcard" data-type="cloud" data-level="Lead" data-country="brazil" data-tz="us" data-eng="contract fulltime">
             <div className="dc-b-ph">
-              <img src={asset("/assets/d2742940.jpg")} alt="Sample candidate photo" loading="lazy" decoding="async" />
+              <img src={asset("/assets/6758fc11.jpg")} alt="Sample engineer photo" loading="lazy" decoding="async" />
+            </div>
+            <div className="dc-b-bd">
+              <div className="dc-b-top">
+                <b>
+                  Lucas M.
+                </b>
+                <span className="dc-b-dot">
+                  Available
+                </span>
+              </div>
+              <h3>
+                {"Lead Cloud & DevOps Engineer"}
+              </h3>
+              <small>
+                São Paulo, Brazil · 11 years · US hours
+              </small>
+              <div className="dc-b-vet" aria-label="Vetting results">
+                <span>
+                  <i>
+                    ✓
+                  </i>
+                  5-stage vetted
+                </span>
+                <span>
+                  {"Tech score "}
+                  <b>
+                    95/100
+                  </b>
+                </span>
+                <span>
+                  {"English "}
+                  <b>
+                    C1
+                  </b>
+                </span>
+                <span className="dc-b-top3">
+                  Top 2%
+                </span>
+              </div>
+              <div className="skill-tags">
+                <span>
+                  AWS
+                </span>
+                <span>
+                  Kubernetes
+                </span>
+                <span>
+                  Terraform
+                </span>
+                <span>
+                  CI/CD
+                </span>
+              </div>
+              <div className="dc-b-ft">
+                <div>
+                  <strong>
+                    $48–56
+                  </strong>
+                  <small>
+                    /hr
+                  </small>
+                </div>
+                <a href="#callback">
+                  View profile
+                </a>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className="talent-card dc-bcard" data-type="data" data-level="Senior" data-country="poland" data-tz="eu" data-eng="contract fulltime">
+            <div className="dc-b-ph">
+              <img src={asset("/assets/fe712465.jpg")} alt="Sample engineer photo" loading="lazy" decoding="async" />
+            </div>
+            <div className="dc-b-bd">
+              <div className="dc-b-top">
+                <b>
+                  Kasia W.
+                </b>
+                <span className="dc-b-dot">
+                  Available
+                </span>
+              </div>
+              <h3>
+                {"Data & AI Engineer"}
+              </h3>
+              <small>
+                Warsaw, Poland · 6 years · CET hours
+              </small>
+              <div className="dc-b-vet" aria-label="Vetting results">
+                <span>
+                  <i>
+                    ✓
+                  </i>
+                  5-stage vetted
+                </span>
+                <span>
+                  {"Tech score "}
+                  <b>
+                    93/100
+                  </b>
+                </span>
+                <span>
+                  {"English "}
+                  <b>
+                    C1
+                  </b>
+                </span>
+                <span className="dc-b-top3">
+                  Top 3%
+                </span>
+              </div>
+              <div className="skill-tags">
+                <span>
+                  Python
+                </span>
+                <span>
+                  PyTorch
+                </span>
+                <span>
+                  {"LLMs & RAG"}
+                </span>
+                <span>
+                  Databricks
+                </span>
+              </div>
+              <div className="dc-b-ft">
+                <div>
+                  <strong>
+                    $38–44
+                  </strong>
+                  <small>
+                    /hr
+                  </small>
+                </div>
+                <a href="#callback">
+                  View profile
+                </a>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className="talent-card dc-bcard" data-type="mobile" data-level="Senior" data-country="philippines" data-tz="apac us" data-eng="contract fulltime">
+            <div className="dc-b-ph">
+              <img src={asset("/assets/81ee526b.jpg")} alt="Sample engineer photo" loading="lazy" decoding="async" />
             </div>
             <div className="dc-b-bd">
               <div className="dc-b-top">
@@ -425,29 +417,52 @@ export default function ProfilesSection() {
                 </span>
               </div>
               <h3>
-                React.js + React Native Developer
+                Senior Mobile Engineer
               </h3>
               <small>
-                Manila, Philippines · 5 years · US hours
+                Manila, Philippines · 7 years · US hours
               </small>
+              <div className="dc-b-vet" aria-label="Vetting results">
+                <span>
+                  <i>
+                    ✓
+                  </i>
+                  5-stage vetted
+                </span>
+                <span>
+                  {"Tech score "}
+                  <b>
+                    92/100
+                  </b>
+                </span>
+                <span>
+                  {"English "}
+                  <b>
+                    C1
+                  </b>
+                </span>
+                <span className="dc-b-top3">
+                  Top 4%
+                </span>
+              </div>
               <div className="skill-tags">
                 <span>
-                  React.js
+                  Flutter
+                </span>
+                <span>
+                  Swift
+                </span>
+                <span>
+                  Kotlin
                 </span>
                 <span>
                   React Native
-                </span>
-                <span>
-                  Expo
-                </span>
-                <span>
-                  TypeScript
                 </span>
               </div>
               <div className="dc-b-ft">
                 <div>
                   <strong>
-                    $22–28
+                    $30–36
                   </strong>
                   <small>
                     /hr
@@ -460,29 +475,193 @@ export default function ProfilesSection() {
             </div>
           </article>
           {" "}
-          <article className="talent-card dc-bcard" data-type="fullstack dashboards" data-level="Lead" data-country="kenya" data-tz="eu" data-eng="fulltime">
+          <article className="talent-card dc-bcard" data-type="qa" data-level="Senior" data-country="romania" data-tz="eu" data-eng="contract fulltime">
             <div className="dc-b-ph">
-              <img src={asset("/assets/34cb0a12.jpg")} alt="Sample candidate photo" loading="lazy" decoding="async" />
+              <img src={asset("/assets/771e97d5.jpg")} alt="Sample engineer photo" loading="lazy" decoding="async" />
             </div>
             <div className="dc-b-bd">
               <div className="dc-b-top">
                 <b>
-                  Njeri O.
+                  Elena D.
                 </b>
                 <span className="dc-b-dot">
                   Available
                 </span>
               </div>
               <h3>
-                Lead Full-Stack, React.js + Django
+                Senior QA Automation Engineer
               </h3>
               <small>
-                Nairobi, Kenya · 9 years · CET hours
+                Bucharest, Romania · 7 years · CET hours
               </small>
+              <div className="dc-b-vet" aria-label="Vetting results">
+                <span>
+                  <i>
+                    ✓
+                  </i>
+                  5-stage vetted
+                </span>
+                <span>
+                  {"Tech score "}
+                  <b>
+                    91/100
+                  </b>
+                </span>
+                <span>
+                  {"English "}
+                  <b>
+                    C2
+                  </b>
+                </span>
+                <span className="dc-b-top3">
+                  Top 4%
+                </span>
+              </div>
+              <div className="skill-tags">
+                <span>
+                  Playwright
+                </span>
+                <span>
+                  Cypress
+                </span>
+                <span>
+                  Python
+                </span>
+                <span>
+                  CI/CD
+                </span>
+              </div>
+              <div className="dc-b-ft">
+                <div>
+                  <strong>
+                    $30–36
+                  </strong>
+                  <small>
+                    /hr
+                  </small>
+                </div>
+                <a href="#callback">
+                  View profile
+                </a>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className="talent-card dc-bcard" data-type="frontend" data-level="Mid-level" data-country="mexico" data-tz="us" data-eng="contract parttime">
+            <div className="dc-b-ph">
+              <img src={asset("/assets/fbc85131.jpg")} alt="Sample engineer photo" loading="lazy" decoding="async" />
+            </div>
+            <div className="dc-b-bd">
+              <div className="dc-b-top">
+                <b>
+                  Diego G.
+                </b>
+                <span className="dc-b-dot">
+                  Available
+                </span>
+              </div>
+              <h3>
+                Front-end Developer
+              </h3>
+              <small>
+                Guadalajara, Mexico · 4 years · US hours
+              </small>
+              <div className="dc-b-vet" aria-label="Vetting results">
+                <span>
+                  <i>
+                    ✓
+                  </i>
+                  5-stage vetted
+                </span>
+                <span>
+                  {"Tech score "}
+                  <b>
+                    89/100
+                  </b>
+                </span>
+                <span>
+                  {"English "}
+                  <b>
+                    C1
+                  </b>
+                </span>
+                <span className="dc-b-top3">
+                  Top 5%
+                </span>
+              </div>
               <div className="skill-tags">
                 <span>
                   React.js
                 </span>
+                <span>
+                  Angular
+                </span>
+                <span>
+                  TypeScript
+                </span>
+                <span>
+                  Tailwind CSS
+                </span>
+              </div>
+              <div className="dc-b-ft">
+                <div>
+                  <strong>
+                    $26–32
+                  </strong>
+                  <small>
+                    /hr
+                  </small>
+                </div>
+                <a href="#callback">
+                  View profile
+                </a>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className="talent-card dc-bcard" data-type="backend frontend" data-level="Lead" data-country="brazil" data-tz="us" data-eng="fulltime">
+            <div className="dc-b-ph">
+              <img src={asset("/assets/fcbeb838.jpg")} alt="Sample engineer photo" loading="lazy" decoding="async" />
+            </div>
+            <div className="dc-b-bd">
+              <div className="dc-b-top">
+                <b>
+                  Mateus A.
+                </b>
+                <span className="dc-b-dot">
+                  Available
+                </span>
+              </div>
+              <h3>
+                Lead Full-Stack Engineer
+              </h3>
+              <small>
+                Curitiba, Brazil · 10 years · US hours
+              </small>
+              <div className="dc-b-vet" aria-label="Vetting results">
+                <span>
+                  <i>
+                    ✓
+                  </i>
+                  5-stage vetted
+                </span>
+                <span>
+                  {"Tech score "}
+                  <b>
+                    95/100
+                  </b>
+                </span>
+                <span>
+                  {"English "}
+                  <b>
+                    C1
+                  </b>
+                </span>
+                <span className="dc-b-top3">
+                  Top 2%
+                </span>
+              </div>
+              <div className="skill-tags">
                 <span>
                   Python
                 </span>
@@ -490,13 +669,16 @@ export default function ProfilesSection() {
                   Django
                 </span>
                 <span>
-                  D3.js
+                  Vue.js
+                </span>
+                <span>
+                  PostgreSQL
                 </span>
               </div>
               <div className="dc-b-ft">
                 <div>
                   <strong>
-                    $42–48
+                    $44–50
                   </strong>
                   <small>
                     /hr
@@ -514,10 +696,10 @@ export default function ProfilesSection() {
               500k+ profiles
             </span>
             <h3>
-              Find your exact match.
+              Need a different stack?
             </h3>
             <p>
-              Filter by stack, seniority, rate and working hours.
+              Tell us the skills, seniority and working hours. Lens AI builds your shortlist in 24 hours.
             </p>
             <a className="btn" href="#callback">
               Get a Lens AI shortlist
@@ -529,17 +711,10 @@ export default function ProfilesSection() {
         <div className="rbh-empty" id="talentEmpty" hidden>
           {"No sample profiles match these filters. "}
           <a href="#callback">
-            Book a call
+            Book a Meeting
           </a>
           {" and Lens AI will search the full network."}
         </div>
-        {" "}
-        <p className="rbh-note" style={{ marginTop: "22px" }}>
-          {"Building iOS and Android apps? That's React Native, a separate skill set. "}
-          <a href="#">
-            Hire React Native developers
-          </a>
-        </p>
         {" "}
       </div>
       {" "}

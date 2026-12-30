@@ -44,7 +44,7 @@ export default function ProcessHeroSection() {
             {" "}
             <div className="rbh-hero-cta">
               <a className="rbh-btn" href="#callback">
-                Book a Call
+                Book a Meeting
               </a>
             </div>
             {" "}

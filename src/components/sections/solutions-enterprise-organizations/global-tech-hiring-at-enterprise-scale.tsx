@@ -35,12 +35,12 @@ export default function GlobalTechHiringAtEnterpriseScaleSection() {
           </h1>
           {" "}
           <p className="hod-lede">
-            One partner for enterprise IT staffing: contract, team and permanent tech hiring in 85+ countries, with one contract, consolidated reporting and employment that passes procurement and audit.
+            One partner for enterprise IT staffing: contract, team and permanent tech hiring worldwide, with one contract, consolidated reporting and employment that passes procurement and audit.
           </p>
           {" "}
           <div className="hod-hero-ctas">
             <a className="btn" href="#callback">
-              Book a Call
+              Book a Meeting
             </a>
           </div>
           {" "}

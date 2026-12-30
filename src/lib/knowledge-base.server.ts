@@ -6,6 +6,9 @@ import type { Topic } from "@/lib/knowledge-base";
 export type ArticleBlock =
   | { type: "text"; text: string }
   | { type: "heading"; text: string }
+  | { type: "subheading"; text: string }
+  | { type: "note"; text: string }
+  | { type: "facts"; items: { label: string; value: string }[] }
   | { type: "list"; items: string[] }
   | { type: "steps"; items: string[] }
   | { type: "table"; columns: string[]; rows: string[][] };
@@ -23,6 +26,8 @@ export type Article = {
   blocks: ArticleBlock[];
   /** Without an address: "coming soon". */
   related: { title: string; url: string }[];
+  /** The box at the end. Without a title there is none; an older CRM backend does not send it. */
+  cta?: { title: string; text: string; button_label: string; button_url: string; link_label: string; link_url: string };
   seo_title: string;
   seo_description: string;
 };

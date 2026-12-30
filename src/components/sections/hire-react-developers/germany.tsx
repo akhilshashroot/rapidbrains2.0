@@ -105,7 +105,7 @@ export default function GermanySection() {
             </ul>
             {" "}
             <a className="rbh-btn" href="#callback">
-              Talk to our team
+              Let’s Connect
             </a>
             {" "}
           </div>

@@ -10,7 +10,7 @@ export default function AnyAiSpecialismOnboardedIn24Section() {
           {" "}
           <div className="dc-how-copy">
             <h2>
-              {"Any AI specialism, "}
+              {"Any expert domain, "}
               <span className="muted-word">
                 onboarded in 24 hours.
               </span>
@@ -30,7 +30,7 @@ export default function AnyAiSpecialismOnboardedIn24Section() {
                 Brief
               </b>
               <p>
-                Describe the use case, data and target.
+                Share the domain, task type and volume.
               </p>
             </li>
             {" "}
@@ -42,7 +42,7 @@ export default function AnyAiSpecialismOnboardedIn24Section() {
                 Matched
               </b>
               <p>
-                Specialists with shipped AI work.
+                Experts with verified credentials.
               </p>
             </li>
             {" "}
@@ -54,7 +54,7 @@ export default function AnyAiSpecialismOnboardedIn24Section() {
                 Onboarded
               </b>
               <p>
-                Contract, NDA and data access agreed.
+                Guidelines, NDA and tool access set up.
               </p>
             </li>
             {" "}

@@ -15,6 +15,8 @@ import "@/styles/site/shared-1c87a20c.css";
 import "@/styles/site/global-ded8831b.css";
 import "@/styles/site/hire-react-developers-363f7f17.css";
 import "@/styles/site/global-c595f5c0.css";
+import "@/styles/site/testimonials-more.css";
+import "@/styles/site/hire-react-rates.css";
 import type { Metadata } from "next";
 import JsonLd from "@/components/common/json-ld";
 import SiteFonts from "@/components/common/site-fonts";
@@ -45,13 +47,13 @@ export const metadata: Metadata = {
   "title": {
     "absolute": "Hire React.js Developers in 24 Hours | Germany, EU & US | RapidBrains"
   },
-  "description": "Hire vetted React.js developers in 24 hours for teams in Germany, Europe, the US and worldwide. CET or US hours, GDPR-ready contracts and built-in EOR in 85+ countries. Contract, dedicated or full-time, with hourly rates based on location.",
+  "description": "Hire vetted React.js developers in 24 hours for teams in Germany, Europe, the US and worldwide. CET or US hours, GDPR-ready contracts and built-in EOR. Contract, dedicated or full-time, with hourly rates based on location.",
   "alternates": {
     "canonical": "/hire/react-developers/"
   },
   "openGraph": {
     "title": "Hire React.js Developers in 24 Hours | Germany, EU & US | RapidBrains",
-    "description": "Hire vetted React.js developers in 24 hours for teams in Germany, Europe, the US and worldwide. CET or US hours, GDPR-ready contracts and built-in EOR in 85+ countries. Contract, dedicated or full-time, with hourly rates based on location.",
+    "description": "Hire vetted React.js developers in 24 hours for teams in Germany, Europe, the US and worldwide. CET or US hours, GDPR-ready contracts and built-in EOR. Contract, dedicated or full-time, with hourly rates based on location.",
     "type": "website",
     "url": "/hire/react-developers/",
     "siteName": "RapidBrains",
@@ -60,7 +62,7 @@ export const metadata: Metadata = {
   "twitter": {
     "card": "summary_large_image",
     "title": "Hire React.js Developers in 24 Hours | Germany, EU & US | RapidBrains",
-    "description": "Hire vetted React.js developers in 24 hours for teams in Germany, Europe, the US and worldwide. CET or US hours, GDPR-ready contracts and built-in EOR in 85+ countries. Contract, dedicated or full-time, with hourly rates based on location."
+    "description": "Hire vetted React.js developers in 24 hours for teams in Germany, Europe, the US and worldwide. CET or US hours, GDPR-ready contracts and built-in EOR. Contract, dedicated or full-time, with hourly rates based on location."
   }
 };
 
@@ -96,7 +98,7 @@ export default function HireReactDevelopersPage() {
       <div className="toast" id="toast">
         Thanks — your request has been noted in this demo.
       </div>
-      <PageScripts scripts={["/js/109bcd0f.js", "/js/9ae0504a.js", "/js/0f0050b4.js", "/js/eff57208.js", "/js/f2edea09.js", "/js/c9271cb2.js"]} />
+      <PageScripts scripts={["/js/109bcd0f.js", "/js/9ae0504a.js", "/js/0f0050b4.js", "/js/eff57208.js", "/js/hire-react-rates.js", "/js/f2edea09.js", "/js/c9271cb2.js"]} />
     </>
   );
 }

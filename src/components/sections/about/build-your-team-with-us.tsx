@@ -14,7 +14,7 @@ export default function BuildYourTeamWithUsSection() {
             Build your team with us.
           </h3>
           <span>
-            Talk to our team
+            Let’s Connect
           </span>
         </a>
         {" "}

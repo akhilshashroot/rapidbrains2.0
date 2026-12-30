@@ -398,7 +398,7 @@ export default function TalentSection() {
               Filter by role, seniority, rate and working hours.
             </p>
             <a className="btn" href="#callback">
-              Book a Call
+              Book a Meeting
             </a>
           </div>
         </div>

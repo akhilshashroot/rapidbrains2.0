@@ -25,9 +25,14 @@ export const PAGE_ROUTES: Record<string, string> = {
   "RapidBrains Energy and Utilities.html": "/industries/energy/",
   "RapidBrains Insights.html": "/insights/",
   "RapidBrains Guides.html": "/guides/",
+  "RapidBrains Guides Hiring.html": "/guides/hiring/",
+  "RapidBrains Guides Global Employment.html": "/guides/global-employment/",
+  "RapidBrains Guides Remote Teams.html": "/guides/remote-teams/",
+  "RapidBrains Guide Hiring Models.html": "/guides/hiring-models-explained/",
   "RapidBrains Knowledge Base.html": "/knowledge-base/",
   "RapidBrains KB How Billing Works.html": "/knowledge-base/how-billing-works/",
   "RapidBrains Contact.html": "/contact/",
+  "RapidBrains Privacy Policy.html": "/privacy-policy/",
   "RapidBrains Open Jobs.html": "/jobs/",
   "RapidBrains Candidate Benefits.html": "/candidates/benefits/",
   "RapidBrains Candidate How It Works.html": "/candidates/how-it-works/",
@@ -46,9 +51,20 @@ export const PAGE_ROUTES: Record<string, string> = {
 
 /** Asset tokens used inside page scripts, mapped to files in /public. */
 export const SCRIPT_ASSETS: Record<string, string> = {
-  "__RBA_0__": "/assets/12771775.jpg",
-  "__RBA_1__": "/assets/63f76d4e.jpg",
-  "__RBA_2__": "/assets/896d7c01.jpg"
+  "__RBA_23__": "/assets/439d24bd.webp",
+  "__RBA_24__": "/assets/d6a9d1eb.webp",
+  "__RBA_25__": "/assets/4de87c92.webp",
+  "__RBA_26__": "/assets/1c5ec82a.webp",
+  "__RBA_7__": "/assets/d07d0121.jpg",
+  "__RBD_021a40fe11f0d9708fe2__": "/assets/b873e1e6.jpg",
+  "__RBD_4e740b08141498f6f68b__": "/assets/41d00333.jpg",
+  "__RBD_56363c2dc3062703cbe2__": "/assets/9fd3f7ed.jpg",
+  "__RBD_98ad97872ac6796071ca__": "/assets/63f76d4e.jpg",
+  "__RBD_a1d10c0ffee5c2eeb1a7__": "/assets/4986c86b.jpg",
+  "__RBD_c0f1a9e2b7__": "/assets/d434722d.jpg",
+  "__RBD_d0e1a7b3c5__": "/assets/e14f9de0.jpg",
+  "__RBD_e37bfb26bbdb84c2b6d4__": "/assets/f1a55e8a.jpg",
+  "__RBD_fe3d6086568de9f8d507__": "/assets/5b18e465.jpg"
 };
 
 export const SITE_PATHS = [

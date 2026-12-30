@@ -31,7 +31,7 @@ export default function ReadyForProcurementSecurityAndAuditSection() {
               <b>
                 Compliant employment
               </b>
-              No misclassification risk across 85+ countries.
+              No misclassification risk, wherever you hire.
             </li>
             {" "}
             <li>

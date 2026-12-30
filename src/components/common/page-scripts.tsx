@@ -1,5 +1,6 @@
 "use client";
 
+import "@/styles/site/popup-forms.css";
 import { useEffect } from "react";
 import { PAGE_ROUTES, SCRIPT_ASSETS } from "@/constants/routes";
 import {
@@ -109,8 +110,8 @@ export default function PageScripts({ scripts }: { scripts: string[] }) {
     // On window, so it runs after every handler on the form or document.
     window.addEventListener("submit", preventUnhandledSubmit);
 
-    // The currency switch comes last: it converts what the page's own scripts wrote in dollars.
-    const sources = [...scripts, "/js/currency.js"];
+    // The currency switch comes after the page's own scripts: it converts what they wrote in dollars.
+    const sources = [...scripts, "/js/currency.js", "/js/forms.js"];
     let pending = sources.length;
     const done = () => {
       if (--pending) return;

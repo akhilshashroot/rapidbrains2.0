@@ -1,17 +1,17 @@
 import GuidePageFrame, { Breadcrumbs } from "@/components/sections/guides/guide-page-frame";
-import "@/styles/site/guides.css";
+import "@/styles/site/guide.css";
 import "@/styles/site/knowledge-base-article.css";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Fragment } from "react";
 import ArticleBlockView from "@/components/sections/knowledge-base/article-block";
 import ArticleFeedback from "@/components/sections/knowledge-base/article-feedback";
 import OptionalLink from "@/components/sections/knowledge-base/optional-link";
-import { Inline } from "@/lib/blog/inline";
+import { chapterIds } from "@/components/sections/guides/guide-article";
+import GuideToc from "@/components/sections/guides/guide-toc";
+import { Inline, linkTarget } from "@/lib/blog/inline";
 import { articlePath, topicPath } from "@/lib/knowledge-base";
 import { getKnowledgeBase } from "@/lib/knowledge-base.server";
 import { pageMetadata } from "@/lib/page-metadata";
-import { href } from "@/lib/paths";
 
 /**
  * A help article. Rebuilt like the knowledge base itself; one published after the build is made on its
@@ -47,11 +47,10 @@ export default async function ArticlePage({ params }: Props) {
   const { slug } = await params;
   const article = await findArticle(slug);
   if (!article) notFound();
-  // Its articles are listed next to the text.
   const topic = (await getKnowledgeBase()).topics.find(({ code }) => code === article.topic);
   const trail = [
     { name: "Home", path: "/" },
-    { name: "Knowledge base", path: "/knowledge-base/" },
+    { name: "Knowledge Base", path: "/knowledge-base/" },
     ...(topic ? [{ name: topic.name, path: topicPath(topic) }] : []),
     { name: article.title },
   ];
@@ -60,52 +59,64 @@ export default async function ArticlePage({ params }: Props) {
     article.read_minutes && `${article.read_minutes} min read`,
     `Updated ${month(article.updated_on)}`,
   ].filter(Boolean);
+  const { summary, blocks, related, cta } = article;
+  const headings = blocks.flatMap((block, i) => (block.type === "heading" ? [{ block: i, title: block.text }] : []));
+  const ids = chapterIds(headings.map(({ title }) => title));
+  const entries = [
+    ...(summary ? [{ id: "short", title: "In short" }] : []),
+    ...headings.map(({ title }, i) => ({ id: ids[i], title })),
+  ];
+  const button = cta?.button_label ? linkTarget(cta.button_url) : null;
+  const link = cta?.link_label ? linkTarget(cta.link_url) : null;
 
   return (
     <GuidePageFrame trail={trail} current={[35]}>
-      <section className="rb-hg gh-hero">
+      <section className="rb-hg gd-hero">
         <div className="wrap">
           <Breadcrumbs trail={trail} />
-          <h1>{article.title}</h1>
-          <p className="gh-lede">{article.intro}</p>
-          <div className="kba-meta">
+          <div className="gd-kick">
+            <b>Help article</b>
             {facts.map((fact, i) => (
-              <Fragment key={i}>
-                {i > 0 && <span>·</span>}
-                <span>{fact}</span>
-              </Fragment>
+              <span key={i}>{fact}</span>
             ))}
           </div>
+          <h1>{article.title}</h1>
+          <p className="gd-lede">{article.intro}</p>
         </div>
       </section>
-      <div className="wrap">
-        <div className="kba">
-          <aside className="kba-side" aria-label={topic ? `${topic.name} articles` : "Knowledge base"}>
-            {topic && <small>{topic.name}</small>}
-            {topic?.articles.map(({ title, url }, i) => (
-              <OptionalLink key={i} url={url} current={url === articlePath(slug)} markSoon>
-                {title}
-              </OptionalLink>
+      <section className="gd-sec">
+        <div className="wrap gd-wrap">
+          <GuideToc entries={entries} title="In this article" />
+          <article className="gd-body">
+            {summary && (
+              <>
+                <h2 id="short">In short</h2>
+                <div className="gd-tldr">
+                  <b>The short version</b>
+                  <Inline text={summary} />
+                </div>
+              </>
+            )}
+            {blocks.map((block, i) => (
+              <ArticleBlockView key={i} block={block} id={ids[headings.findIndex((heading) => heading.block === i)]} />
             ))}
-            <a href={href("/knowledge-base/")} style={{ marginTop: 14, borderLeftColor: "transparent" }}>
-              ← All help topics
-            </a>
-          </aside>
-          <article className="kba-body">
-            {article.summary && (
-              <div className="kba-sum">
-                <b>In short</b>
-                <Inline text={article.summary} />
+            {cta?.title && (
+              <div className="gd-cta">
+                <h3>{cta.title}</h3>
+                {cta.text && <p>{cta.text}</p>}
+                {button && <a href={button.href}>{cta.button_label}</a>}
+                {link && (
+                  <a className="ghost" href={link.href}>
+                    {cta.link_label}
+                  </a>
+                )}
               </div>
             )}
-            {article.blocks.map((block, i) => (
-              <ArticleBlockView key={i} block={block} />
-            ))}
             <ArticleFeedback />
-            {article.related.length > 0 && (
-              <div className="kba-rel">
-                <h2>Related</h2>
-                {article.related.map(({ title, url }, i) => (
+            {related.length > 0 && (
+              <div className="gd-rel">
+                <h3>Related</h3>
+                {related.map(({ title, url }, i) => (
                   <OptionalLink key={i} url={url}>
                     {url ? title : `${title} (coming soon)`}
                   </OptionalLink>
@@ -114,7 +125,7 @@ export default async function ArticlePage({ params }: Props) {
             )}
           </article>
         </div>
-      </div>
+      </section>
     </GuidePageFrame>
   );
 }

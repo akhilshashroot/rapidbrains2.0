@@ -87,7 +87,7 @@ export default function YourOptionsForEnterpriseTalentComparedSection() {
                 Where you have entities
               </div>
               <div className="cmp-cell cmp-rb">
-                85+ countries, no entity
+                Built-in EOR, no entity
               </div>
               {" "}
               <div className="cmp-label">

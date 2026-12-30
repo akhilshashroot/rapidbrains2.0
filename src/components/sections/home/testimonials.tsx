@@ -53,17 +53,17 @@ export default function TestimonialsSection() {
               </span>
             </span>
             {" "}
-            <img className="is-on" src={asset("/assets/9f279655.jpg")} alt="Tyler Plack, South River Mortgage" loading="lazy" decoding="async" />
+            <img className="is-on" src={asset("/assets/2a054552.jpg")} alt="Tyler Plack, South River Mortgage" loading="lazy" decoding="async" />
             {" "}
-            <img src={asset("/assets/90e893f5.jpg")} alt="Pramod Muralidharan, adesso SE" loading="lazy" decoding="async" />
+            <img src={asset("/assets/1348e3a6.jpg")} alt="Pramod Muralidharan, adesso SE" loading="lazy" decoding="async" />
             {" "}
-            <img src={asset("/assets/de5c37e7.jpg")} alt="" loading="lazy" decoding="async" />
+            <img src={asset("/assets/f65bb82b.jpg")} alt="" loading="lazy" decoding="async" />
             {" "}
-            <img src={asset("/assets/ce6d4e68.jpg")} alt="" loading="lazy" decoding="async" />
+            <img src={asset("/assets/cf30c24b.jpg")} alt="" loading="lazy" decoding="async" />
             {" "}
-            <img src={asset("/assets/9028f456.jpg")} alt="" loading="lazy" decoding="async" />
+            <img src={asset("/assets/3be7a099.jpg")} alt="" loading="lazy" decoding="async" />
             {" "}
-            <img src={asset("/assets/90815d4c.jpg")} alt="" loading="lazy" decoding="async" />
+            <img src={asset("/assets/5507539c.jpg")} alt="" loading="lazy" decoding="async" />
             {" "}
             <div className="tm-metric tm-fade" id="tmMetric">
               <strong>
@@ -99,11 +99,14 @@ export default function TestimonialsSection() {
               <blockquote className="tm-quote tm-quote--long tm-fade" id="tmQuote">
                 RapidBrains has been transformational for our business. We started with one staff member and a part-time team to cover our end-user support. Today we employ a small dedicated team of engineers who focus exclusively on our needs. As an engineer myself, I have been impressed with the teams’ working knowledge of various environments (both legacy and new), specifically Python, PHP, and DevOps (which had historically been challenges within our space). I’ve slowly been replacing our stateside team members with team members from RapidBrains, only to find that their code quality is better, work is completed faster, and at a lower cost. We started work together in 2023 and haven’t looked back — today I consider RapidBrains a strategic partner.
               </blockquote>
+              <button type="button" className="tm-more" id="tmMore" aria-expanded="false" hidden>
+                Read more
+              </button>
               {" "}
             </div>
             {" "}
             <div className="tm-person tm-fade" id="tmPerson">
-              <img src={asset("/assets/9f279655.jpg")} alt="" loading="lazy" decoding="async" />
+              <img src={asset("/assets/2a054552.jpg")} alt="" loading="lazy" decoding="async" />
               <div>
                 <b>
                   Tyler Plack

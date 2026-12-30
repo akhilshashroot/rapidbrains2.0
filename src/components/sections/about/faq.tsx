@@ -26,7 +26,7 @@ export default function FaqSection() {
               </span>
             </div>
             <div className="faq-answer">
-              RapidBrains is a global talent partner with built-in Employer of Record. We help companies find, hire, employ and manage vetted technology talent in 85+ countries.
+              RapidBrains is a global talent partner with built-in Employer of Record. We help companies find, hire, employ and manage vetted technology talent worldwide.
             </div>
           </div>
           {" "}

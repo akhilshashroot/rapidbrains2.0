@@ -55,7 +55,7 @@ export default function FaqSection() {
               <a href={href("/hire-permanently/")}>
                 permanent hires
               </a>
-              , and we handle contracts, payroll and compliance in 85+ countries.
+              , and we handle contracts, payroll and compliance through our built-in EOR.
             </div>
           </div>
           {" "}

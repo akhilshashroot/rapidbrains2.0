@@ -31,7 +31,7 @@ export default function ClearReportingForBoardsAndOperatingSection() {
               <b>
                 Compliant employment
               </b>
-              Contracts, payroll and tax handled in 85+ countries.
+              Contracts, payroll and tax handled through our EOR.
             </li>
             {" "}
             <li>

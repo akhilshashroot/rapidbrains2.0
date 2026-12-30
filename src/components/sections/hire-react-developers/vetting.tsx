@@ -148,10 +148,6 @@ export default function VettingSection() {
               not scored by a bot.
             </h3>
             {" "}
-            <p>
-              Lens AI finds and ranks matches. A recruiter and a senior React.js engineer approve every profile we send.
-            </p>
-            {" "}
           </div>
           {" "}
         </div>

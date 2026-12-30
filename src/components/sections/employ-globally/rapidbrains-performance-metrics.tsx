@@ -11,7 +11,7 @@ export default function RapidbrainsPerformanceMetricsSection() {
           <article className="rb-perf-card" style={{ "--tint": "rgba(255,169,211,.34)" } as CSSProperties}>
             <div className="rb-perf-top">
               <span>
-                FLAT FEE
+                STARTS FROM
               </span>
               <span className="rb-perf-idx">
                 01
@@ -37,25 +37,22 @@ export default function RapidbrainsPerformanceMetricsSection() {
           <article className="rb-perf-card" style={{ "--tint": "rgba(211,174,255,.36)" } as CSSProperties}>
             <div className="rb-perf-top">
               <span>
-                COVERAGE
+                CONTRACTS
               </span>
               <span className="rb-perf-idx">
                 02
               </span>
             </div>
             <div className="rb-perf-num">
-              <span data-count="85">
-                85
+              <span>
+                Local
               </span>
-              <small>
-                +
-              </small>
             </div>
             <div className="rb-perf-label">
-              Countries
+              Employment contracts
             </div>
             <div className="rb-perf-desc">
-              Local contracts and payroll
+              With payroll and benefits included
             </div>
           </article>
           {" "}

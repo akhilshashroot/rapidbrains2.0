@@ -86,7 +86,7 @@ export default function FaqSection() {
               </span>
             </div>
             <div className="faq-answer">
-              We hire and employ talent in 85+ countries, with payroll and local compliance handled in each.
+              We source talent worldwide and employ them through our EOR, with payroll and local compliance handled. Ask us about a specific country and we will confirm.
             </div>
           </div>
           {" "}

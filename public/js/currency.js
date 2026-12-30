@@ -28,7 +28,7 @@ document.body.appendChild(bar);mark();
 if(PRICING){requestAnimationFrame(function(){bar.classList.add('show')});return}
 
 /* converts the $ amounts on the page; the bar shows while one is in view */
-var RX=/\$(\d[\d,]*(?:\.\d+)?)(\s?[kKM]\b)?(?:(\s?[–-]\s?)\$?(\d[\d,]*(?:\.\d+)?)(\s?[kKM]\b)?)?/g;
+var RX=/(?<![A-Za-z])\$(\d[\d,]*(?:\.\d+)?)(\s?[kKM]\b)?(?:(\s?[–-]\s?)\$?(\d[\d,]*(?:\.\d+)?)(\s?[kKM]\b)?)?/g;
 var SKIP=/^(SCRIPT|STYLE|TEXTAREA|CODE|PRE|NOSCRIPT|SVG)$/;
 function one(a,suf,f){var v=parseFloat(a.replace(/,/g,'')),c=v*f,d=(a.split('.')[1]||'').length,s=(suf||'').trim(),o;
  if(f===1)return a+(suf||'');

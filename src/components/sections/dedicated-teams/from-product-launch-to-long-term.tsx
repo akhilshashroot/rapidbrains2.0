@@ -363,7 +363,7 @@ export default function FromProductLaunchToLongTermSection() {
                 {"Payroll & compliance"}
               </b>
               <p>
-                Local pay, taxes and labour law in 85+ countries.
+                Local pay, taxes and labour law, handled for you.
               </p>
             </div>
             {" "}
@@ -649,7 +649,7 @@ export default function FromProductLaunchToLongTermSection() {
                   Your job
                 </div>
                 <div className="cmp-cell cmp-rb cmp-last">
-                  Handled in 85+ countries
+                  Handled by RapidBrains
                 </div>
                 {" "}
               </div>
@@ -680,7 +680,7 @@ export default function FromProductLaunchToLongTermSection() {
                 Tell us what you are building. We’ll propose roles, seniority and a budget in one 15-minute call.
               </p>
               <a className="btn" href="#callback">
-                Book a 15-min call
+                Book a Meeting
               </a>
             </div>
             {" "}
@@ -732,7 +732,7 @@ export default function FromProductLaunchToLongTermSection() {
                 Local compliance
               </b>
               <span>
-                Contracts, payroll and tax in 85+ countries
+                Contracts, payroll and tax, handled locally
               </span>
             </li>
             {" "}

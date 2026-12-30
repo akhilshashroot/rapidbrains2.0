@@ -381,7 +381,7 @@ export default function WhenFlexibleEngineeringTalentMakesTheSection() {
                 Compliance
               </b>
               <p>
-                Local labour law, taxes and contractor rules in 85+ countries.
+                Local labour law, taxes and contractor rules, handled for you.
               </p>
             </div>
             {" "}
@@ -643,7 +643,7 @@ export default function WhenFlexibleEngineeringTalentMakesTheSection() {
                   Your job after hire
                 </div>
                 <div className="cmp-cell cmp-rb">
-                  Handled in 85+ countries
+                  Handled by RapidBrains
                 </div>
                 {" "}
                 <div className="cmp-label cmp-last">
@@ -693,7 +693,7 @@ export default function WhenFlexibleEngineeringTalentMakesTheSection() {
                 {"Tell us the roles and timeline. We'll recommend the right mix in one 15-minute call."}
               </p>
               <a className="btn" href="#callback">
-                Book a 15-min call
+                Book a Meeting
               </a>
             </div>
             {" "}
@@ -745,7 +745,7 @@ export default function WhenFlexibleEngineeringTalentMakesTheSection() {
                 Local compliance
               </b>
               <span>
-                Contracts, payroll and tax in 85+ countries
+                Contracts, payroll and tax, handled locally
               </span>
             </li>
             {" "}

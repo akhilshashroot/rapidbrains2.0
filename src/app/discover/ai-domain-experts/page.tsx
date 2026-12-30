@@ -34,15 +34,15 @@ import SiteFooter2 from "@/components/layout/site-footer-2";
 
 export const metadata: Metadata = {
   "title": {
-    "absolute": "Hire AI Domain Experts: LLMs, Vision, MLOps & Governance | RapidBrains"
+    "absolute": "AI Domain Experts for Model Training & Evaluation | RapidBrains"
   },
-  "description": "Hire AI specialists for LLM apps, RAG, agents, computer vision, MLOps and AI governance. Assessed on shipped projects, EU AI Act aware, onboarded in 24 hours.",
+  "description": "Hire doctors, lawyers, finance professionals, engineers and scientists to write, review and grade AI training data. Credentials verified, onboarded in 24 hours.",
   "alternates": {
     "canonical": "/discover/ai-domain-experts/"
   },
   "openGraph": {
-    "title": "Hire AI Domain Experts: LLMs, Vision, MLOps & Governance | RapidBrains",
-    "description": "Hire AI specialists for LLM apps, RAG, agents, computer vision, MLOps and AI governance. Assessed on shipped projects, EU AI Act aware, onboarded in 24 hours.",
+    "title": "AI Domain Experts for Model Training & Evaluation | RapidBrains",
+    "description": "Hire doctors, lawyers, finance professionals, engineers and scientists to write, review and grade AI training data. Credentials verified, onboarded in 24 hours.",
     "type": "website",
     "url": "/discover/ai-domain-experts/",
     "siteName": "RapidBrains",
@@ -50,8 +50,8 @@ export const metadata: Metadata = {
   },
   "twitter": {
     "card": "summary_large_image",
-    "title": "Hire AI Domain Experts: LLMs, Vision, MLOps & Governance | RapidBrains",
-    "description": "Hire AI specialists for LLM apps, RAG, agents, computer vision, MLOps and AI governance. Assessed on shipped projects, EU AI Act aware, onboarded in 24 hours."
+    "title": "AI Domain Experts for Model Training & Evaluation | RapidBrains",
+    "description": "Hire doctors, lawyers, finance professionals, engineers and scientists to write, review and grade AI training data. Credentials verified, onboarded in 24 hours."
   }
 };
 

@@ -40,7 +40,7 @@ export default function GreatTeamsWithoutBordersSection() {
           {" "}
           <div className="ab-ctas">
             <a className="btn" href="#callback">
-              Talk to us
+              Let’s Connect
             </a>
             <a className="hod-link" href={href("/jobs/")}>
               Join as talent

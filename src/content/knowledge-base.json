@@ -171,7 +171,7 @@
     },
     {
      "title": "Data processing and GDPR",
-     "url": "",
+     "url": "/knowledge-base/data-processing-and-gdpr/",
      "popular": false
     },
     {
@@ -375,8 +375,25 @@
    "updated_on": "2026-12-29",
    "seo_title": "How Billing Works | RapidBrains Knowledge Base",
    "seo_description": "How RapidBrains billing works: monthly invoices, hourly and monthly rates, permanent hiring and EOR fees, currencies and rate changes.",
-   "summary": "You get one invoice a month covering everyone who works for you through RapidBrains. Rates are all-inclusive, with no hiring fee for contract developers.",
+   "summary": "You get one invoice a month covering everyone who works for you through RapidBrains. Rates are all-inclusive, and there is no hiring fee for contract developers.",
    "blocks": [
+    {
+     "type": "facts",
+     "items": [
+      {
+       "label": "Invoices",
+       "value": "Monthly"
+      },
+      {
+       "label": "Currencies",
+       "value": "USD · EUR · GBP"
+      },
+      {
+       "label": "Hiring fee (contract)",
+       "value": "None"
+      }
+     ]
+    },
     {
      "type": "heading",
      "text": "What you are billed for"
@@ -420,7 +437,7 @@
     },
     {
      "type": "text",
-     "text": "You can see and download every invoice from your account. See *Downloading invoices* (coming soon)."
+     "text": "You can see and download every invoice from your account."
     },
     {
      "type": "heading",
@@ -428,7 +445,7 @@
     },
     {
      "type": "text",
-     "text": "Your invoice currency is agreed when you sign your contract."
+     "text": "Invoices are issued in USD, EUR or GBP, agreed when you sign your contract."
     },
     {
      "type": "heading",
@@ -457,10 +474,167 @@
      "url": "/guides/hiring-models-explained/"
     },
     {
+     "title": "Downloading invoices",
+     "url": ""
+    },
+    {
      "title": "Payment methods",
      "url": ""
     }
-   ]
+   ],
+   "cta": {
+    "title": "Questions about billing?",
+    "text": "Talk to our team about rates, invoices or a custom setup for your company.",
+    "button_label": "Let’s Connect",
+    "button_url": "#callback",
+    "link_label": "See pricing",
+    "link_url": "/pricing/"
+   }
+  },
+  {
+   "slug": "data-processing-and-gdpr",
+   "title": "Data processing and GDPR",
+   "topic": "legal",
+   "intro": "How RapidBrains handles personal data for clients in the EU, EEA, Switzerland and the UK, and what the Data Processing Agreement covers.",
+   "read_minutes": 4,
+   "updated_on": "2026-12-30",
+   "seo_title": "Data Processing and GDPR | RapidBrains Knowledge Base",
+   "seo_description": "How RapidBrains processes personal data under GDPR: controller and processor roles, security, data transfers, deletion and how to get a signed DPA.",
+   "summary": "When you share personal data with us, you are the controller and RapidBrains is your processor. We use the data only to deliver our services and your instructions. Our Data Processing Agreement (DPA) sets out how, and it forms part of your contract.",
+   "blocks": [
+    {
+     "type": "facts",
+     "items": [
+      {
+       "label": "Your role",
+       "value": "Controller"
+      },
+      {
+       "label": "Our role",
+       "value": "Processor"
+      },
+      {
+       "label": "Applies to",
+       "value": "EU, EEA, CH, UK data"
+      },
+      {
+       "label": "Breach notice",
+       "value": "Without undue delay"
+      }
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Who does what"
+    },
+    {
+     "type": "subheading",
+     "text": "You, as controller"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Decide why and how the personal data is used.",
+      "Have the notices and consents needed to share it with us.",
+      "Meet your own obligations under data protection law."
+     ]
+    },
+    {
+     "type": "subheading",
+     "text": "RapidBrains, as processor"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Processes personal data only to perform the services in your agreement.",
+      "Takes the steps needed to carry out the agreement.",
+      "Follows your other reasonable instructions, where they fit the agreement."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "What data we process"
+    },
+    {
+     "type": "text",
+     "text": "We process the customer data you provide to us. Depending on how you use our services, it may include special categories of data. We use it to store and run the services, and to give you customer and technical support."
+    },
+    {
+     "type": "heading",
+     "text": "How we protect it"
+    },
+    {
+     "type": "list",
+     "items": [
+      "**Security measures:** technical and organisational measures to protect personal data and keep it confidential.",
+      "**Confidentiality:** everyone who processes the data for us, including staff and subcontractors, is bound by confidentiality.",
+      "**Incidents:** if a security incident affects your data, we tell you without undue delay and share details as we learn them.",
+      "**Audits:** on written request, we share relevant certifications, audit summaries and security documentation in confidence."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Where data is stored"
+    },
+    {
+     "type": "text",
+     "text": "We store and process EU data in data centres inside and outside the European Union, with appropriate safeguards for international transfers."
+    },
+    {
+     "type": "heading",
+     "text": "When data is deleted"
+    },
+    {
+     "type": "text",
+     "text": "When your services end, we delete the personal data, unless the law requires us to keep it. Data kept in backups is isolated and protected from any further processing."
+    },
+    {
+     "type": "heading",
+     "text": "Requests from individuals"
+    },
+    {
+     "type": "text",
+     "text": "If someone asks to access, correct or delete their data and you cannot do it yourself, we help you respond. We also share the information you need for data protection impact assessments."
+    },
+    {
+     "type": "heading",
+     "text": "Getting a signed DPA"
+    },
+    {
+     "type": "text",
+     "text": "The DPA is an addendum to your agreement with RapidBrains. To get a signed copy, email [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com).\n\nRead the full text on the [Data Processing Agreement](/data-processing-agreement/) page."
+    },
+    {
+     "type": "note",
+     "text": "This article is a summary. The Data Processing Agreement is the binding document."
+    }
+   ],
+   "related": [
+    {
+     "title": "Data Processing Agreement",
+     "url": "/data-processing-agreement/"
+    },
+    {
+     "title": "Privacy Policy",
+     "url": "/privacy-policy/"
+    },
+    {
+     "title": "NDA and IP assignment",
+     "url": ""
+    },
+    {
+     "title": "Security and system access",
+     "url": ""
+    }
+   ],
+   "cta": {
+    "title": "Need a signed DPA or have a privacy question?",
+    "text": "Our team can send the DPA for signature and answer questions about how we handle data.",
+    "button_label": "Email privacy@rapidbrains.com",
+    "button_url": "mailto:privacy@rapidbrains.com",
+    "link_label": "Read the full DPA",
+    "link_url": "/data-processing-agreement/"
+   }
   }
  ]
 }

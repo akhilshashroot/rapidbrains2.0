@@ -26,13 +26,19 @@ export default function RatesSection() {
           {" "}
         </div>
         {" "}
-        <div className="rbh-ladder">
-          {" "}
+        <p className="rbh-locnote" id="rbLocNote">
+          {"Rates for talent based in "}
+          <b id="rbLocName">
+            Eastern Europe
+          </b>
+          . Change the location or currency in the bar at the bottom of the screen.
+        </p>
+        <div className="rbh-ladder rbh-ladder3">
           <article className="rbh-step rbh-rv">
             <span className="rbh-step-tag">
               JUNIOR · 1–2 YRS
             </span>
-            <strong>
+            <strong data-lv="0">
               $19–24
               <small>
                 {" /hr"}
@@ -61,7 +67,7 @@ export default function RatesSection() {
             <span className="rbh-step-tag">
               MID-LEVEL · 3–5 YRS
             </span>
-            <strong>
+            <strong data-lv="1">
               $24–32
               <small>
                 {" /hr"}
@@ -93,7 +99,7 @@ export default function RatesSection() {
             <span className="rbh-step-tag">
               SENIOR · 5–8 YRS
             </span>
-            <strong>
+            <strong data-lv="2">
               $32–42
               <small>
                 {" /hr"}
@@ -114,35 +120,6 @@ export default function RatesSection() {
               </li>
               <li>
                 Code review and mentoring
-              </li>
-            </ul>
-          </article>
-          {" "}
-          <article className="rbh-step rbh-rv">
-            <span className="rbh-step-tag">
-              LEAD / ARCHITECT · 8+ YRS
-            </span>
-            <strong>
-              $42–55
-              <small>
-                {" /hr"}
-              </small>
-            </strong>
-            <em>
-              ≈ $7,280–9,530 a month
-            </em>
-            <p>
-              Designs front-end architecture and leads a React.js team.
-            </p>
-            <ul>
-              <li>
-                Architecture, design systems
-              </li>
-              <li>
-                Migrations and roadmaps
-              </li>
-              <li>
-                Hiring and team leadership
               </li>
             </ul>
           </article>
@@ -174,9 +151,6 @@ export default function RatesSection() {
                 </button>
                 <button type="button" className="on">
                   Senior
-                </button>
-                <button type="button">
-                  Lead
                 </button>
               </div>
             </div>

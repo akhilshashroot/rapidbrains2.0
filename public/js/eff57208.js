@@ -23,12 +23,7 @@ if(hp){hp.addEventListener('keydown',function(e){if(e.key==='Enter')send()});hg.
 
 /* profiles: Discover "Available right now" slider + filters */
 var rail=$('#talentGrid'),empty=$('#talentEmpty'),prev=$('#tPrev'),next=$('#tNext'),chips=$$('#talentChips button'),fL=$('#fLv'),fC=$('#fCountry'),fT=$('#fTz'),fE=$('#fEng'),fR=$('#fReset'),ty='all',tn=$('#typeNote');
-var TN={all:'',frontend:'<b>Front-end React.js developer.</b> Turns Figma designs into fast, accessible components and wires them to your APIs. Mid-level to senior, from $24/hr.',
- fullstack:'<b>Full-stack React.js developer.</b> Owns features end to end: React.js front end, a Node.js, Python or .NET API and the database. Senior, from $32/hr.',
- nextjs:'<b>Next.js specialist.</b> Chooses SSR, SSG or Server Components route by route for SEO, speed and hosting cost. Senior, from $32/hr.',
- dashboards:'<b>Dashboard engineer.</b> Data-heavy interfaces with complex state, large tables, charts, permissions and real-time updates. Senior to lead, from $32/hr.',
- migration:'<b>Migration &amp; performance engineer.</b> Class components to hooks, CRA to Vite, Pages to App Router, React 18 to 19, and Core Web Vitals fixes. Senior to lead, from $32/hr.',
- design:'<b>Design-system engineer.</b> A shared component library with tokens, accessibility and versioning that several squads can rely on. Senior to lead, from $32/hr.'};
+var TN={"all": "", "frontend": "<b>Front-end engineers.</b> React.js, Angular or Vue.js, turning designs into fast, accessible interfaces.", "backend": "<b>Back-end engineers.</b> APIs, services and data models in Java, Node.js, Python, .NET and Go.", "mobile": "<b>Mobile engineers.</b> Native iOS and Android, or cross-platform with Flutter and React Native.", "cloud": "<b>Cloud &amp; DevOps engineers.</b> AWS, Azure and GCP, Kubernetes, infrastructure as code and CI/CD.", "data": "<b>Data &amp; AI engineers.</b> Pipelines, ML models and LLM applications that run in production.", "qa": "<b>QA &amp; test automation engineers.</b> Automated test suites that catch regressions before your users do."};
 function arrows(){if(!prev)return;prev.disabled=rail.scrollLeft<4;next.disabled=rail.scrollLeft+rail.clientWidth>=rail.scrollWidth-4}
 function has(v,list){return v==='all'||(list||'').split(' ').indexOf(v)>-1}
 function filt(){var n=0;$$('.dc-bcard',rail).forEach(function(c){var ok=has(ty,c.dataset.type)&&(fL.value==='all'||c.dataset.level===fL.value)&&(fC.value==='all'||c.dataset.country===fC.value)&&has(fT.value,c.dataset.tz)&&has(fE.value,c.dataset.eng);c.classList.toggle('hide',!ok);if(ok)n++});

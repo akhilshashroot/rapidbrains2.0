@@ -127,7 +127,7 @@ export default function CompareSection() {
               Find the model that fits your team.
             </h3>
             <span className="btn">
-              Talk to our team
+              Let’s Connect
             </span>
           </div>
         </a>

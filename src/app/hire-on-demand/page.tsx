@@ -40,13 +40,13 @@ export const metadata: Metadata = {
   "title": {
     "absolute": "Hire on Demand: Contract Developers Onboarded in 24 Hours | RapidBrains"
   },
-  "description": "Hire vetted contract developers and technology professionals by the hour, part-time or full-time. Talent onboarded in 24 hours, with all-inclusive hourly rates based on location, with payroll and compliance handled in 85+ countries.",
+  "description": "Hire vetted contract developers and technology professionals by the hour, part-time or full-time. Talent onboarded in 24 hours, with all-inclusive hourly rates based on location, with payroll and compliance handled for you.",
   "alternates": {
     "canonical": "/hire-on-demand/"
   },
   "openGraph": {
     "title": "Hire on Demand: Contract Developers Onboarded in 24 Hours | RapidBrains",
-    "description": "Hire vetted contract developers and technology professionals by the hour, part-time or full-time. Talent onboarded in 24 hours, with all-inclusive hourly rates based on location, with payroll and compliance handled in 85+ countries.",
+    "description": "Hire vetted contract developers and technology professionals by the hour, part-time or full-time. Talent onboarded in 24 hours, with all-inclusive hourly rates based on location, with payroll and compliance handled for you.",
     "type": "website",
     "url": "/hire-on-demand/",
     "siteName": "RapidBrains",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   "twitter": {
     "card": "summary_large_image",
     "title": "Hire on Demand: Contract Developers Onboarded in 24 Hours | RapidBrains",
-    "description": "Hire vetted contract developers and technology professionals by the hour, part-time or full-time. Talent onboarded in 24 hours, with all-inclusive hourly rates based on location, with payroll and compliance handled in 85+ countries."
+    "description": "Hire vetted contract developers and technology professionals by the hour, part-time or full-time. Talent onboarded in 24 hours, with all-inclusive hourly rates based on location, with payroll and compliance handled for you."
   }
 };
 

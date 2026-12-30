@@ -45,7 +45,7 @@ export default function HireHeroSection() {
             {" "}
             <div className="rbh-hero-cta">
               <a className="rbh-btn" href="#callback">
-                Book a call
+                Book a Meeting
               </a>
             </div>
             {" "}

@@ -40,13 +40,13 @@ export const metadata: Metadata = {
   "title": {
     "absolute": "Employer of Record (EOR) Services from $199/month | RapidBrains"
   },
-  "description": "Employ talent in 85+ countries without a local entity. RapidBrains EOR handles contracts, payroll, taxes, benefits and compliance from $199 per employee per month, plus employment costs.",
+  "description": "Employ talent abroad without a local entity. RapidBrains EOR handles contracts, payroll, taxes, benefits and compliance from $199 per employee per month, plus employment costs.",
   "alternates": {
     "canonical": "/employ-globally/"
   },
   "openGraph": {
     "title": "Employer of Record (EOR) Services from $199/month | RapidBrains",
-    "description": "Employ talent in 85+ countries without a local entity. RapidBrains EOR handles contracts, payroll, taxes, benefits and compliance from $199 per employee per month, plus employment costs.",
+    "description": "Employ talent abroad without a local entity. RapidBrains EOR handles contracts, payroll, taxes, benefits and compliance from $199 per employee per month, plus employment costs.",
     "type": "website",
     "url": "/employ-globally/",
     "siteName": "RapidBrains",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   "twitter": {
     "card": "summary_large_image",
     "title": "Employer of Record (EOR) Services from $199/month | RapidBrains",
-    "description": "Employ talent in 85+ countries without a local entity. RapidBrains EOR handles contracts, payroll, taxes, benefits and compliance from $199 per employee per month, plus employment costs."
+    "description": "Employ talent abroad without a local entity. RapidBrains EOR handles contracts, payroll, taxes, benefits and compliance from $199 per employee per month, plus employment costs."
   }
 };
 

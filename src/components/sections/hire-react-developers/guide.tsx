@@ -53,7 +53,7 @@ export default function GuideSection() {
               Get vetted React.js profiles in 24 hours.
             </span>
             <a className="rbh-btn rbh-btn--light rbh-btn--sm" href="#callback">
-              Book a call
+              Book a Meeting
             </a>
           </div>
           {" "}
@@ -646,7 +646,7 @@ export default function GuideSection() {
                 Vetted talent platform
               </b>
               <span>
-                Pre-screened developers matched to your brief, on contract, as a team or full-time. With RapidBrains, our built-in EOR also handles employment and payroll in 85+ countries.
+                Pre-screened developers matched to your brief, on contract, as a team or full-time. With RapidBrains, our built-in EOR also handles employment and payroll.
               </span>
             </div>
             {" "}

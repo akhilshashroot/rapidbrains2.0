@@ -90,7 +90,7 @@ export default function WhyRapidbrainsSection() {
             </ul>
             {" "}
             <a className="rbh-btn rbh-btn--light" href="#callback">
-              Book a call
+              Book a Meeting
             </a>
             {" "}
           </div>

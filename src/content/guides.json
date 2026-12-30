@@ -233,7 +233,7 @@
        "type": "facts",
        "items": [
         {
-         "label": "Fee from",
+         "label": "Fee starts from",
          "value": "$199/employee/month"
         },
         {
@@ -245,8 +245,8 @@
          "value": "5–10 working days"
         },
         {
-         "label": "Coverage",
-         "value": "85+ countries"
+         "label": "Setup fee",
+         "value": "None"
         }
        ]
       },

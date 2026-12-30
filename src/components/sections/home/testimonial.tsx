@@ -5,7 +5,7 @@ export default function TestimonialSection() {
   return (
     <section className="testimonial">
       {" "}
-      <img src={asset("/assets/ba35ece0.webp")} alt="Winding road through green hills and lupins under a pink sunset sky" loading="lazy" decoding="async" />
+      <img src={asset("/assets/60ab055c.webp")} alt="River and cathedral towers under a vivid sunset sky" loading="lazy" decoding="async" />
       {" "}
       <div className="quote">
         Hire Globally.
