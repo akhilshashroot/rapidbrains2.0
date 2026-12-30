@@ -1,0 +1,32 @@
+/* Legal documents */
+.lg-hero{padding:clamp(48px,6vw,96px) 0 clamp(26px,3vw,44px)}
+.lg-hero h1{font-size:clamp(34px,4.4vw,58px);line-height:1.05;letter-spacing:-.035em;margin:0 0 14px;font-weight:600}
+.lg-hero p{margin:0;color:#6b6b73;font-size:15px}
+.lg-wrap{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(32px,5vw,88px);padding-bottom:clamp(56px,6vw,96px);align-items:start}
+.lg-side{position:sticky;top:96px;display:flex;flex-direction:column;gap:26px}
+.lg-side h4{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8b8b93;margin:0 0 10px}
+.lg-docs a,.lg-toc a{display:block;font-size:13.5px;line-height:1.35;color:#55555c;text-decoration:none;padding:7px 12px;border-radius:10px;transition:background .2s,color .2s}
+.lg-docs a:hover,.lg-toc a:hover{background:#f3f1f7;color:#111114}
+.lg-docs a.on{background:#111114;color:#fff}
+.lg-toc{max-height:calc(100vh - 380px);overflow:auto}
+.lg-body{max-width:780px;font-size:16px;line-height:1.75;color:#3d3d44}
+.lg-body h2{font-size:clamp(20px,1.8vw,25px);line-height:1.25;letter-spacing:-.02em;color:#111114;margin:44px 0 14px;font-weight:600;scroll-margin-top:100px}
+.lg-body h2:first-child{margin-top:0}
+.lg-body h3{font-size:17px;color:#111114;margin:26px 0 10px;font-weight:600}
+.lg-body p{margin:0 0 16px}
+.lg-body ul{margin:0 0 18px;padding-left:22px}
+.lg-body li{margin:0 0 10px}
+.lg-body ul ul{margin:10px 0 6px;list-style:circle}
+.lg-body ul ul li{margin:0 0 4px}
+.lg-body a{color:#111114;text-decoration:underline;text-underline-offset:3px}
+.lg-note{margin-top:40px;padding:18px 20px;border-radius:16px;background:linear-gradient(100deg,#fdeaf1,#efedff);font-size:14px;color:#46464c}
+@media(max-width:900px){.lg-wrap{grid-template-columns:minmax(0,1fr)}
+.lg-side{position:static}
+.lg-toc{display:none}}
+.rb-hg.lg-hero.lg-hero::before{opacity:.4!important}
+.lg-hero p{font-size:16.56px;line-height:1.65}
+.lg-body{font-size:14.96px;line-height:1.8}
+.lg-body h2{font-size:24px;letter-spacing:-.02em}
+.lg-body h3{font-size:15.5px}
+.lg-body li{margin-bottom:8px}
+.lg-docs a,.lg-toc a{font-size:14px}

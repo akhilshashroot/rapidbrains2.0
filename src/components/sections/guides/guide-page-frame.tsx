@@ -53,14 +53,22 @@ const breadcrumbData = (trail: Crumb[]) => ({
   })),
 });
 
-/** Header, footer and scripts around the guide pages. */
-export default function GuidePageFrame({ trail, data = [], children }: { trail: Crumb[]; data?: object[]; children: ReactNode }) {
+type Props = {
+  trail: Crumb[];
+  data?: object[];
+  /** Links to mark in the header menu; "Guides" by default. */
+  current?: number[];
+  children: ReactNode;
+};
+
+/** Header, footer and scripts around the guide, knowledge base, contact and legal pages. */
+export default function GuidePageFrame({ trail, data = [], current = [31], children }: Props) {
   return (
     <>
       <SiteFonts faces={[{"family":"Metropolis","weight":"400","file":"/assets/7b9a798c.woff2"},{"family":"Manrope","weight":"200","file":"/assets/e64effcb.woff2"},{"family":"Manrope","weight":"300","file":"/assets/4e3d30ad.woff2"},{"family":"Manrope","weight":"400","file":"/assets/8017c813.woff2"},{"family":"Manrope","weight":"500","file":"/assets/ec752716.woff2"},{"family":"Manrope","weight":"600","file":"/assets/8553b2f2.woff2"},{"family":"Manrope","weight":"700","file":"/assets/f2d70c06.woff2"},{"family":"Manrope","weight":"800","file":"/assets/d2655dd4.woff2"},{"family":"RB Header Manrope","weight":"200 800","file":"/assets/a27b3391.woff2"}]} />
       <JsonLd json={JSON.stringify([breadcrumbData(trail), ...data])} />
       <div className="page">
-        <SiteHeader current={[31]} />
+        <SiteHeader current={current} />
         <main id="top">{children}</main>
         <CallbackSection />
         <SiteFooter />

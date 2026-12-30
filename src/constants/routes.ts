@@ -1,3 +1,5 @@
+import { LEGAL_DOCUMENTS } from "@/constants/legal";
+
 /** Original page file names mapped to their routes; used by the page scripts. */
 export const PAGE_ROUTES: Record<string, string> = {
   "RapidBrains Homepage v14.html": "/",
@@ -23,6 +25,9 @@ export const PAGE_ROUTES: Record<string, string> = {
   "RapidBrains Energy and Utilities.html": "/industries/energy/",
   "RapidBrains Insights.html": "/insights/",
   "RapidBrains Guides.html": "/guides/",
+  "RapidBrains Knowledge Base.html": "/knowledge-base/",
+  "RapidBrains KB How Billing Works.html": "/knowledge-base/how-billing-works/",
+  "RapidBrains Contact.html": "/contact/",
   "RapidBrains Open Jobs.html": "/jobs/",
   "RapidBrains Candidate Benefits.html": "/candidates/benefits/",
   "RapidBrains Candidate How It Works.html": "/candidates/how-it-works/",
@@ -69,6 +74,10 @@ export const SITE_PATHS = [
   "/industries/logistics/",
   "/industries/energy/",
   "/insights/",
+  "/knowledge-base/",
+  "/knowledge-base/how-billing-works/",
+  "/contact/",
+  ...LEGAL_DOCUMENTS.map(({ path }) => path),
   "/jobs/",
   "/candidates/benefits/",
   "/candidates/how-it-works/",

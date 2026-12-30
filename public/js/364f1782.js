@@ -6,6 +6,8 @@ const img=(i,w,h)=>`<img src="${U(IMG[i%IMG.length],w,h)}" alt="" loading="lazy"
 
 // ---- case studies, FAQs, podcast, videos, whitepapers and guides come from the CRM; their text is escaped wherever it is put in HTML ----
 const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+// Only one help article is written so far; the others lead to the list of topics.
+const kbHref=a=>window.rbUrl(a==='How billing works'?'RapidBrains KB How Billing Works.html':'RapidBrains Knowledge Base.html');
 const caseHref=x=>window.rbUrl('RapidBrains Case Study.html')+'#'+encodeURIComponent(x.slug);
 const caseImg=x=>x.im?`<img src="${esc(x.im)}" alt="${esc(x.alt)}" loading="lazy" onerror="rbImageCopy(this)">`:'';
 const caseDate=iso=>iso?new Date(iso+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'';
@@ -87,14 +89,14 @@ const gateBtn=(x,cls)=>x.ok?`<button class="${cls}" type="button" data-gate="${e
 const playBtn=(x,lg)=>x.src?`<button class="in-play${lg?' in-play--lg':''}" type="button" aria-label="Play episode ${x.n}" data-play="${esc(x.id)}"><i></i></button>`:'<span class="in-soon">Coming soon</span>';
 const vidOver=x=>x.src?`<span class="in-vplay"><i></i></span>${x.len?`<span class="in-len">${esc(x.len)}</span>`:''}`:'<span class="in-len">Coming soon</span>';
 const R={
- 'case-studies':(x,i)=>window.rbUrl(`<a class="in-card in-case" href="RapidBrains Case Study.html${{saas:'#saas',fintech:'#fintech',automotive:'#automotive',logistics:'#logistics',pharma:'#pharma',pharmaceuticals:'#pharma',biotech:'#pharma',healthcare:'#pharma'}[String(x.ind).toLowerCase()]||''}"><div class="in-img">${img(i,800,460)}<span class="in-badge">${x.ind}</span></div><div class="in-bd"><small class="in-kicker">${x.tp} · ${x.dt.replace(/ \d+,/,"")}</small><h3>${x.t}</h3><p>${x.d}</p><dl>${x.m.map(([v,l])=>`<div><dt>${l}</dt><dd>${v}</dd></div>`).join('')}</dl><span class="in-more">Read case study</span></div></a>`),
+ 'case-studies':(x)=>`<a class="in-card in-case" href="${caseHref(x)}"><div class="in-img">${caseImg(x)}<span class="in-badge">${esc(x.ind)}</span></div><div class="in-bd"><small class="in-kicker">${esc(x.tp)} · ${x.dt.replace(/ \d+,/,"")}</small><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p><dl>${x.m.map(([v,l])=>`<div><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><span class="in-more">Read case study</span></div></a>`,
  blogs:(x,i)=>`<a class="in-card in-blog" href="${x.h||'#'}"><div class="in-img">${x.im?`<img src="${x.im}" alt="" loading="lazy" onerror="this.remove()">`:img(i+3,800,460)}${x.ep?`<span class="in-badge in-badge--ep">Featured</span>`:''}${x.pop&&x.pop<=3?`<span class="in-badge in-badge--pop">★ Popular</span>`:''}</div><div class="in-bd"><small class="in-kicker">${x.c} · ${x.r} min read</small><h3>${x.t}</h3><p>${x.d}</p><div class="in-auth"><span class="in-logo">R</span><div><b>${x.a}</b><small>${x.dt}</small></div></div></div></a>`,
  whitepapers:(x,i)=>`<div class="in-card in-wp"><div class="in-cover in-cover--${i%4}"><span>RapidBrains</span><i></i><i></i><i></i><em>${pdfLine(x)}</em></div><div class="in-bd"><small class="in-kicker">${esc(x.c)}</small><h3>${esc(x.t)}</h3><p>${esc(x.d)}</p>${gateBtn(x,'btn in-dl')}</div></div>`,
  podcast:(x)=>`<div class="in-card in-pod"><span class="in-pod-ph">${mediaImg(x)}</span><div class="in-bd"><small class="in-kicker">${epLine(x)}</small><h3>${esc(x.t)}</h3><p>${esc(x.g)}</p></div>${playBtn(x)}</div>`,
  'video-room':(x)=>{const el=x.src?'button':'div';return `<${el} class="in-card in-vid"${x.src?` type="button" data-video="${esc(x.id)}"`:''}><div class="in-img">${mediaImg(x)}${vidOver(x)}</div><div class="in-bd"><small class="in-kicker">${esc(x.c)}</small><h3>${esc(x.t)}</h3></div></${el}>`;},
  newsletters:(x)=>`<a class="in-issue" href="#"><small>${x.dt}</small><div><b>${x.t}</b><em class="in-tp">${x.tp}</em></div><span class="in-more">Read issue</span></a>`,
  guides:(x,i)=>`<a class="in-card in-guide" href="${esc(x.h)}"><span class="in-num">${String(i+1).padStart(2,'0')}</span><small class="in-kicker">${esc(x.c)}</small><h3>${esc(x.t)}</h3><div class="in-gmeta">${x.chs.length?`<span>${x.chs.length} chapters</span>`:''}${x.r?`<span>${x.r} min read</span>`:''}</div><span class="in-more">Read guide</span></a>`,
- kb:(x)=>`<div class="in-kb"><b>${x.t}</b><ul>${x.a.map(a=>`<li><a href="#">${a}</a></li>`).join('')}</ul><a class="in-more" href="#">All articles</a></div>`,
+ kb:(x)=>`<div class="in-kb"><b>${x.t}</b><ul>${x.a.map(a=>`<li><a href="${kbHref(a)}">${a}</a></li>`).join('')}</ul><a class="in-more" href="${kbHref()}">All articles</a></div>`,
  faqs:(x)=>`<div class="in-faqcat"><b>${esc(x.t)}</b>${x.q.map(([q,a])=>`<div class="faq-item"><div class="faq-question">${esc(q)}<span>+</span></div><div class="faq-answer">${esc(a).replace(/\n/g,'<br>')}</div></div>`).join('')}</div>`
 };
 const flat=v=>Array.isArray(v)?v.map(flat).join(' '):(v&&typeof v==='object')?Object.values(v).map(flat).join(' '):String(v);
@@ -232,7 +234,7 @@ function render(){
  const hasBar=FILTERS[tab];
  h+=`<div class="in-sec-h in-sec-h--tab"><div><h2>${META[tab][0]}</h2><p>${META[tab][1]}</p></div>${hasBar?'':`<span class="in-count" id="inCount"></span>`}</div>`;
  if(tab==='newsletters') h+=nl()+`<div class="in-more-h">Past issues</div>`;
- if(tab==='kb') h+=`<div class="in-kb-top"><div><b>Popular right now</b><div class="in-pop">${['How billing works','NDA and IP assignment','Replacing a hire','Benefits by country','Using Lens AI search'].map(x=>`<a href="#">${x}</a>`).join('')}</div></div><a class="hod-link" href="#callback">Contact support</a></div>`;
+ if(tab==='kb') h+=`<div class="in-kb-top"><div><b>Popular right now</b><div class="in-pop">${['How billing works','NDA and IP assignment','Replacing a hire','Benefits by country','Using Lens AI search'].map(x=>`<a href="${kbHref(x)}">${x}</a>`).join('')}</div></div><a class="hod-link" href="${window.rbUrl('RapidBrains Contact.html')}">Contact support</a></div>`;
  h+=toolbar(tab)+'<div id="inRes"></div>';
  if(tab==='guides') h+=`<p class="in-hg-note"><a class="hod-link" href="${window.rbUrl('RapidBrains Guides.html')}">All guides and categories</a></p>`;
  out.innerHTML=h;

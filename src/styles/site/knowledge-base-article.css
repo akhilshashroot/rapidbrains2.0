@@ -1,0 +1,29 @@
+/* Knowledge base articles */
+.kba{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(28px,4vw,64px);padding:clamp(36px,4vw,60px) 0 clamp(48px,5vw,80px)}
+.kba-side{position:sticky;top:110px;align-self:start;display:grid;gap:6px}
+.kba-side small{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#8b8b93;margin-bottom:6px}
+.kba-side a,.kba-side span{font-size:14px;color:#55555c;text-decoration:none;padding:6px 0 6px 14px;border-left:2px solid #e9e6ef}
+.kba-side span{color:#a0a0a8}
+.kba-side a.on{color:#111114;border-left-color:#111114;font-weight:600}
+.kba-side a:hover{color:#111114}
+.kba-body{max-width:760px;font-size:14.96px;line-height:1.8;color:#33333a}
+.kba-body h2{font-size:24px;letter-spacing:-.02em;margin:34px 0 10px;color:#111114;line-height:1.25}
+.kba-body p{margin:0 0 14px}
+.kba-body ul,.kba-body ol{margin:0 0 16px;padding-left:22px}
+.kba-body li{margin:4px 0}
+.kba-sum{padding:20px 22px;border-radius:18px;background:linear-gradient(135deg,#fdeaf1,#efedff);margin-bottom:8px}
+.kba-sum b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#55555c;margin-bottom:4px}
+.kba-tbl{width:100%;border-collapse:collapse;margin:6px 0 18px;font-size:14px}
+.kba-tbl th,.kba-tbl td{text-align:left;padding:12px 14px;border-bottom:1px solid #eeecf2;vertical-align:top}
+.kba-tbl thead th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#8b8b93;font-weight:700}
+.kba-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:#6b6b73;margin-top:16px}
+.kba-fb{margin-top:34px;padding:20px 22px;border-radius:18px;box-shadow:0 0 0 1px #eeecf2;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.kba-fb button{all:unset;cursor:pointer;padding:8px 16px;border-radius:999px;box-shadow:inset 0 0 0 1px #e8e6ee;font-size:14px}
+.kba-fb button:hover{box-shadow:inset 0 0 0 1px #c9bde0}
+.kba-fb button:focus-visible{outline:2px solid #111114;outline-offset:2px}
+.kba-rel{margin-top:28px}
+.kba-rel h2{margin-top:0}
+.kba-rel a,.kba-rel span{display:block;padding:12px 0;border-top:1px solid #f1eff5;color:#111114;text-decoration:none}
+.kba-rel span{color:#8b8b93}
+@media(max-width:900px){.kba{grid-template-columns:minmax(0,1fr)}
+.kba-side{position:static}}

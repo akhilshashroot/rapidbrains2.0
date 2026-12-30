@@ -28,7 +28,10 @@ export default async function GuidesPage() {
         intro={
           <>
             <Breadcrumbs trail={TRAIL} />
-            <h1>Guides for hiring and building global teams.</h1>
+            <h1>
+              Guides for hiring and building <br className="gh-br" />
+              global teams.
+            </h1>
             <p className="gh-lede">
               In-depth, practical guides on hiring tech talent, choosing a hiring model, employing people abroad and
               running remote engineering teams.

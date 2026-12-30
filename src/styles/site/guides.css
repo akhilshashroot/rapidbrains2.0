@@ -72,3 +72,4 @@ a.gh-card:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #ddd6ea,0 14px 3
 .gh-dots i.on{background:#111114;width:18px;border-radius:3px}
 @media(max-width:1000px){.gh-slide{grid-auto-columns:calc((100% - 14px)/2)}}
 @media(max-width:700px){.gh-slide{grid-auto-columns:86%}}
+@media(max-width:700px){.gh-br{display:none}}

@@ -369,7 +369,7 @@ export default function SiteHeader({ current = [], brandHref = href("/") }: Site
                     Monthly updates from our team.
                   </small>
                 </a>
-                <a href={href("/insights/#kb")} className={cx(current, 35, "")}>
+                <a href={href("/knowledge-base/")} className={cx(current, 35, "")}>
                   <b>
                     KB
                   </b>

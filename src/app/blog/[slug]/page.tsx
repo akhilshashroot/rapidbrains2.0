@@ -68,7 +68,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: { canonical },
     authors: post.author_name ? [{ name: post.author_name }] : undefined,
     keywords: post.tags.length ? post.tags : undefined,
-    robots: post.noindex ? { index: false, follow: true } : undefined,
+    // Left out otherwise, so that the setting of the whole site (src/app/layout.tsx) applies.
+    ...(post.noindex && { robots: { index: false, follow: true } }),
     openGraph: {
       type: "article",
       title,

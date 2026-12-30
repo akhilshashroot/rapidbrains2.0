@@ -15,6 +15,11 @@ const nextConfig: NextConfig = {
     : {
         // Files named *.server.ts are routes only when there is a server.
         pageExtensions: ["tsx", "ts", "jsx", "js", "server.ts"],
+        // Also covers images and other files, which have no robots meta tag.
+        headers: async () =>
+          process.env.SITE_INDEXING === "true"
+            ? []
+            : [{ source: "/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }],
         rewrites: async () => ({
           beforeFiles: [],
           afterFiles: [],

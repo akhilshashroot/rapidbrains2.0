@@ -1,4 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- static export serves images unoptimized */
+import CurrentYear from "@/components/common/current-year";
+import { LegalLinks, SocialLinks } from "@/components/layout/footer-links";
 import { asset, href } from "@/lib/paths";
 
 type SiteFooter3Props = {
@@ -18,7 +20,7 @@ export default function SiteFooter3({ brandHref = href("/") }: SiteFooter3Props)
               <img src={asset("/assets/d7dfeebd.png")} alt="RapidBrains" style={{ display: "block", width: "157px", height: "40px", objectFit: "contain", objectPosition: "left center" }} decoding="async" />
             </a>
             <p>
-              © 2026 RapidBrains. Backed by HashRoot
+              © <CurrentYear builtIn={new Date().getFullYear()} /> RapidBrains. Backed by HashRoot
             </p>
             <strong style={{ fontSize: "10px" }}>
               Stay in the loop
@@ -34,6 +36,7 @@ export default function SiteFooter3({ brandHref = href("/") }: SiteFooter3Props)
               </button>
             </form>
             {" "}
+            <SocialLinks />
           </div>
           {" "}
           <div className="footer-col">
@@ -115,7 +118,7 @@ export default function SiteFooter3({ brandHref = href("/") }: SiteFooter3Props)
             <a href={href("/insights/#newsletters")}>
               Newsletters
             </a>
-            <a href={href("/insights/#kb")}>
+            <a href={href("/knowledge-base/")}>
               KB
             </a>
             <a href={href("/insights/#faqs")}>
@@ -125,33 +128,7 @@ export default function SiteFooter3({ brandHref = href("/") }: SiteFooter3Props)
           {" "}
         </div>
         {" "}
-        <div className="footer-bottom">
-          <span>
-            © 2026 RapidBrains.
-            <br />
-            Backed by HashRoot
-          </span>
-          <span style={{ display: "flex", flexWrap: "wrap", gap: "8px 20px" }}>
-            <a href="#" target="_blank" rel="noopener" style={{ color: "inherit" }}>
-              LinkedIn
-            </a>
-            <a href="#" target="_blank" rel="noopener" style={{ color: "inherit" }}>
-              X
-            </a>
-            <a href="#" target="_blank" rel="noopener" style={{ color: "inherit" }}>
-              YouTube
-            </a>
-            <a href="#" target="_blank" rel="noopener" style={{ color: "inherit" }}>
-              Facebook
-            </a>
-            <a href="#" target="_blank" rel="noopener" style={{ color: "inherit" }}>
-              Instagram
-            </a>
-          </span>
-          <span>
-            {"Privacy Policy · Terms & Conditions"}
-          </span>
-        </div>
+        <LegalLinks />
         {" "}
       </div>
       {" "}

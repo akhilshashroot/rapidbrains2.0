@@ -1,0 +1,12 @@
+/* Social and legal links in the footer */
+.rb-social{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:18px}
+.rb-social a{color:#777;text-decoration:none;font-size:clamp(12px,.95vw,19px)}
+.rb-social a:hover{color:#111114}
+.footer-bottom .rb-legal-links{margin-left:auto;justify-content:flex-end;text-align:right}
+@media(max-width:760px){.rb-social a{font-size:11px}
+.footer-bottom .rb-legal-links{margin-left:0;justify-content:flex-start;text-align:left}}
+footer .rb-social{gap:8px 16px}
+footer .rb-social a{color:#777!important;font-size:13px!important}
+footer .rb-social a:hover{color:#111114!important}
+@media(max-width:760px){footer .rb-social a{font-size:11px!important}}
+.footer-bottom .rb-legal-links{margin-left:0!important;margin-right:auto!important;justify-content:flex-start!important;text-align:left!important}
