@@ -2,14 +2,20 @@ import "@/styles/site/footer.css";
 import { LEGAL_DOCUMENTS } from "@/constants/legal";
 import { href } from "@/lib/paths";
 
-const NETWORKS = ["LinkedIn", "X", "YouTube", "Facebook", "Instagram"];
+const NETWORKS = [
+  { name: "LinkedIn", url: "https://www.linkedin.com/company/rapidbrains" },
+  { name: "X", url: "https://x.com/rapidbrains" },
+  { name: "YouTube", url: "https://www.youtube.com/channel/UCA0r0At5LeSDxqQ52POEpgQ" },
+  { name: "Facebook", url: "https://www.facebook.com/rapidbrains" },
+  { name: "Instagram", url: "https://www.instagram.com/_rapidbrains/" },
+];
 
-/** Under the newsletter form. The addresses of the profiles are still to come. */
+/** Under the newsletter form. */
 export function SocialLinks() {
   return (
     <div className="rb-social" role="group" aria-label="Social media">
-      {NETWORKS.map((name) => (
-        <a key={name} href="#" target="_blank" rel="noopener">
+      {NETWORKS.map(({ name, url }) => (
+        <a key={name} href={url} target="_blank" rel="noopener">
           {name}
         </a>
       ))}
