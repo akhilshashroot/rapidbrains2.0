@@ -1,32 +1,31 @@
 import GuidePageFrame, { Breadcrumbs } from "@/components/sections/guides/guide-page-frame";
 import "@/styles/site/legal.css";
-import type { ReactNode } from "react";
+import { Fragment } from "react";
+import LegalBlockView from "@/components/sections/legal/legal-block";
 import { LEGAL_DOCUMENTS } from "@/constants/legal";
+import { Inline, Paragraphs } from "@/lib/blog/inline";
+import { getLegalDocuments } from "@/lib/legal-documents";
 import { href } from "@/lib/paths";
 
-type Props = {
-  path: string;
-  /** Headings of the document, for "On this page". */
-  sections: { id: string; title: string }[];
-  children: ReactNode;
-};
+const slugOf = (path: string) => path.replaceAll("/", "");
+const sectionId = (index: number) => `sec-${index + 1}`;
 
-/** A legal document, with links to the others beside it. */
-export default function LegalDocument({ path, sections, children }: Props) {
-  const name = LEGAL_DOCUMENTS.find((document) => document.path === path)!.name;
-  const trail = [{ name: "Home", path: "/" }, { name }];
+/** The legal document at `path`, with links to the others beside it. */
+export default async function LegalDocument({ path }: { path: string }) {
+  const documents = await getLegalDocuments();
+  const { title, intro, opening, sections } = documents[slugOf(path)];
+  const trail = [{ name: "Home", path: "/" }, { name: title }];
   return (
     <GuidePageFrame trail={trail} current={[]}>
       <section className="rb-hg lg-hero">
         <div className="wrap">
           <Breadcrumbs trail={trail} />
-          <h1>{name}</h1>
-          <p>
-            Questions about this document? Email{" "}
-            <a href="mailto:privacy@rapidbrains.com" style={{ color: "#111114" }}>
-              privacy@rapidbrains.com
-            </a>
-          </p>
+          <h1>{title}</h1>
+          {intro && (
+            <p>
+              <Inline text={intro} />
+            </p>
+          )}
         </div>
       </section>
       <section className="lg-sec">
@@ -41,20 +40,30 @@ export default function LegalDocument({ path, sections, children }: Props) {
                   className={document.path === path ? "on" : undefined}
                   aria-current={document.path === path ? "page" : undefined}
                 >
-                  {document.name}
+                  {documents[slugOf(document.path)].title}
                 </a>
               ))}
             </div>
             <div className="lg-toc">
               <h4>On this page</h4>
-              {sections.map(({ id, title }) => (
-                <a key={id} href={`#${id}`}>
-                  {title}
+              {sections.map((section, i) => (
+                <a key={i} href={`#${sectionId(i)}`}>
+                  {section.title}
                 </a>
               ))}
             </div>
           </aside>
-          <article className="lg-body">{children}</article>
+          <article className="lg-body">
+            <Paragraphs text={opening} />
+            {sections.map((section, i) => (
+              <Fragment key={i}>
+                <h2 id={sectionId(i)}>{section.title}</h2>
+                {section.blocks.map((block, j) => (
+                  <LegalBlockView key={j} block={block} />
+                ))}
+              </Fragment>
+            ))}
+          </article>
         </div>
       </section>
     </GuidePageFrame>

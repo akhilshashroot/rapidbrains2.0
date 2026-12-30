@@ -8,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
   if (!siteConfig.indexable) return { rules: { userAgent: "*", allow: "/" } };
   return {
     rules: { userAgent: "*", allow: "/" },
-    sitemap: [`${siteConfig.url}/sitemap.xml`, `${siteConfig.url}/guides/sitemap.xml`],
+    sitemap: ["", "/guides", "/knowledge-base"].map((folder) => `${siteConfig.url}${folder}/sitemap.xml`),
   };
 }

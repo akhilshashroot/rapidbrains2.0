@@ -41,7 +41,7 @@ export default function EmployAnyoneAnywhereWithoutALocalSection() {
           <div className="hod-actions">
             {" "}
             <a className="btn" href="#callback">
-              Book a Call
+              Book a Meeting
             </a>
             {" "}
           </div>
@@ -93,12 +93,12 @@ export default function EmployAnyoneAnywhereWithoutALocalSection() {
               {" "}
               <div>
                 <dt>
-                  Countries
+                  Contracts
                 </dt>
                 <dd>
-                  85+
+                  Local
                   <small>
-                    {" with local contracts"}
+                    {" and compliant"}
                   </small>
                 </dd>
               </div>

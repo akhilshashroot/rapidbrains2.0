@@ -74,7 +74,7 @@ export default function FaqSection() {
               </span>
             </div>
             <div className="faq-answer">
-              We can employ in 85+ countries across Europe, Asia and the Americas. Ask us about a specific country and we will confirm costs and timelines.
+              We employ in selected countries across Europe, Asia and the Americas. Ask us about a specific country and we will confirm costs and timelines.
             </div>
           </div>
           {" "}

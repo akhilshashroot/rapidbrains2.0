@@ -3,10 +3,10 @@ import GuideToc from "./guide-toc";
 import { Inline, Paragraphs, linkTarget } from "@/lib/blog/inline";
 import type { Guide, GuideBlock } from "@/lib/guides.server";
 
-/** "What it costs" -> "what-it-costs", unique within the guide. */
-function chapterIds(titles: string[]) {
+/** "What it costs" -> "what-it-costs", unique within the page. */
+export function chapterIds(titles: string[]) {
   // Ids the page itself uses.
-  const used = new Set(["top", "callback", "contact", "nav", "toast"]);
+  const used = new Set(["top", "callback", "contact", "nav", "toast", "short"]);
   return titles.map((title) => {
     const base =
       title
@@ -144,7 +144,7 @@ export default function GuideArticle({ guide, kicker, trail }: Props) {
               <div className="gd-cta">
                 <h3>{cta.title}</h3>
                 {cta.text && <p>{cta.text}</p>}
-                <a href="#callback">Talk to a hiring expert</a>
+                <a href="#callback">Let’s Connect</a>
                 {second && (
                   <a className="ghost" href={second.href}>
                     {cta.link_label}

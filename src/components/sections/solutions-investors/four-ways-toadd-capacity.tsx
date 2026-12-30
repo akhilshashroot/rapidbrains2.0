@@ -75,7 +75,7 @@ export default function FourWaysToaddCapacitySection() {
               Employ Globally
             </b>
             <p>
-              Employ talent for portfolio companies in 85+ countries, no entity needed.
+              Employ talent for portfolio companies abroad, no entity needed.
             </p>
             <span>
               Employ Globally

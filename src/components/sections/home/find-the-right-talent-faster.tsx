@@ -20,7 +20,7 @@ export default function FindTheRightTalentFasterSection() {
       </p>
       {" "}
       <a className="btn" href="#contact">
-        Book a call
+        Book a Meeting
       </a>
       {" "}
       <div className="hero-stats" aria-label="RapidBrains in numbers">

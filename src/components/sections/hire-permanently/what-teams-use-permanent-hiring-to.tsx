@@ -687,7 +687,7 @@ export default function WhatTeamsUsePermanentHiringToSection() {
                 Tell us the roles and timeline. We’ll recommend permanent, contract or a mix in one 15-minute call.
               </p>
               <a className="btn" href="#callback">
-                Book a 15-min call
+                Book a Meeting
               </a>
             </div>
             {" "}

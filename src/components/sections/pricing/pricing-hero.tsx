@@ -56,6 +56,7 @@ export default function PricingHeroSection({ page }: { page: PricingPage }) {
             </div>
             <div className="hero-stat">
               <strong>
+                {plans.eor.price_before && <span style={PREFIX}>{plans.eor.price_before}</span>}
                 <span style={NUMBER} data-usd={eor}>{dollars(eor)}</span>
                 <small>/mo</small>
               </strong>

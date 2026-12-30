@@ -127,7 +127,7 @@ export default function ModelsSection() {
                 </p>
                 <ul>
                   <li>
-                    85+ countries
+                    No local entity
                   </li>
                   <li>
                     Local benefits
@@ -175,7 +175,7 @@ export default function ModelsSection() {
             {" Many teams start with a contract developer and move them to full-time via EOR once the fit is proven."}
           </span>
           <a className="rbh-btn rbh-btn--sm" href="#callback">
-            Talk to our team
+            Let’s Connect
           </a>
         </div>
         {" "}

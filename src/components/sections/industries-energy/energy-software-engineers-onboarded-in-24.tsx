@@ -40,7 +40,7 @@ export default function EnergySoftwareEngineersOnboardedIn24Section() {
           {" "}
           <div className="hod-hero-ctas">
             <a className="btn" href="#callback">
-              Book a Call
+              Book a Meeting
             </a>
           </div>
           {" "}

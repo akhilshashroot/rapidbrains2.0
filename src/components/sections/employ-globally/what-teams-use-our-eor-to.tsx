@@ -269,7 +269,7 @@ export default function WhatTeamsUseOurEorToSection() {
             {" "}
             <div style={{ "--tint": "rgba(255,169,211,.30)" } as CSSProperties}>
               <small>
-                EOR fee
+                EOR fee, starts from
               </small>
               <strong>
                 $199
@@ -278,7 +278,7 @@ export default function WhatTeamsUseOurEorToSection() {
                 </em>
               </strong>
               <p>
-                Per employee, per month. The same in every country.
+                Per employee, per month.
               </p>
             </div>
             {" "}
@@ -330,7 +330,7 @@ export default function WhatTeamsUseOurEorToSection() {
             </h3>
             {" "}
             <p>
-              Your monthly invoice has three parts: the employee’s salary, statutory employer costs, and our flat $199 fee.
+              Your monthly invoice has three parts: the employee’s salary, statutory employer costs, and our EOR fee, starting from $199.
             </p>
             {" "}
           </div>
@@ -622,7 +622,7 @@ export default function WhatTeamsUseOurEorToSection() {
                   $499–$699+ per employee
                 </div>
                 <div className="cmp-cell cmp-rb">
-                  $199 per employee
+                  From $199 per employee
                 </div>
                 {" "}
                 <div className="cmp-label">
@@ -685,7 +685,7 @@ export default function WhatTeamsUseOurEorToSection() {
                 Tell us the country and role. We’ll confirm costs and the right model in one 15-minute call.
               </p>
               <a className="btn" href="#callback">
-                Book a 15-min call
+                Book a Meeting
               </a>
             </div>
             {" "}

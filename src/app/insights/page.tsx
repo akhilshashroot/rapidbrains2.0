@@ -12,7 +12,7 @@ import "@/styles/site/shared-5164630d.css";
 import "@/styles/site/insights-b899fad4.css";
 import "@/styles/site/global-58cf8f9b.css";
 import "@/styles/site/global-c595f5c0.css";
-import type { Metadata } from "next";
+import { getPageMeta } from "@/lib/page-meta.server";
 import JsonLd from "@/components/common/json-ld";
 import SiteFonts from "@/components/common/site-fonts";
 import PageScripts from "@/components/common/page-scripts";
@@ -24,28 +24,10 @@ import CallbackSection from "@/components/common/callback";
 import SiteFooter from "@/components/layout/site-footer";
 import InsightsBlogData from "@/components/blog/insights-blog-data";
 
-export const metadata: Metadata = {
-  "title": {
-    "absolute": "Insights: Case Studies, Guides, Research & Hiring Resources | RapidBrains"
-  },
-  "description": "Case studies, blogs, whitepapers, podcast, videos, guides, hiring guides and FAQs on hiring developers and building global teams.",
-  "alternates": {
-    "canonical": "/insights/"
-  },
-  "openGraph": {
-    "title": "Insights: Case Studies, Guides, Research & Hiring Resources | RapidBrains",
-    "description": "Case studies, blogs, whitepapers, podcast, videos, guides, hiring guides and FAQs on hiring developers and building global teams.",
-    "type": "website",
-    "url": "/insights/",
-    "siteName": "RapidBrains",
-    "locale": "en_US"
-  },
-  "twitter": {
-    "card": "summary_large_image",
-    "title": "Insights: Case Studies, Guides, Research & Hiring Resources | RapidBrains",
-    "description": "Case studies, blogs, whitepapers, podcast, videos, guides, hiring guides and FAQs on hiring developers and building global teams."
-  }
-};
+// Title and description come from the CRM. Rebuilt at once after an edit there (src/app/api/refresh), and every 5 minutes.
+export const revalidate = 300;
+
+export const generateMetadata = () => getPageMeta("/insights/");
 
 export default function InsightsPage() {
   return (

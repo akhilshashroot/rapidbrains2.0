@@ -30,14 +30,14 @@ export default function AiSpecialistsForTheProblemYouSection() {
           <div>
             {" "}
             <h1>
-              {"AI specialists for "}
+              {"Domain experts "}
               <span>
-                the problem you are solving.
+                to train and test your AI.
               </span>
             </h1>
             {" "}
             <p className="hod-lede">
-              Hire AI engineers who have shipped AI to production, not only built demos. Match on the use case, from RAG search and agents to vision and forecasting, plus domain evaluators for model training.
+              Doctors, lawyers, finance professionals, engineers and scientists who write, review and grade AI training data. Vetted in their field, trained on your guidelines, paid by the hour or by the task.
             </p>
             {" "}
           </div>
@@ -45,7 +45,7 @@ export default function AiSpecialistsForTheProblemYouSection() {
           <div className="dc-hero-vis">
             {" "}
             <div className="dc-hero-photo">
-              <img src={"https://images.unsplash.com/photo-1581091215367-9b6c00b3035a?auto=format&fit=crop&w=1200&q=85"} alt="Engineer working on a laptop" fetchPriority="high" decoding="async" />
+              <img src={"https://images.unsplash.com/photo-1581091215367-9b6c00b3035a?auto=format&fit=crop&w=1200&q=85"} alt="Domain expert reviewing AI output on a laptop" fetchPriority="high" decoding="async" />
             </div>
             {" "}
             <div className="dc-hero-tag">
@@ -55,7 +55,7 @@ export default function AiSpecialistsForTheProblemYouSection() {
                   Experts available now
                 </b>
                 <small>
-                  With AI shipped to production
+                  Credentials verified
                 </small>
               </div>
             </div>
@@ -70,24 +70,24 @@ export default function AiSpecialistsForTheProblemYouSection() {
                 <span aria-hidden="true">
                   ⌕
                 </span>
-                <input id="dcSearch" type="search" placeholder="RAG, agents, computer vision…" autoComplete="off" />
+                <input id="dcSearch" type="search" placeholder="Medicine, law, finance, coding…" autoComplete="off" />
               </div>
               {" "}
               <div className="dc-search-hints">
                 <span>
                   Popular:
                 </span>
-                <button data-q="rag">
-                  RAG
+                <button data-q="medicine">
+                  Medicine
                 </button>
-                <button data-q="agents">
-                  Agents
+                <button data-q="law">
+                  Law
                 </button>
-                <button data-q="vision">
-                  Vision
+                <button data-q="finance">
+                  Finance
                 </button>
-                <button data-q="mlops">
-                  MLOps
+                <button data-q="coding">
+                  Coding
                 </button>
               </div>
               {" "}

@@ -93,7 +93,7 @@ export default function OnePartnerForTheWholeTalentSection() {
               Employer of Record
             </h3>
             <p>
-              Employ anyone in 85+ countries from $199/month.
+              Employ talent abroad, starting from $199/month.
             </p>
             <span>
               Learn more

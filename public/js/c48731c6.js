@@ -28,7 +28,7 @@ function renderRates(){
   const img=document.getElementById('rcImg'); img.style.opacity=0; setTimeout(()=>{img.src=c.img;img.alt=c.label;img.style.opacity=1;},180);
   document.getElementById('rcTitle').textContent=c.label;
   document.getElementById('rcDesc').textContent=c.desc;
-  document.getElementById('rcCount').textContent=`${c.roles.length} COUNTRIES · $199/MO EOR FEE`;
+  document.getElementById('rcCount').textContent=`${c.roles.length} COUNTRIES · EOR FROM $199/MO`;
 }
 const tabs=document.getElementById('rcTabs');
 tabs.innerHTML=Object.entries(RATES).map(([k,v])=>`<button role="tab" data-cat="${k}" class="${k===rcCat?'on':''}">${v.label}</button>`).join('');
@@ -85,7 +85,7 @@ function cmp(){
   [...document.querySelectorAll('#rcTable tbody tr')].forEach((tr,i)=>tr.classList.toggle('sel',i===rcSel));
   const pct=parseFloat(String(r[2]).replace(/[^0-9.]/g,''))/100||0;
   document.getElementById('cmpRole').textContent=r[0];
-  document.getElementById('cmpRate').textContent=`Employer costs ${r[2]} · EOR fee $199/mo`;
+  document.getElementById('cmpRate').textContent=`Employer costs ${r[2]} · EOR fee from $199/mo`;
   const s=+sal.value; document.getElementById('cmpSalOut').textContent=usd(s);
   const base=s*(1+pct), local=(base+ENTITY)/12, rb=(base+EOR_FEE)/12, save=Math.max(0,(local-rb)*12), p=local>0?Math.max(0,(1-rb/local)*100):0;
   document.getElementById('cmpLocal').textContent=usd(local)+'/mo';

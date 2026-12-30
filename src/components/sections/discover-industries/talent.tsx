@@ -398,7 +398,7 @@ export default function TalentSection() {
               Combine industry with technology, seniority and rate.
             </p>
             <a className="btn" href="#callback">
-              Book a Call
+              Book a Meeting
             </a>
           </div>
         </div>

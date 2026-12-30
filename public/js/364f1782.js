@@ -4,10 +4,11 @@ const U=(id,w=800,h=500)=>`https://images.unsplash.com/photo-${id}?auto=format&f
 const IMG=['1522071820081-009f0129c71c','1552664730-d307ca884978','1497366754035-f200968a6e72','1521737604893-d14cc237f11d','1551434678-e076c223a692','1553877522-43269d4ea984','1504384308090-c894fdcc538d','1517694712202-14dd9538aa97','1600880292203-757bb62b4baf','1531482615713-2afd69097998','1556761175-5973dc0f32e7','1542744173-8e7e53415bb0'];
 const img=(i,w,h)=>`<img src="${U(IMG[i%IMG.length],w,h)}" alt="" loading="lazy" onerror="this.remove()">`;
 
-// ---- case studies, FAQs, podcast, videos, whitepapers and guides come from the CRM; their text is escaped wherever it is put in HTML ----
+// ---- case studies, FAQs, podcast, videos, whitepapers, guides and the knowledge base come from the CRM; their text is escaped wherever it is put in HTML ----
 const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-// Only one help article is written so far; the others lead to the list of topics.
-const kbHref=a=>window.rbUrl(a==='How billing works'?'RapidBrains KB How Billing Works.html':'RapidBrains Knowledge Base.html');
+const kbPage=()=>window.rbUrl('RapidBrains Knowledge Base.html');
+// An article that is not written yet has no address.
+const kbLink=a=>a.h?`<a href="${esc(a.h)}">${esc(a.t)}</a>`:`<span>${esc(a.t)}<em>Coming soon</em></span>`;
 const caseHref=x=>window.rbUrl('RapidBrains Case Study.html')+'#'+encodeURIComponent(x.slug);
 const caseImg=x=>x.im?`<img src="${esc(x.im)}" alt="${esc(x.alt)}" loading="lazy" onerror="rbImageCopy(this)">`:'';
 const caseDate=iso=>iso?new Date(iso+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}):'';
@@ -20,7 +21,8 @@ const LIVE={
  whitepapers:{name:'whitepapers',soon:'New reports will appear here.',load:()=>window.rbWhitepapers().then(rows=>rows.map(x=>({id:String(x.id),t:x.title,d:x.description,c:x.category,p:x.pages,hl:x.highlights,ok:x.available})))},
  podcast:{name:'episodes',soon:'New episodes will appear here.',load:()=>window.rbMedia('podcast').then(rows=>rows.map(mediaRow))},
  'video-room':{name:'videos',soon:'New videos will appear here.',load:()=>window.rbMedia('video').then(rows=>rows.map(mediaRow))},
- guides:{name:'guides',soon:'New guides will appear here.',load:()=>window.rbGuides().then(rows=>rows.filter(x=>x.available).map(x=>({t:x.title,d:x.description,c:x.category_name,r:x.read_minutes,chs:x.chapters,h:x.href})))}
+ guides:{name:'guides',soon:'New guides will appear here.',load:()=>window.rbGuides().then(rows=>rows.filter(x=>x.available).map(x=>({t:x.title,d:x.description,c:x.category_name,r:x.read_minutes,chs:x.chapters,h:x.href})))},
+ kb:{name:'help topics',soon:'Help articles will appear here.',load:()=>window.rbKnowledgeBase().then(rows=>rows.filter(x=>x.audience==='companies').map(x=>({t:x.name,a:x.articles.map(a=>({t:a.title,p:a.popular,h:a.href}))})))}
 };
 // ---- sample content (placeholders for preview) ----
 const D={
@@ -43,14 +45,7 @@ const D={
   ,{tp:'EOR & compliance',t:'The Talent Brief #41: contractor misclassification in 2026',dt:'Aug 20, 2026'}
  ],
  guides:[], // loaded from the API
- kb:[
-  {t:'Getting started',a:['Create your account','Post your first role','Invite your team','How matching works']},
-  {t:'Hiring & interviews',a:['Shortlists and profiles','Scheduling interviews','Making an offer','Replacing a hire']},
-  {t:'Billing & invoices',a:['How billing works','Payment methods','Download invoices','Rates and changes']},
-  {t:'Contracts & compliance',a:['NDA and IP assignment','Data protection','Contract terms','Ending an engagement']},
-  {t:'Employ Globally (EOR)',a:['Onboarding an employee','Benefits by country','Payroll calendar','Offboarding']},
-  {t:'Lens AI & Rapid Hire',a:['Using Lens AI search','Skill assessments','Candidate pipeline','Integrations']}
- ],
+ kb:[], // loaded from the API
  faqs:[] // loaded from the API too
 };
 const IC={
@@ -96,7 +91,7 @@ const R={
  'video-room':(x)=>{const el=x.src?'button':'div';return `<${el} class="in-card in-vid"${x.src?` type="button" data-video="${esc(x.id)}"`:''}><div class="in-img">${mediaImg(x)}${vidOver(x)}</div><div class="in-bd"><small class="in-kicker">${esc(x.c)}</small><h3>${esc(x.t)}</h3></div></${el}>`;},
  newsletters:(x)=>`<a class="in-issue" href="#"><small>${x.dt}</small><div><b>${x.t}</b><em class="in-tp">${x.tp}</em></div><span class="in-more">Read issue</span></a>`,
  guides:(x,i)=>`<a class="in-card in-guide" href="${esc(x.h)}"><span class="in-num">${String(i+1).padStart(2,'0')}</span><small class="in-kicker">${esc(x.c)}</small><h3>${esc(x.t)}</h3><div class="in-gmeta">${x.chs.length?`<span>${x.chs.length} chapters</span>`:''}${x.r?`<span>${x.r} min read</span>`:''}</div><span class="in-more">Read guide</span></a>`,
- kb:(x)=>`<div class="in-kb"><b>${x.t}</b><ul>${x.a.map(a=>`<li><a href="${kbHref(a)}">${a}</a></li>`).join('')}</ul><a class="in-more" href="${kbHref()}">All articles</a></div>`,
+ kb:(x)=>`<div class="in-kb"><b>${esc(x.t)}</b><ul>${x.a.map(a=>`<li>${kbLink(a)}</li>`).join('')}</ul><a class="in-more" href="${kbPage()}">All articles</a></div>`,
  faqs:(x)=>`<div class="in-faqcat"><b>${esc(x.t)}</b>${x.q.map(([q,a])=>`<div class="faq-item"><div class="faq-question">${esc(q)}<span>+</span></div><div class="faq-answer">${esc(a).replace(/\n/g,'<br>')}</div></div>`).join('')}</div>`
 };
 const flat=v=>Array.isArray(v)?v.map(flat).join(' '):(v&&typeof v==='object')?Object.values(v).map(flat).join(' '):String(v);
@@ -234,7 +229,7 @@ function render(){
  const hasBar=FILTERS[tab];
  h+=`<div class="in-sec-h in-sec-h--tab"><div><h2>${META[tab][0]}</h2><p>${META[tab][1]}</p></div>${hasBar?'':`<span class="in-count" id="inCount"></span>`}</div>`;
  if(tab==='newsletters') h+=nl()+`<div class="in-more-h">Past issues</div>`;
- if(tab==='kb') h+=`<div class="in-kb-top"><div><b>Popular right now</b><div class="in-pop">${['How billing works','NDA and IP assignment','Replacing a hire','Benefits by country','Using Lens AI search'].map(x=>`<a href="${kbHref(x)}">${x}</a>`).join('')}</div></div><a class="hod-link" href="${window.rbUrl('RapidBrains Contact.html')}">Contact support</a></div>`;
+ if(tab==='kb'){const pop=D.kb.flatMap(x=>x.a.filter(a=>a.p&&a.h));h+=`<div class="in-kb-top"><div>${pop.length?`<b>Popular right now</b><div class="in-pop">${pop.map(kbLink).join('')}</div>`:''}</div><a class="hod-link" href="${window.rbUrl('RapidBrains Contact.html')}">Contact support</a></div>`;}
  h+=toolbar(tab)+'<div id="inRes"></div>';
  if(tab==='guides') h+=`<p class="in-hg-note"><a class="hod-link" href="${window.rbUrl('RapidBrains Guides.html')}">All guides and categories</a></p>`;
  out.innerHTML=h;

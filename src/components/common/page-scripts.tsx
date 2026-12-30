@@ -1,5 +1,6 @@
 "use client";
 
+import "@/styles/site/popup-forms.css";
 import { useEffect } from "react";
 import { PAGE_ROUTES, SCRIPT_ASSETS } from "@/constants/routes";
 import {
@@ -10,6 +11,7 @@ import {
 } from "@/lib/case-studies";
 import { fetchFaqs, type FaqCategory } from "@/lib/faqs";
 import { fetchGuides } from "@/lib/guides";
+import { fetchKnowledgeBase } from "@/lib/knowledge-base";
 import { fetchMedia, showCoverCopy, type Media, type MediaKind } from "@/lib/media";
 import { BASE_PATH } from "@/lib/paths";
 import { fetchWhitepapers, requestWhitepaper, type Whitepaper } from "@/lib/whitepapers";
@@ -24,6 +26,7 @@ declare global {
     rbWhitepapers: () => Promise<Whitepaper[]>;
     rbRequestWhitepaper: typeof requestWhitepaper;
     rbGuides: typeof fetchGuides;
+    rbKnowledgeBase: typeof fetchKnowledgeBase;
     rbMedia: (kind: MediaKind) => Promise<Media[]>;
     rbCoverCopy: (image: HTMLImageElement) => void;
     rbCaseStudyImage: (url: string) => string;
@@ -96,6 +99,7 @@ export default function PageScripts({ scripts }: { scripts: string[] }) {
     window.rbCaseStudies = fetchCaseStudies;
     window.rbFaqs = fetchFaqs;
     window.rbGuides = fetchGuides;
+    window.rbKnowledgeBase = fetchKnowledgeBase;
     window.rbMedia = fetchMedia;
     window.rbWhitepapers = fetchWhitepapers;
     window.rbRequestWhitepaper = requestWhitepaper;
@@ -106,8 +110,8 @@ export default function PageScripts({ scripts }: { scripts: string[] }) {
     // On window, so it runs after every handler on the form or document.
     window.addEventListener("submit", preventUnhandledSubmit);
 
-    // The currency switch comes last: it converts what the page's own scripts wrote in dollars.
-    const sources = [...scripts, "/js/currency.js"];
+    // The currency switch comes after the page's own scripts: it converts what they wrote in dollars.
+    const sources = [...scripts, "/js/currency.js", "/js/forms.js"];
     let pending = sources.length;
     const done = () => {
       if (--pending) return;

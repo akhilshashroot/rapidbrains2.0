@@ -98,7 +98,7 @@ export default function FaqSection() {
               </span>
             </div>
             <div className="faq-answer">
-              Yes. Our Employer of Record employs talent in 85+ countries for $199 a month per employee.
+              Yes. Our Employer of Record employs talent abroad, starting from $199 a month per employee.
             </div>
           </div>
           {" "}

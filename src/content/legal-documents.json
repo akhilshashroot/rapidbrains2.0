@@ -1,0 +1,764 @@
+{
+ "privacy-policy": {
+  "title": "Privacy Policy",
+  "intro": "Questions about this document? Email [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)",
+  "opening": "This Privacy Policy describes how RapidBrains (“RapidBrains,” “we,” “our” or “us”) collect, use, and share information in connection with your use of our services, and applications (collectively, the “Services”). This Privacy Policy (the “Privacy Policy”) does not apply to information our customers may process when using our Services. We may collect and receive information about users of our Services (“users,” “you,” or “your”) from various sources, including: (i) information you provide through your user account on the Services (your “Account”) if you register for our Services; (ii) your use of the Services; and (iii) from third-party websites, services, and partners. We recommend that you read this Privacy Policy in full to ensure you are fully informed.",
+  "sections": [
+   {
+    "title": "1. Information We Collect",
+    "blocks": [
+     {
+      "type": "subheading",
+      "text": "Information You Provide"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Account Registration : When you register for an Account, we may ask for your contact information, including items such as name, company name, address, email address, Zip Code and telephone number",
+       "Payment Information : When you add your financial account information to your Account, that information is directed to our third-party payment processor. We also do not store your financial account information on our systems.",
+       "Communications : If you contact us directly or through our chat window, we may receive additional information about you such as your name, email address, phone number, the contents of the message and/or attachments you may send us, and any other information you may choose to provide. We may also receive a confirmation when you open an email from us.",
+       "We may use session cookies to make it easier for you to navigate our site. The cookie itself does not contain Personal Information although it will enable us to relate your use of this site to information that you have specifically and knowingly provided. You can refuse cookies by turning them off in your browser. A session ID cookie expires when you close your browser. A persistent cookie remains on your hard drive for an extended period of time. You can remove persistent cookies by following the instructions provided in your internet browser"
+      ]
+     },
+     {
+      "type": "text",
+      "text": "The personal information that you are asked to provide, and the reasons why you are asked to provide it, will be made clear to you at the point we ask you to provide your personal information."
+     },
+     {
+      "type": "subheading",
+      "text": "Information We Receive from Third Parties"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Third-Party Partners. We may also receive publicly available information about you and combine it with data that we have about you.",
+       "General Information is collected when you access our website. We use your IP address to identify your location/country when you use our website. We also record the information such as, the page you visited more, the time you spend in our website, the number of visit you made and if you are referred from any other websites or links."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2. How We Use Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "We use the information we collect in various ways, including to :"
+     },
+     {
+      "type": "list",
+      "items": [
+       "In order to contact our sales or support team, you must share your contact information such as Name, Email address and name of the company you represent. We use this information to contact you about the services on our site in which you have expressed interest. Also, if we have trouble processing your order, we will use this information to contact you.",
+       "Improve quality, train employees and expand our services.",
+       "Understand, analyze and train our employees with respective client knowledge base, Develop new services, features, and customer case studies.",
+       "Communicate with you, either directly or through one of our employees including for customer service, feedbacks, to provide you with updates and other information relating to the Services.",
+       "Find and prevent fraud.",
+       "For compliance purposes, including enforcing our Terms of Service, or other legal rights, or as may be required by applicable laws and regulations or requested by any judicial process or governmental agency"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "3. How We Share Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "We may share the information we collect in various ways, including the following:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Vendors and Service Providers. We may share information with third-party tools or software with your consent for helping you provide our Services.",
+       "Business Transfers. Information may be disclosed and otherwise transferred after your consent to any potential acquirer, successor, or assignee as part of any proposed merger, acquisition, debt financing, sale of assets, or similar transaction, or in the event of insolvency, bankruptcy, or receivership in which information is transferred to one or more third parties as one of our business assets.",
+       "As Required By Law and Similar Disclosures. We may also share information to (i) satisfy any applicable law, regulation, legal process, or governmental request; (ii) enforce this Privacy Policy and our Terms of Service, including investigation of potential violations hereof; (iii) detect, prevent, or otherwise address fraud, security, or technical issues; (iv) respond to your requests; or (v) protect our rights, property or safety, our users and the public. This includes exchanging information with other companies and organizations for fraud protection and spam/malware prevention."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "4. Legal Basis For Processing Personal Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Our legal basis for collecting and using the personal information described above will depend on the personal information concerned and the specific context in which we collect it."
+     }
+    ]
+   },
+   {
+    "title": "5. Security",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "RapidBrains takes privacy issues seriously and wants to protect your rights. We understands and respect your concerns regarding privacy and make your online experience satisfying and safe. To do so, we employ a variety of security technologies and measures designed to protect information from unauthorized access, use, or disclosure. The measures we use are designed to provide a level of security appropriate to the risk of processing your personal information. Our project office is located in a 24/7 public access restricted space secured by state police department. Our office infrastructure are 24/7/365 monitored with CCTV cameras and access to the working spaces are restricted by a biometric system."
+     }
+    ]
+   },
+   {
+    "title": "6. Data Retention",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "We retain personal information we collect from you where we have an ongoing legitimate business need to do so (for example, to provide you with a service you have requested or to comply with applicable legal, tax, or accounting requirements). When we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize it or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible."
+     }
+    ]
+   },
+   {
+    "title": "7.Access",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "If you are a registered user, you may access certain information associated with your Account by logging into our Services or emailing [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com). If you terminate your Account, any public activity on your Account prior to deletion may remain stored on our servers and may remain accessible to the public. To protect your privacy and security, we may also take reasonable steps to verify your identity before updating or removing your information."
+     }
+    ]
+   },
+   {
+    "title": "8. Your Data Protection Rights Under The General Data Protection Regulation (Gdpr)",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "If you are a resident of the EEA, you have the following data protection rights:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "If you wish to access, correct, update, or request deletion of your personal information, you can do so at any time by mailing to [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)",
+       "In addition, you can object to the processing of your personal information, ask us to restrict the processing of your personal information, or request portability of your personal information. Again, you can exercise these rights by emailing to [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)",
+       "Similarly, if we have collected and process your personal information with your consent, then you can withdraw your consent at any time. Withdrawing your consent will not affect the lawfulness of any processing we conducted prior to your withdrawal, nor will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent.",
+       "You have the right to complain to a data protection authority about our collection and use of your personal information. For more information, please contact your local data protection authority."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "9. Your Choices",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "You can use some of the features of the Services without registering, thereby limiting the type of information that we collect."
+     }
+    ]
+   },
+   {
+    "title": "10. Children’s Privacy",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "RapidBrains does not knowingly collect information from children under the age of 13, and children under 13 are prohibited from using our Services. If you learn that a child has provided us with personal information in violation of this Privacy Policy, you can alert us at [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)"
+     }
+    ]
+   },
+   {
+    "title": "11. Changes To This Privacy Policy",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "This Privacy Policy may be modified from time to time, so please review it frequently. Changes to this Privacy Policy will be posted on our websites. If we materially change the ways in which we use or share personal information previously collected from you through our Services, we will notify you through our Services, by email, or other communication."
+     }
+    ]
+   },
+   {
+    "title": "12.International Data Transfers",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "RapidBrains is a global company. We may transfer personal information to countries other than the country in which the data was originally collected. These countries may not have the same data protection laws as the country in which you initially provided the information. When we transfer your personal information to other countries, we will protect that information as described in this Privacy Policy."
+     }
+    ]
+   },
+   {
+    "title": "13. Contact Us",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "If you have any questions or concerns about this Privacy Policy, please feel free to email us at [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com) The data controller of your personal information is RapidBrains."
+     }
+    ]
+   }
+  ]
+ },
+ "non-disclosure-agreement": {
+  "title": "Non-Disclosure Agreement",
+  "intro": "Questions about this document? Email [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)",
+  "opening": "",
+  "sections": [
+   {
+    "title": "1. Definition of Confidential Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "For purposes of this Agreement, “Confidential Information” means any data or information that is proprietary to the Disclosing Party and not generally known to the public, whether in tangible or intangible form, whenever and however disclosed, including, but not limited to:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Any marketing strategies, plans, financial information, or projections, operations, sales estimates, business plans and performance results relating to the past, present or future business activities of such party, its affiliates, subsidiaries and affiliated companies",
+       "Plans for products or services, and customer or supplier lists;",
+       "Any scientific or technical information, invention, design, process, procedure, formula, improvement, technology or method;",
+       "Any concepts, reports, data, know-how, works-in-progress, designs, development tools, specifications, computer software, source code, object code, flow charts, databases, inventions, information and trade secrets; and",
+       "Any other information that should reasonably be recognized as confidential information of the Disclosing Party. Confidential Information need not be novel, unique, patentable, copyrightable or constitute a trade secret in order to be designated Confidential Information. The Receiving Party acknowledges that the Confidential Information is proprietary to the Disclosing Party, has been developed and obtained through great efforts by the Disclosing Party and that Disclosing Party regards all of its Confidential Information as trade secrets"
+      ]
+     },
+     {
+      "type": "text",
+      "text": "Notwithstanding anything in the foregoing to the contrary, Confidential Information shall not include information which:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Was known by the Receiving Party prior to receiving the Confidential Information from the Disclosing Party;",
+       "Becomes rightfully known to the Receiving Party from a third-party source not known (after diligent inquiry) by the Receiving Party to be under an obligation to Disclosing Party to maintain confidentiality;",
+       "Is or becomes publicly available through no fault of or failure to act by the Receiving Party in breach of this Agreement;",
+       "Is required to be disclosed in a judicial or administrative proceeding, or is otherwise requested or required to be disclosed by law or regulation, although the requirements of paragraph 4 hereof shall apply prior to any disclosure being made; and",
+       "Is or has been independently developed by employees, consultants or agents of the Receiving Party without violation of the terms of this Agreement or reference or access to any Confidential Information."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2. Disclosure OF Confidential Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "From time to time, the Disclosing Party may disclose Confidential Information to the Receiving Party. The Receiving Party will: (a) limit disclosure of any Confidential Information to its directors, officers, employees, agents or representatives (collectively “Representatives”) who have a need to know such Confidential Information in connection with the current or contemplated business relationship between the parties to which this Agreement relates, and only for that purpose; (b) advise its Representatives of the proprietary nature of the Confidential Information and of the obligations set forth in this Agreement and require such Representatives to keep the Confidential Information confidential; (c) shall keep all Confidential Information strictly confidential by using a reasonable degree of care, but not less than the degree of care used by it in safeguarding its own confidential information; and (d) not disclose any Confidential Information received by it to any third parties (except as otherwise provided for herein). Each party shall be responsible for any breach of this Agreement by any of their respective Representatives."
+     }
+    ]
+   },
+   {
+    "title": "3. Use of Confidential Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "The Receiving Party agrees to use the Confidential Information solely in connection with the current or contemplated business relationship between the parties and not for any purpose other than as authorized by this Agreement without the prior written consent of an authorized representative of the Disclosing Party. No other right or license, whether expressed or implied, in the Confidential Information is granted to the Receiving Party hereunder. Title to the Confidential Information will remain solely in the Disclosing Party. All use of Confidential Information by the Receiving Party shall be for the benefit of the Disclosing Party and any modifications and improvements thereof by the Receiving Party shall be the sole property of the Disclosing Party."
+     }
+    ]
+   },
+   {
+    "title": "4. Compelled Disclosure of Confidential Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Not withstanding anything in the foregoing to the contrary, the Receiving Party may disclose Confidential Information pursuant to any governmental, judicial, or administrative order, regulatory request or similar method, provided that the Receiving Party promptly notifies, to the extent practicable, the Disclosing Party in writing of such demand for disclosure so that the Disclosing Party, at its sole expense, may seek to make such disclosure subject to a protective order or other appropriate remedy to preserve the confidentiality of the Confidential Information; provided in the case of a broad regulatory request with respect to the Receiving Party’s business (not targeted at Disclosing Party), the Receiving Party may promptly comply with such request provided the Receiving Party give (if permitted by such regulator) the Disclosing Party prompt notice of such disclosure. The Receiving Party agrees that it shall not oppose and shall cooperate with efforts by, to the extent practicable, the Disclosing Party with respect to any such request for a protective order or other relief. Notwithstanding the foregoing, if the Disclosing Party is unable to obtain or does not seek a protective order and the Receiving Party is legally requested or required to disclose such Confidential Information, disclosure of such Confidential Information may be made without liability."
+     }
+    ]
+   },
+   {
+    "title": "5. Term",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "This Agreement shall remain in effect for a one-year term (subject to a one year extension if the parties are still discussing and considering the Transaction at the end of the year). Notwithstanding the foregoing, the parties’ duty to hold in confidence Confidential Information that was disclosed during term shall remain in effect indefinitely."
+     }
+    ]
+   },
+   {
+    "title": "6. Remedies",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Both parties acknowledge that the Confidential Information to be disclosed hereunder is of a unique and valuable character, and that the unauthorized dissemination of the Confidential Information would destroy or diminish the value of such information. The damages to Disclosing Party that would result from the unauthorized dissemination of the Confidential Information would be impossible to calculate. Therefore, both parties hereby agree that the Disclosing Party shall be entitled to injunctive relief preventing the dissemination of any Confidential Information in violation of the terms hereof. Such injunctive relief shall be in addition to any other remedies available hereunder, whether at law or in equity. Disclosing Party shall be entitled to recover its costs and fees, including reasonable attorneys’ fees, incurred in obtaining any such relief. Further, in the event of litigation relating to this Agreement, the prevailing party shall be entitled to recover its reasonable attorney’s fees and expenses."
+     }
+    ]
+   },
+   {
+    "title": "7. Return of Confidential Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Receiving Party shall immediately return and redeliver to the other all tangible material embodying the Confidential Information provided hereunder and all notes, summaries, memoranda, drawings, manuals, records, excerpts or derivative information deriving there from and all other documents or materials (“Notes”) (and all copies of any of the foregoing, including “copies” that have been converted to computerized media in the form of image, data or word processing files either manually or by image capture) based on or including any Confidential Information, in whatever form of storage or retrieval, upon the earlier of (i) the completion or termination of the dealings between the parties contemplated hereunder; (ii) the termination of this Agreement; or (iii) at such time as the Disclosing Party may so request; provided however that the Receiving Party may retain such of its documents as is necessary to enable it to comply with its document retention policies. Alternatively, the Receiving Party, with the written consent of the Disclosing Party may (or in the case of Notes, at the Receiving Party’s option) immediately destroy any of the foregoing embodying Confidential Information (or the reasonably nonrecoverable data erasure of computerized data) and, upon request, certify in writing such destruction by an authorized officer of the Receiving Party supervising the destruction)."
+     }
+    ]
+   },
+   {
+    "title": "8. Notice of Breach",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Receiving Party shall notify the Disclosing Party immediately upon discovery of any unauthorized use or disclosure of Confidential Information by Receiving Party or its Representatives, or any other breach of this Agreement by Receiving Party or its Representatives, and will cooperate with efforts by the Disclosing Party to help the Disclosing Party regain possession of Confidential Information and prevent its further unauthorized use."
+     }
+    ]
+   },
+   {
+    "title": "9. No Binding Agreement For Transaction",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "The parties agree that neither party will be under any legal obligation of any kind whatsoever with respect to a Transaction by virtue of this Agreement, except for the matters specifically agreed to herein. The parties further acknowledge and agree that they each reserve the right, in their sole and absolute discretion, to reject any and all proposals and to terminate discussions and negotiations with respect to a Transaction at any time. This Agreement does not create a joint venture or partnership between the parties. If a Transaction goes forward, the non-disclosure provisions of any applicable transaction documents entered into between the parties (or their respective affiliates) for the Transaction shall supersede this Agreement. In the event such provision is not provided for in said transaction documents, this Agreement shall control."
+     }
+    ]
+   },
+   {
+    "title": "10. Changes To This Privacy Policy",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "This Privacy Policy may be modified from time to time, so please review it frequently. Changes to this Privacy Policy will be posted on our websites. If we materially change the ways in which we use or share personal information previously collected from you through our Services, we will notify you through our Services, by email, or other communication."
+     }
+    ]
+   },
+   {
+    "title": "11. Miscellaneous",
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "This Agreement constitutes the entire understanding between the parties and supersedes any and all prior or contemporaneous understandings and agreements, whether oral or written, between the parties, with respect to the subject matter hereof. This Agreement can only be modified by a written amendment signed by the party against whom enforcement of such modification is sought.",
+       "The validity, construction and performance of this Agreement shall be governed and construed in accordance with the laws of India applicable to contracts made and to be wholly performed within such state, without giving effect to any conflict of laws provisions thereof. The Federal and state courts located in India shall have sole and exclusive jurisdiction over any disputes arising under the terms of this Agreement.",
+       "Any failure by either party to enforce the other party’s strict performance of any provision of this Agreement will not constitute a waiver of its right to subsequently enforce such provision or any other provision of this Agreement.",
+       "Although the restrictions contained in this Agreement are considered by the parties to be reasonable for the purpose of protecting the Confidential Information, if any such restriction is found by a court of competent jurisdiction to be unenforceable, such provision will be modified, rewritten or interpreted to include as much of its nature and scope as will render it enforceable. If it cannot be so modified, rewritten or interpreted to be enforceable in any respect, it will not be given effect, and the remainder of the Agreement will be enforced as if such provision was not included.",
+       "Any notices or communications required or permitted to be given hereunder may be delivered by hand, deposited with a nationally recognized overnight carrier, electronic-mail, or mailed by certified mail, return receipt requested, postage prepaid, in each case, to the address of the other party first indicated above (or such other addressee as may be furnished by a party in accordance with this paragraph). All such notices or communications shall be deemed to have been given and received (a) in the case of personal delivery or electronic-mail, on the date of such delivery, (b) in the case of delivery by a nationally recognized overnight carrier, on the third business day following dispatch and (c) in the case of mailing, on the seventh business day following such mailing.",
+       "This Agreement is personal in nature, and neither party may directly or indirectly assign or transfer it by operation of law or otherwise without the prior written consent of the other party, which consent will not be unreasonably withheld. All obligations contained in this Agreement shall extend to and be binding upon the parties to this Agreement and their respective successors, assigns and designees.",
+       "The receipt of Confidential Information pursuant to this Agreement will not prevent or in any way limit either party from: (i) developing, making or marketing products or services that are or may be competitive with the products or services of the other; or (ii) providing products or services to others who compete with the other.",
+       "Paragraph headings used in this Agreement are for reference only and shall not be used or relied upon in the interpretation of this Agreement."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "13. Contact Us",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "If you have any questions or concerns about this Privacy Policy, please feel free to email us at [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com) The data controller of your personal information is RapidBrains."
+     }
+    ]
+   }
+  ]
+ },
+ "acceptable-user-policy": {
+  "title": "Acceptable User Policy",
+  "intro": "Questions about this document? Email [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)",
+  "opening": "",
+  "sections": [
+   {
+    "title": "1. Acceptable User Policy",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Violation of the Acceptable User Policy (“AUP”) may result in suspension or termination of your services in accordance with the RapidBrains, trading as RapidBrains Terms of Service.\n\nYou may not use RapidBrains services for actions or activities which, at our sole discretion, may be illegal, offensive and abusive or promote and foster such irresponsible behavior as well as actions contrary to accepted internet norms or behavior that threatens our infrastructure."
+     }
+    ]
+   },
+   {
+    "title": "2. Illegality",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "In any form, including but not limited to the unauthorized distribution or copying of copyrighted software or other data, harassment, fraud, trafficking in obscene material.\n\nYou understand that all information, data, text, software, music, sound, photographs, graphics, video, messages, tags, or other materials (“Content”), privately transmitted, are the sole responsibility of the person from whom such Content originated. This means that you are entirely responsible for all Content that you upload, post, email, transmit or otherwise make available via the Services and/or Website. We do not control the Content posted or hosted via the Service and, as such, do not guarantee the accuracy, integrity, quality or completeness of such Content. You understand that by using the Website, you may be exposed to Content that is offensive, indecent or objectionable. The Content may also be out of date and we make no commitment to update such material."
+     }
+    ]
+   },
+   {
+    "title": "3. Offensive Content",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "We prohibit providing services which appear to us, at our sole discretion, to be offensive. This includes but is not limited to the storing or transmitting of any content or links to any content which we believe to be:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Excessively violent, inciting violence or threatening violence",
+       "Child pornography or non-consensual sex acts",
+       "Harassing or inciting hate of any person or group of persons",
+       "Defamatory",
+       "Violating the privacy of any person or group of persons",
+       "Promotes illegal drugs",
+       "Promoting or soliciting illegal activities under any applicable laws",
+       "Unfair or deceptive under consumer protection laws under any jurisdiction",
+       "Violates export control laws or relates to illegal arms trafficking or illegal gambling",
+       "Is illegal or promotes illegal activity under your applicable laws or that of CloudSigma",
+       "Creates a risk to safety, health or national security.",
+       "Exposing trade secrets, infringing copyright, trademarks or patents or assisting others in doing so"
+      ]
+     },
+     {
+      "type": "text",
+      "text": "You agree that you must evaluate, and bear all risks associated with, the use of any email and its Content, including any reliance on the accuracy, completeness, or usefulness of such Content. We shall fully co-operate with any law enforcement authorities or court order requesting or directing us to disclose the identity or locate anyone posting any material in breach of this Acceptable Use"
+     }
+    ]
+   },
+   {
+    "title": "4. Abusive Behavior against Staff",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "We believe in professional communication, no matter what the issue is. We will not tolerate any abusive behavior, abusive language or threats against any RapidBrains staff member(s). By violating this policy, we reserve the right to permanently suspend or terminate your account(s) without prior notice and without any refund. If you are unsure about content you intend to place on our network, please check with us before you do. We reserve the right to determine what constitutes acceptable use."
+     }
+    ]
+   },
+   {
+    "title": "5. Service Level Agreement",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "No credit will be available under the RapidBrains Service Level Agreement for interruptions of service resulting from Acceptable Use Policy violations."
+     }
+    ]
+   },
+   {
+    "title": "6. Security",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "You will take appropriate security precautions including ensuring appropriately complex passwords, keeping your passwords confidential and regularly changing your passwords."
+     }
+    ]
+   },
+   {
+    "title": "7. Compliance",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "You will ensure that all use of RapidBrains, whether by you or by any of your users, follows the Terms of Service. In addition, you will bind your users to an Acceptable Use Policy containing all of the restrictions above."
+     }
+    ]
+   },
+   {
+    "title": "8. Cooperation With Investigations and Legal Proceedings",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "We may monitor any content or traffic belonging to you or to your users for the purposes of ensuring that the Services are being used lawfully."
+     }
+    ]
+   },
+   {
+    "title": "9. Dispute",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Any dispute between the parties or their assigns arising out of this Contract shall be subject to binding arbitration. Any dispute arising under or relating to this Contract which is not settled by agreement of the parties shall be referred for adjudication by either party to a court of competent jurisdiction."
+     }
+    ]
+   },
+   {
+    "title": "10. Language",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "This Agreement is entered into in the English language. Should there be any discrepancy between this Agreement and any translation of it into any language other than English, the original English text shall prevail."
+     }
+    ]
+   },
+   {
+    "title": "11. Severability",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "In the event any provision of this Agreement is deemed to be void, invalid or unenforceable that provision shall be severed from the remainder of this Agreement. so as not to cause the invalidity or unenforceability of the remainder of this Agreement. All remaining provisions of this Agreement shall then continue in full force and effect. If any provision shall be deemed invalid due to its scope or breadth, such provision shall be deemed valid to the extent of the scope and breadth permitted by law."
+     }
+    ]
+   },
+   {
+    "title": "12. Jurisdiction",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "It is intended that this Agreement be valid and enforceable under the laws of the state of Kerala, and subjected to jurisdiction of court located at Ernakulam."
+     }
+    ]
+   },
+   {
+    "title": "12. Post Updated",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "01 October, 2021 RapidBrains. All rights reserved."
+     }
+    ]
+   }
+  ]
+ },
+ "information-audit-document": {
+  "title": "Information Audit Document",
+  "intro": "Questions about this document? Email [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)",
+  "opening": "This Information Audit Document Submitted by the Data Protection Officer of RapidBrains Sandeep Anand describes how RapidBrains (“RapidBrains,” “we,” “our” or “us”) hold, use, store and share information in connection with your use of our services, and applications (collectively, the “Services”). This Information audit document does not apply to information our customers may process when using our Services. We may collect and receive information about users of our Services (“users,” “you,” or “your”) from various sources, including: (i) information you provide through your user account on the services (your “Account”) if you register for our Services; (ii) your use of the Services; and (iii) from third-party websites, services, and partners. We recommend that you read this Information Audit Document in full to ensure you are fully informed.",
+  "sections": [
+   {
+    "title": "1. How We Collect Information",
+    "blocks": [
+     {
+      "type": "subheading",
+      "text": "Information You Provide"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Account Registration : When you register for an Account, we may ask for your contact information, including items such as name, company name, address, email address, Zip Code and telephone number",
+       "- First Name",
+       "- Last Name",
+       "- Company Name",
+       "- Email Address",
+       "- Physical Address",
+       "- Phone Number",
+       "- Language",
+       "Payment Information : When you add your financial account information to your Account, that information is directed to our third-party payment processor. We also do not store your financial account information on our systems. Data we collect for payment details are:.",
+       "- Payment Method",
+       "- Currency",
+       "Communications :",
+       "- Name",
+       "- Email address",
+       "- Phone Number",
+       "- Language",
+       "- Contents of the message",
+       "- Attachments you may send us",
+       "- Any other information you may choose to provide",
+       "- We may use session cookies to make it easier for you to navigate our site. The cookie itself does not contain Personal Information although it will enable us to relate your use of this site to information that you have specifically and knowingly provided. You can refuse cookies by turning them off in your browser. A session ID cookie expires when you close your browser. A persistent cookie remains on your hard drive for an extended period of time. You can remove persistent cookies by following the instructions provided in your internet browser"
+      ]
+     },
+     {
+      "type": "text",
+      "text": "The personal information that you are asked to provide, and the reasons why you are asked to provide it, will be made clear to you at the point we ask you to provide your personal information."
+     },
+     {
+      "type": "subheading",
+      "text": "Information We Receive from Third Parties"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Third-Party Partners. We may also receive publicly available information about you and combine it with data that we have about you.",
+       "General Information is collected when you access our website. We use your IP address to identify your location/country when you use our website. We also record the information such as, the page you visited more, the time you spend in our website, the number of visit you made and if you are referred from any other websites or links."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "2. How We Share Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "We may share the information we collect in various ways, including the following:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Vendors and Service Providers. We may share information with third-party tools or software with your consent for helping you provide our Services.",
+       "Business Transfers. Information may be disclosed and otherwise transferred after your consent to any potential acquirer, successor, or assignee as part of any proposed merger, acquisition, debt financing, sale of assets, or similar transaction, or in the event of insolvency, bankruptcy, or receivership in which information is transferred to one or more third parties as one of our business assets.",
+       "As Required By Law and Similar Disclosures. We may also share information to (i) satisfy any applicable law, regulation, legal process, or governmental request; (ii) enforce this Privacy Policy and our Terms of Service, including investigation of potential violations hereof; (iii) detect, prevent, or otherwise address fraud, security, or technical issues; (iv) respond to your requests; or (v) protect our rights, property or safety, our users and the public. This includes exchanging information with other companies and organizations for fraud protection and spam/malware prevention."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "3. How We Retain/Delete Your Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "We retain personal information we collect from you where we have an ongoing legitimate business need to do so (for example, to provide you with a service you have requested or to comply with applicable legal, tax, or accounting requirements).\n\nWhen we have no ongoing legitimate business need to process your personal information, we will either delete or anonymize it or, if this is not possible (for example, because your personal information has been stored in backup archives), then we will securely store your personal information and isolate it from any further processing until deletion is possible.\n\nAt anytime, before, during or after our service commitments, you have the right to delete the data on a request to us through our email [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)"
+     }
+    ]
+   },
+   {
+    "title": "4. Legal Basis For Processing Personal Information",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Our legal basis for collecting and using the personal information described above will depend on the personal information concerned and the specific context in which we collect it."
+     }
+    ]
+   },
+   {
+    "title": "5. Security",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "RapidBrains takes privacy issues seriously and wants to protect your rights. We understands and respect your concerns regarding privacy and make your online experience satisfying and safe. To do so, we employ a variety of security technologies and measures designed to protect information from unauthorized access, use, or disclosure. The measures we use are designed to provide a level of security appropriate to the risk of processing your personal information. Our project office is located in a 24/7 public access restricted space secured by state police department. Our office infrastructure are 24/7/365 monitored with CCTV cameras and access to the working spaces are restricted by a biometric system."
+     }
+    ]
+   },
+   {
+    "title": "6. Access",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "If you are a registered user, you may access certain information associated with your Account by logging into our Services or emailing [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com). If you terminate your Account, any public activity on your Account prior to deletion may remain stored on our servers and may remain accessible to the public. To protect your privacy and security, we may also take reasonable steps to verify your identity before updating or removing your information."
+     }
+    ]
+   },
+   {
+    "title": "7. Your Data Protection Rights Under The General Data Protection Regulation (Gdpr)",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "If you are a resident of the EEA, you have the following data protection rights:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Transparency and modalities: In order to ensure that personal data are processed fairly, EU data protection law obliges RapidBrains to communicate transparently with data subjects regarding the processing of their data.",
+       "Rights of data subjects: We at RapidBrains are obliged to give effect to the rights of our clients under EU data protection law.",
+       "Identifying data subjects: Third parties might attempt to exercise a data subject’s rights without proper authorisation to do so. RapidBrains will ask data subjects to provide proof of their identity before giving effect to their rights.",
+       "Exemption where the controller cannot identify the data subject : If RapidBrains cannot identify the data subject, RapidBrains is exempt from the application of certain rights of that data subject.",
+       "Time limits for complying with the rights of data subjects : RapidBrains is obliged to give effect to the rights of data subjects within specified time periods, in order to avoid the frustration of those rights through excessive delays.",
+       "Right to basic information : RapidBrains is only entitled to a minimum set of information mentioned in (1)(2)and (3) concerning the purposes for which their personal data will be processed.",
+       "Right of access: EU data protection law obliges RapidBrains to provide data subjects with access to their personal data.",
+       "Right to rectification: RapidBrains will ensure that inaccurate or incomplete data are erased or rectified. Data subjects have the right to have personal data rectified where the controller fails to comply with the Directive.",
+       "Right to erasure (the “right to be forgotten”): Our clients have the right to have personal data erased or “blocked” where RapidBrains fails to comply with the Directive (especially where the data are inaccurate or incomplete).",
+       "The right to restrict processing: In some circumstances, data subjects may not be entitled to require RapidBrains to erase their personal data, but may be entitled to limit the purposes for which the RapidBrains can process those data (e.g., the exercise or defence of legal claims; protecting the rights of another person or entity; purposes that serve a substantial public interest; or such other purposes as the data subject may consent to).",
+       "Notifying third parties regarding rectification, erasure or restriction: Where a controller has disclosed personal data to any third parties, and the data subject has subsequently exercised any of the rights of rectification, erasure or blocking, the controller must notify those third parties of the data subject’s exercising of those rights. The controller is exempt from this obligation if it is impossible or would require disproportionate effort.",
+       "Right of data portability: Data subjects have the right to transfer their personal data between controllers (e.g., to move account details from one online",
+       "Right to object to processing: Data subjects have the right to object, on any compelling legitimate grounds, to the processing of personal data, where the basis for that processing is either “public interest” or “legitimate interests”, those lawful bases are not absolute, and data subjects may have a right to object to such processing. Right to object to processing for the purposes of direct marketing: Data subjects have the right to object to the processing of their personal data for the purposes of direct marketing",
+       "If you wish to access, correct, update, or request deletion of your personal information, you can do so at any time by emailing [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)",
+       "In addition, you can object to the processing of your personal information, ask us to restrict the processing of your personal information, or request portability of your personal information. Again, you can exercise these rights by emailing [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)",
+       "Similarly, if we have collected and process your personal information with your consent, then you can withdraw your consent at any time. Withdrawing your consent will not affect the lawfulness of any processing we conducted prior to your withdrawal, nor will it affect the processing of your personal information conducted in reliance on lawful processing grounds other than consent.",
+       "You have the right to complain to a data protection authority about our collection and use of your personal information. For more information, please contact your local data protection authority."
+      ]
+     },
+     {
+      "type": "text",
+      "text": "We respond to all requests we receive from individuals wishing to exercise their data protection rights in accordance with applicable data protection laws."
+     }
+    ]
+   },
+   {
+    "title": "8. Children’s Privacy",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "RapidBrains does not knowingly collect information from children under the age of 13, and children under 13 are prohibited from using our Services. If you learn that a child has provided us with personal information in violation of this Privacy Policy, you can alert us at [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)"
+     }
+    ]
+   },
+   {
+    "title": "9. Changes To This Privacy Policy",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "This Privacy Policy may be modified from time to time, so please review it frequently. Changes to this Privacy Policy will be posted on our websites. If we materially change the ways in which we use or share personal information previously collected from you through our Services, we will notify you through our Services, by email, or other communication."
+     }
+    ]
+   },
+   {
+    "title": "10.International Data Transfers",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "RapidBrains is a global company. We may transfer personal information to countries other than the country in which the data was originally collected. These countries may not have the same data protection laws as the country in which you initially provided the information. When we transfer your personal information to other countries, we will protect that information as described in this Privacy Policy."
+     }
+    ]
+   },
+   {
+    "title": "11. Contact Us",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "If you have any questions or concerns about this Privacy Policy, please feel free to email us at [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com) The data controller of your personal information is RapidBrains."
+     }
+    ]
+   },
+   {
+    "title": "12. Declaration",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "If you have any questions or concerns about this Privacy Policy, please feel free to email us at [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com) The data controller of your personal information is RapidBrains."
+     }
+    ]
+   }
+  ]
+ },
+ "data-processing-agreement": {
+  "title": "Data Processing Agreement",
+  "intro": "Questions about this document? Email [privacy@rapidbrains.com](mailto:privacy@rapidbrains.com)",
+  "opening": "This Customer Data Processing Agreement reflects the requirements of the European Data Protection Regulation (“GDPR”) as it comes into effect on May 25, 2018. RapidBrains´s products and services offered in the European Union are GDPR ready and this DPA provides you with the necessary documentation of this readiness. This Data Processing Agreement (“DPA”) is an addendum to the Customer Terms of Service (“Agreement”) between RapidBrains (RapidBrains) and the Customer. All capitaized terms not defined in this DPA shall have the meanings set forth in the Agreement. Customer enters into this DPA on behalf of itself and, to the extent required under Data Protection Laws, in the name and on behalf of its Authorized Affiliates (defined below).",
+  "sections": [
+   {
+    "title": "1. Definitions",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "“Affiliate” means an entity that directly or indirectly Controls, is Controlled by or is under common Control with an entity.\n\n\"Authorized Affiliate\" means any of Customer Affiliate(s) permitted to or otherwise receiving the benefit of the Services pursuant to the Agreement.\n\n\"Control \"means an ownership, voting or similar interest representing fifty percent (50%) or more of the total interests then outstanding of the entity in question. The term\"Controlled \" shall be construed accordingly.\n\n\"Controller \" means an entity that determines the purposes and means of the processing of Personal Data.\n\n\" Customer Data \" means any data that RapidBrains processes on behalf of Customer in the course of providing the Services under the Service Level Agreement.\n\n\" Data Protection Laws \" means all data protection and privacy laws and regulations applicable to the processing of Personal Data under the Agreement, including, where applicable, EU Data Protection Law.\n\n\" EU Data Protection Law \" means (i) prior to May 25, 2018, Directive 95/46/EC of the European Parliament and of the Council on the protection of individuals with regard to the processing of Personal Data and on the free movement of such data (“Directive”) and on and after May 25, 2018, Regulation 2016/679 of the European Parliament and of the Council on the protection of natural persons with regard to the processing of Personal Data and on the free movement of such data (General Data Protection Regulation) (“GDPR”); and (ii) Directive 2002/58/EC concerning the processing of Personal Data and the protection of privacy in the electronic communications sec- tor and applicable national implementations of it (in each case, as may be amended, superseded or replaced).\n\n\" Personal Data\" means any Customer Data relating to an identified or identifiable natural person to the extent that such information is protected as personal data under applicable Data Protection Law.\n\n\" Processor \" means an entity that processes Personal Data on behalf of the Controller.\n\n\" Processing \" has the meaning given to it in the GDPR and “process”, “processes” and “processed” shall be interpreted accordingly.\n\n\" Security Incident \" means any unauthorized or unlawful breach of security that leads to the accidental or unlawful destruction, loss, alteration, unauthorzized disclosure of or access to Personal Data.\n\n\" Services \" means any product or service provided by RapidBrains to Customer pursuant to and as more particularly described in the Agreement."
+     }
+    ]
+   },
+   {
+    "title": "2. Scope And Applicability Of This DPA",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "We use the information we collect in various ways, including to:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "This DPA applies where and only to the extent that RapidBrains processes Personal Data on behalf of the Customer in the course of providing the Services and such Personal Data is subject to Data Protection Laws of the European Union, the European Economic Area and/or their member states, Switzerland and/or the United Kingdom. The parties agree to comply with the terms and conditions in this DPA in connection with such Personal Data.",
+       "Role of the Parties. As between RapidBrains and Customer, Customer is the Controller of Personal Data and RapidBrains shall process Personal Data only as a Processor on behalf of Customer. Nothing in the Agreement or this DPA shall prevent RapidBrains from using or sharing any data that RapidBrains would otherwise collect and process independently of Customer’s use of the Services.",
+       "Customer Obligations. Customer agrees that (i) it shall comply with its obligations as a Controller under Data Protection Laws in respect of its processing of Personal Data and any processing instructions it issues to RapidBrains; and (ii) it has provided notice and obtained (or shall obtain) all consents and rights necessary under Data Protection Laws for RapidBrains to process Personal Data and provide the Services pursuant to the Agreement and this DPA.",
+       "RapidBrains Processing of Personal Data. As a Processor, RapidBrains shall process Personal Data only for the following purposes: (i) processing to perform the Services in accordance with the Agreement; (ii) processing to perform any steps necessary for the performance of the Agreement; and (iii) to comply with other reasonable instrutions provided by Customer to the extent they are consistent with the terms of this Agreement and only in accordance with Customer’s documented lawful instructions. The parties agree that this DPA and the Agreement set out the Customer’s complete and final instructions to RapidBrains in relation to the processing of Personal Data and processing outside the scope of these instructions (if any) shall require prior written agreement between Customer and RapidBrains.",
+       "Nature of the Data. RapidBrains handles Customer Data provided by Customer. Such Customer Data may contain special categories of data depending on how the Services are used by Customer. The Customer Data may be subject to the following process activities: (i)storage and other processing necessary to provide, maintain and improve the Services provided to Customer; (ii) to provide customer and technical support to Customer; and (iii) disclosures as required by law or otherwise set forth in the Agreement.",
+       "RapidBrains Data. Notwithstanding anything to the contrary in the Agreement (including this DPA), Customer acknowledges that RapidBrains shall have a right to use and disclose data relating to and/or obtained in connection with the operation, support and / or use of the Services for its legitimate business purposes, such as billing, account management, technical support, product development and sales and marketing. To the extent any such data is considered personal data under Data Protection Laws, RapidBrains is the Controller of such data and accordingly shall process such data in compliance with Data Protection Laws."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "3. Security",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "We may share the information we collect in various ways, including the following:"
+     },
+     {
+      "type": "list",
+      "items": [
+       "Security Measures. RapidBrains shall implement and maintain appropriate technical and organizational security measures to protect Personal Data from Security Incidents and to preserve the security and confidentiality of the Personal Data, in accordance with RapidBrains’s security standards described in Annex B (“Security Measures”).",
+       "Confidentiality of Processing. RapidBrains shall ensure that any person who is authorized by Rapidbrains to process Personal Data (including its staff, agents and subcontractors) shall be under an appropriate obligation of confidentiality (whether a contractual or statutory duty).",
+       "Security Incident Response. Upon becoming aware of a Security Incident, Rapidbrains shall notify Customer without undue delay and shall provide timely information relating to the Security Incident as it becomes known or as is reasonably requested by Customer.",
+       "Updates to Security Measures. Customer acknowledges that the Security Measures are subject to technical progress and development and that RapidBrains may update or modify the Security Measures from time to time provided that such updates and modifica- tions do not result in the degradation of the overall security of the Services purchased by the Customer."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "4. Security Reports And Audits",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "RapidBrains shall maintain records of its security standards. Upon Customer’s written request, RapidBrains shall provide (on a confidential basis) copies of relevant external ISMS certifications, audit report summaries and/or other documentation reasonably required by Customer to verify RapidBrains’s compliance with this DPA. RapidBrains shall further provide written responses (on a confidential basis) to all reasonable requests for information made by Customer, including responses to information security and audit questionnaires, that Customer (acting reasonably) considers necessary to confirm RapidBrains’s compliance with this DPA, provided that Customer shall not exercise this right more than once per year."
+     }
+    ]
+   },
+   {
+    "title": "5. International Transfers",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Processing Locations. RapidBrains stores and processes EU Data (defined below) in data centers located inside and outside the European Union. All other Customer Data may be transferred and processed in the United States and anywhere in the world where Customer, its Affiliates and/or its Sub-processors maintain data processing operations. RapidBrains shall implement appropriate safeguards to protect the Personal Data, wherever it is processed, in accordance with the requirements of Data Protection Laws."
+     }
+    ]
+   },
+   {
+    "title": "6. Return Or Deletion Of Data",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "Upon deactivation of the Services, all Personal Data shall be deleted, save that this requirement shall not apply to the extent RapidBrains is required by applicable law to retain some or all of the Personal Data, or to Personal Data it has archived on back-up systems, which such Personal Data RapidBrains shall securely isolate and protect from any further processing, except to the extent required by applicable law."
+     }
+    ]
+   },
+   {
+    "title": "7. Cooperation",
+    "blocks": [
+     {
+      "type": "text",
+      "text": "To the extent that Customer is unable to independently access the relevant Personal Data within the Services, RapidBrains shall (at Customer’s expense) taking into account the nature of the processing, provide reasonable cooperation to assist Customer by appropriate technical and organizational measures, in so far as is possible, to respond to any requests from individuals or applicable data protection authorities relating to the processing of Personal Data under the Agreement. In the event that any such request is made directly to RapidBrains, RapidBrains shall not respond to such communication directly without Customer’s prior authorization, unless legally compelled to do so. If RapidBrains is required to respond to such a request, RapidBrains shall promptly notify Customer and provide it with a copy of the request unless legally prohibited from doing so.\n\nTo the extent RapidBrains is required under Data Protection Law, RapidBrains shall (at Customer’s expense) provide reasonably requested information regarding RapidBrains's processing of Personal Data under the Agreement to enable the Customer to carry out data protection impact assessments or prior consultations with data protection authorities as required by law."
+     }
+    ]
+   },
+   {
+    "title": "8. Miscellaneous",
+    "blocks": [
+     {
+      "type": "list",
+      "items": [
+       "Except for the changes made by this DPA, the Agreement remains unchanged and in full force and effect. If there is any conflict between this DPA and the Agreement, this DPA shall prevail to the extent of that conflict.",
+       "This DPA is a part of and incorporated into the Agreement so references to “Agreement” in the Agreement shall include this DPA.",
+       "In no event shall any party limit its liability with respect to any individual’s data protection rights under this DPA or otherwise.",
+       "This DPA shall be governed by and construed in accordance with governing law and jurisdiction provisions in the Agreement, unless required otherwise by Data Protection Laws."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

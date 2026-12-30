@@ -5,7 +5,7 @@
     "intro": "Tech talent pricing for four ways to work with RapidBrains, each with one clear price. No upfront fees and no hidden costs.",
     "stat_setup": "Upfront or setup fees",
     "stat_contract": "Contract talent, by location",
-    "stat_eor": "EOR per employee from",
+    "stat_eor": "EOR, per employee",
     "stat_invoice": "in EUR, USD or GBP",
     "seo_title": "Pricing: Contract Developers, Dedicated Teams, Permanent Hiring & EOR | RapidBrains",
     "seo_description": "Transparent pricing for every way you hire: contract developers with location-based hourly rates, dedicated teams, permanent hiring and Employer of Record. No upfront fees, no hidden costs."
@@ -148,7 +148,7 @@
       "name": "Employer of Record",
       "badge": "",
       "description": "Employ talent internationally without setting up a local entity.",
-      "price_before": "From",
+      "price_before": "Starts from",
       "price_after": "/mo",
       "note": "Flat fee per employee",
       "features": [
@@ -200,7 +200,7 @@
         },
         "eor": {
           "type": "text",
-          "text": "{eor}/employee/mo"
+          "text": "From {eor}/employee/mo"
         }
       },
       {
@@ -503,7 +503,7 @@
       {
         "icon": "⚖",
         "title": "Payroll and compliance",
-        "text": "Taxes and benefits in 85+ countries"
+        "text": "Taxes and benefits, handled locally"
       },
       {
         "icon": "☺",
@@ -543,7 +543,7 @@
       {
         "label": "Employer of Record",
         "market": "{$599}+ per employee per month",
-        "rapidbrains": "**{eor_min}** per employee per month"
+        "rapidbrains": "**{eor_min}** per employee per month, starting price"
       },
       {
         "label": "Senior developer, Germany",

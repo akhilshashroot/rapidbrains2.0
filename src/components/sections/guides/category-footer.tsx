@@ -35,7 +35,7 @@ export default function CategoryFooter({ guides, categories, current }: Props) {
               <h2>Need a hand with a hire?</h2>
               <p>Tell us the role. We’ll send vetted profiles within 24 hours.</p>
             </div>
-            <a href="#callback">Talk to a hiring expert</a>
+            <a href="#callback">Let’s Connect</a>
           </div>
         </div>
       </section>

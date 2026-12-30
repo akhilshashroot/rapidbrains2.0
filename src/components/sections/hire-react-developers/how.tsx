@@ -24,7 +24,7 @@ export default function HowSection() {
           </p>
           {" "}
           <a className="rbh-btn" href="#callback">
-            Book a call
+            Book a Meeting
           </a>
           {" "}
         </div>
@@ -40,7 +40,7 @@ export default function HowSection() {
                 DAY 0 · 20 MINUTES
               </span>
               <h3>
-                Book a call and share your brief
+                Book a meeting and share your brief
               </h3>
               <p>
                 {"Tell a React.js hiring specialist what you're building, your stack (Next.js, Redux, GraphQL…), seniority, time zone and budget. Lens AI turns it into a scorecard that every candidate is measured against."}

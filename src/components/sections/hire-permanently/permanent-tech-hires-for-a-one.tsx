@@ -41,7 +41,7 @@ export default function PermanentTechHiresForAOneSection() {
           <div className="hod-actions">
             {" "}
             <a className="btn" href="#callback">
-              Book a Call
+              Book a Meeting
             </a>
             {" "}
           </div>

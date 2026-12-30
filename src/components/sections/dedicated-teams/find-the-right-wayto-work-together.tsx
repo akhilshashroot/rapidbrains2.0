@@ -62,7 +62,7 @@ export default function FindTheRightWaytoWorkTogetherSection() {
               Employ Globally
             </h3>
             <p>
-              EOR, global payroll and compliant employment in 85+ countries.
+              EOR, global payroll and compliant employment, no entity needed.
             </p>
             <span>
               Learn more

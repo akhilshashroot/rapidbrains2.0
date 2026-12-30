@@ -62,7 +62,7 @@ export default function FaqSection() {
               </span>
             </div>
             <div className="faq-answer">
-              Yes. We can find the person and employ them through our Employer of Record service for $199 a month.
+              Yes. We can find the person and employ them through our Employer of Record service, starting from $199 a month.
             </div>
           </div>
           {" "}

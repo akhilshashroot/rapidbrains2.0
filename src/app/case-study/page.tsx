@@ -11,7 +11,7 @@ import "@/styles/site/global-a767940f.css";
 import "@/styles/site/global-7cec875c.css";
 import "@/styles/site/global-ded8831b.css";
 import "@/styles/site/global-c595f5c0.css";
-import type { Metadata } from "next";
+import { getPageMeta } from "@/lib/page-meta.server";
 import SiteFonts from "@/components/common/site-fonts";
 import PageScripts from "@/components/common/page-scripts";
 import SiteHeader from "@/components/layout/site-header";
@@ -19,28 +19,10 @@ import CaseStudyView from "@/components/sections/case-study/case-study-view";
 import CallbackSection from "@/components/common/callback";
 import SiteFooter from "@/components/layout/site-footer";
 
-export const metadata: Metadata = {
-  "title": {
-    "absolute": "Case Studies | RapidBrains"
-  },
-  "description": "See how companies scale engineering, AI and data teams with RapidBrains.",
-  "alternates": {
-    "canonical": "/case-study/"
-  },
-  "openGraph": {
-    "title": "Case Studies | RapidBrains",
-    "description": "See how companies scale engineering, AI and data teams with RapidBrains.",
-    "type": "article",
-    "url": "/case-study/",
-    "siteName": "RapidBrains",
-    "locale": "en_US"
-  },
-  "twitter": {
-    "card": "summary_large_image",
-    "title": "Case Studies | RapidBrains",
-    "description": "See how companies scale engineering, AI and data teams with RapidBrains."
-  }
-};
+// Title and description come from the CRM. Rebuilt at once after an edit there (src/app/api/refresh), and every 5 minutes.
+export const revalidate = 300;
+
+export const generateMetadata = () => getPageMeta("/case-study/", "article");
 
 export default function CaseStudyPage() {
   return (

@@ -21,10 +21,10 @@ export default function TalentSection() {
           {" "}
           <div className="hod-bigstat">
             <strong>
-              85+
+              1
             </strong>
             <span>
-              Countries where we can employ
+              Monthly invoice for salary, costs and fee
             </span>
           </div>
           {" "}
@@ -88,6 +88,9 @@ export default function TalentSection() {
             <div className="talent-bottom">
               <div>
                 <strong>
+                  <small>
+                    {"From "}
+                  </small>
                   $199
                 </strong>
                 <small>
@@ -132,6 +135,9 @@ export default function TalentSection() {
             <div className="talent-bottom">
               <div>
                 <strong>
+                  <small>
+                    {"From "}
+                  </small>
                   $199
                 </strong>
                 <small>
@@ -176,6 +182,9 @@ export default function TalentSection() {
             <div className="talent-bottom">
               <div>
                 <strong>
+                  <small>
+                    {"From "}
+                  </small>
                   $199
                 </strong>
                 <small>
@@ -220,6 +229,9 @@ export default function TalentSection() {
             <div className="talent-bottom">
               <div>
                 <strong>
+                  <small>
+                    {"From "}
+                  </small>
                   $199
                 </strong>
                 <small>
@@ -264,6 +276,9 @@ export default function TalentSection() {
             <div className="talent-bottom">
               <div>
                 <strong>
+                  <small>
+                    {"From "}
+                  </small>
                   $199
                 </strong>
                 <small>
@@ -308,6 +323,9 @@ export default function TalentSection() {
             <div className="talent-bottom">
               <div>
                 <strong>
+                  <small>
+                    {"From "}
+                  </small>
                   $199
                 </strong>
                 <small>
@@ -321,7 +339,7 @@ export default function TalentSection() {
           </article>
           <div className="hod-slide-end">
             <span>
-              85+ countries
+              EOR services
             </span>
             <h3>
               Already found your hire?

@@ -1,0 +1,10 @@
+/* Testimonials: Read more */
+html body #testimonials .tm-card>div:nth-child(2){min-height:0;overflow:hidden;display:flex;flex-direction:column}
+html body #testimonials .tm-quote,html body #testimonials .tm-quote.tm-quote--long{overflow:hidden!important;flex:0 1 auto!important;min-height:0!important;display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:4;line-clamp:4;padding-right:0!important}
+html body #testimonials.tm-open .tm-quote{-webkit-line-clamp:unset;line-clamp:none;display:block!important;flex:1 1 auto!important;overflow-y:auto!important;padding-right:12px!important;scrollbar-width:thin;scrollbar-color:#cfcfd6 transparent}
+html body #testimonials.tm-open .tm-quote::-webkit-scrollbar{width:6px}html body #testimonials.tm-open .tm-quote::-webkit-scrollbar-thumb{background:#cfcfd6;border-radius:6px}
+#testimonials .tm-more{all:unset;flex:0 0 auto;cursor:pointer;align-self:flex-start;margin-top:6px;font-size:14px;font-weight:600;line-height:1.4;color:#111114;text-decoration:underline;text-underline-offset:3px}
+#testimonials .tm-more:focus-visible{outline:2px solid #111114;outline-offset:3px}#testimonials .tm-more[hidden]{display:none}
+#testimonials .tm-photo{background:linear-gradient(180deg,#ececee,#d8d8dc)!important}
+#testimonials .tm-photo img{object-fit:cover;object-position:center bottom!important}
+#testimonials .tm-photo:after{background:linear-gradient(180deg,transparent 62%,rgba(20,16,30,.28))!important}

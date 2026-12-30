@@ -2,7 +2,8 @@ import { href, imageSrc } from "@/lib/paths";
 import { getPublishedPosts } from "@/lib/blog/api";
 
 /**
- * Grow posts for the Insights library. The library script (public/js/364f1782.js) builds its
+ * Grow posts for the Insights library, and for the links of the homepage's blog cards
+ * (public/js/a07cc84d.js). The library script (public/js/364f1782.js) builds its
  * cards with innerHTML, so every string is HTML-escaped here, and the JSON itself is escaped
  * so it cannot close the <script> element it sits in.
  */

@@ -20,7 +20,7 @@ export default function RolesSection() {
           </div>
           {" "}
           <p>
-            Pick a region to see typical employer costs on top of salary, probation and onboarding time. Our fee stays $199 a month per employee in every country.
+            Pick a region to see typical employer costs on top of salary, probation and onboarding time. Our fee starts from $199 a month per employee.
           </p>
           {" "}
         </div>

@@ -198,7 +198,7 @@ export default function ComparisonSection() {
               Handled
             </div>
             <div className="cmp-cell cmp-rb">
-              Handled, 85+ countries
+              Handled by our EOR
             </div>
             {" "}
             <div className="cmp-label">

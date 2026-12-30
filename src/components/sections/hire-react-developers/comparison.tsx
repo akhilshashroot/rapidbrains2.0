@@ -109,7 +109,7 @@ export default function ComparisonSection() {
                 Needs a local entity
               </div>
               <div className="cmp-cell cmp-rb">
-                Handled in 85+ countries
+                Handled by RapidBrains
               </div>
               {" "}
               <div className="cmp-label">

@@ -7,14 +7,14 @@ export default function IndexSection() {
         <div className="hod-section-head">
           <div>
             <h2>
-              {"All AI specialisms, "}
+              {"All expert domains, "}
               <span className="muted-word">
                 by category.
               </span>
             </h2>
           </div>
           <p>
-            28 AI specialisms across 5 categories, including domain experts for model evaluation and RLHF.
+            36 domains across 6 categories, from medicine and law to code and languages.
           </p>
         </div>
         {" "}
@@ -23,24 +23,24 @@ export default function IndexSection() {
             <span aria-hidden="true">
               ⌕
             </span>
-            <input id="dcIdxSearch" type="search" placeholder="Search all 28 specialisms…" autoComplete="off" aria-describedby="dcIdxCount" />
+            <input id="dcIdxSearch" type="search" placeholder="Search all 36 domains…" autoComplete="off" aria-describedby="dcIdxCount" />
           </div>
           <span className="dc-isearch-count" id="dcIdxCount">
-            Type to highlight a specialism
+            Type to highlight a domain
           </span>
         </div>
         {" "}
         <div className="dc-index" id="dcIndex">
           <div className="dc-index-stack">
-            <div className="dc-index-col" data-cat="Generative AI">
+            <div className="dc-index-col" data-cat={"Medicine & Health"}>
               <h3>
-                Generative AI
+                {"Medicine & Health"}
               </h3>
               <ul>
-                <li data-name="llm application engineering">
+                <li data-name={"physicians & clinicians"}>
                   <a href="#">
                     <span className="dc-nm">
-                      LLM application engineering
+                      {"Physicians & clinicians"}
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -48,14 +48,14 @@ export default function IndexSection() {
                   </a>
                   <span className="dc-ct">
                     <mark className="ph">
-                      7.9k
+                      6.2k
                     </mark>
                   </span>
                 </li>
-                <li data-name={"rag & vector search"}>
+                <li data-name="nursing">
                   <a href="#">
                     <span className="dc-nm">
-                      {"RAG & vector search"}
+                      Nursing
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -63,59 +63,14 @@ export default function IndexSection() {
                   </a>
                   <span className="dc-ct">
                     <mark className="ph">
-                      4.6k
+                      2.3k
                     </mark>
                   </span>
                 </li>
-                <li data-name={"ai agents & tool use"}>
+                <li data-name={"pharmacy & pharmacology"}>
                   <a href="#">
                     <span className="dc-nm">
-                      {"AI agents & tool use"}
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      2.7k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name={"prompt & evaluation engineering"}>
-                  <a href="#">
-                    <span className="dc-nm">
-                      {"Prompt & evaluation engineering"}
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      3.3k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name={"fine-tuning & lora"}>
-                  <a href="#">
-                    <span className="dc-nm">
-                      {"Fine-tuning & LoRA"}
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      2.1k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name="multimodal models">
-                  <a href="#">
-                    <span className="dc-nm">
-                      Multimodal models
+                      {"Pharmacy & pharmacology"}
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -127,133 +82,10 @@ export default function IndexSection() {
                     </mark>
                   </span>
                 </li>
-              </ul>
-            </div>
-          </div>
-          <div className="dc-index-stack">
-            <div className="dc-index-col" data-cat="Classic ML">
-              <h3>
-                Classic ML
-              </h3>
-              <ul>
-                <li data-name="nlp">
+                <li data-name={"public health & epidemiology"}>
                   <a href="#">
                     <span className="dc-nm">
-                      NLP
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      5.2k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name="recommendation systems">
-                  <a href="#">
-                    <span className="dc-nm">
-                      Recommendation systems
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      3.4k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name={"forecasting & time series"}>
-                  <a href="#">
-                    <span className="dc-nm">
-                      {"Forecasting & time series"}
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      3.9k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name={"fraud & anomaly detection"}>
-                  <a href="#">
-                    <span className="dc-nm">
-                      {"Fraud & anomaly detection"}
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      2.8k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name="pricing optimisation">
-                  <a href="#">
-                    <span className="dc-nm">
-                      Pricing optimisation
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      1.3k
-                    </mark>
-                  </span>
-                </li>
-              </ul>
-            </div>
-          </div>
-          <div className="dc-index-stack">
-            <div className="dc-index-col" data-cat={"Vision & Audio"}>
-              <h3>
-                {"Vision & Audio"}
-              </h3>
-              <ul>
-                <li data-name="computer vision">
-                  <a href="#">
-                    <span className="dc-nm">
-                      Computer vision
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      5.8k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name={"document ai & ocr"}>
-                  <a href="#">
-                    <span className="dc-nm">
-                      {"Document AI & OCR"}
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      2.5k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name="speech recognition">
-                  <a href="#">
-                    <span className="dc-nm">
-                      Speech recognition
+                      {"Public health & epidemiology"}
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -265,10 +97,10 @@ export default function IndexSection() {
                     </mark>
                   </span>
                 </li>
-                <li data-name="voice synthesis">
+                <li data-name="dentistry">
                   <a href="#">
                     <span className="dc-nm">
-                      Voice synthesis
+                      Dentistry
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -276,137 +108,14 @@ export default function IndexSection() {
                   </a>
                   <span className="dc-ct">
                     <mark className="ph">
-                      0.8k
+                      0.7k
                     </mark>
                   </span>
                 </li>
-                <li data-name="edge ai">
+                <li data-name={"physical therapy & fitness"}>
                   <a href="#">
                     <span className="dc-nm">
-                      Edge AI
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      1.8k
-                    </mark>
-                  </span>
-                </li>
-              </ul>
-            </div>
-          </div>
-          <div className="dc-index-stack">
-            <div className="dc-index-col" data-cat={"Data & MLOps"}>
-              <h3>
-                {"Data & MLOps"}
-              </h3>
-              <ul>
-                <li data-name="mlops">
-                  <a href="#">
-                    <span className="dc-nm">
-                      MLOps
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      6.3k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name="feature stores">
-                  <a href="#">
-                    <span className="dc-nm">
-                      Feature stores
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      1.2k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name="model serving">
-                  <a href="#">
-                    <span className="dc-nm">
-                      Model serving
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      2.4k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name="data pipelines for ml">
-                  <a href="#">
-                    <span className="dc-nm">
-                      Data pipelines for ML
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      4.7k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name={"gpu & inference optimisation"}>
-                  <a href="#">
-                    <span className="dc-nm">
-                      {"GPU & inference optimisation"}
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      1.1k
-                    </mark>
-                  </span>
-                </li>
-              </ul>
-            </div>
-          </div>
-          <div className="dc-index-stack">
-            <div className="dc-index-col" data-cat={"Governance & Evaluation"}>
-              <h3>
-                {"Governance & Evaluation"}
-              </h3>
-              <ul>
-                <li data-name={"ai safety & red-teaming"}>
-                  <a href="#">
-                    <span className="dc-nm">
-                      {"AI safety & red-teaming"}
-                    </span>
-                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
-                      {" experts"}
-                    </span>
-                  </a>
-                  <span className="dc-ct">
-                    <mark className="ph">
-                      1.6k
-                    </mark>
-                  </span>
-                </li>
-                <li data-name="eu ai act readiness">
-                  <a href="#">
-                    <span className="dc-nm">
-                      EU AI Act readiness
+                      {"Physical therapy & fitness"}
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -418,10 +127,19 @@ export default function IndexSection() {
                     </mark>
                   </span>
                 </li>
-                <li data-name="model evaluation">
+              </ul>
+            </div>
+          </div>
+          <div className="dc-index-stack">
+            <div className="dc-index-col" data-cat="Law">
+              <h3>
+                Law
+              </h3>
+              <ul>
+                <li data-name={"litigation & disputes"}>
                   <a href="#">
                     <span className="dc-nm">
-                      Model evaluation
+                      {"Litigation & disputes"}
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -429,14 +147,14 @@ export default function IndexSection() {
                   </a>
                   <span className="dc-ct">
                     <mark className="ph">
-                      3.1k
+                      2.4k
                     </mark>
                   </span>
                 </li>
-                <li data-name={"data labelling & rlhf"}>
+                <li data-name={"corporate & contract law"}>
                   <a href="#">
                     <span className="dc-nm">
-                      {"Data labelling & RLHF"}
+                      {"Corporate & contract law"}
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -444,14 +162,212 @@ export default function IndexSection() {
                   </a>
                   <span className="dc-ct">
                     <mark className="ph">
-                      9.8k
+                      2.1k
                     </mark>
                   </span>
                 </li>
-                <li data-name="medical domain evaluators">
+                <li data-name={"antitrust & competition"}>
                   <a href="#">
                     <span className="dc-nm">
-                      Medical domain evaluators
+                      {"Antitrust & competition"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      0.6k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"regulatory & compliance"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Regulatory & compliance"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      1.3k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name="tax law">
+                  <a href="#">
+                    <span className="dc-nm">
+                      Tax law
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      0.8k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"german & eu law"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"German & EU law"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      0.9k
+                    </mark>
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div className="dc-index-stack">
+            <div className="dc-index-col" data-cat={"Finance & Business"}>
+              <h3>
+                {"Finance & Business"}
+              </h3>
+              <ul>
+                <li data-name="investment banking">
+                  <a href="#">
+                    <span className="dc-nm">
+                      Investment banking
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      1.6k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"accounting & audit"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Accounting & audit"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      2.2k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name="insurance">
+                  <a href="#">
+                    <span className="dc-nm">
+                      Insurance
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      1.3k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"trading & markets"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Trading & markets"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      1.1k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"hr & staffing"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"HR & staffing"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      1.8k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"business operations & strategy"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Business operations & strategy"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      2.0k
+                    </mark>
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div className="dc-index-stack">
+            <div className="dc-index-col" data-cat={"Engineering & Code"}>
+              <h3>
+                {"Engineering & Code"}
+              </h3>
+              <ul>
+                <li data-name="software engineering">
+                  <a href="#">
+                    <span className="dc-nm">
+                      Software engineering
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      9.6k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"data science & analytics"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Data science & analytics"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      5.4k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name="cybersecurity">
+                  <a href="#">
+                    <span className="dc-nm">
+                      Cybersecurity
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -463,10 +379,25 @@ export default function IndexSection() {
                     </mark>
                   </span>
                 </li>
-                <li data-name="legal domain evaluators">
+                <li data-name="chemical engineering">
                   <a href="#">
                     <span className="dc-nm">
-                      Legal domain evaluators
+                      Chemical engineering
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      0.8k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"mechanical & electrical engineering"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Mechanical & electrical engineering"}
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -478,10 +409,64 @@ export default function IndexSection() {
                     </mark>
                   </span>
                 </li>
-                <li data-name="finance domain evaluators">
+                <li data-name="civil engineering">
                   <a href="#">
                     <span className="dc-nm">
-                      Finance domain evaluators
+                      Civil engineering
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      0.7k
+                    </mark>
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div className="dc-index-stack">
+            <div className="dc-index-col" data-cat={"Science & Education"}>
+              <h3>
+                {"Science & Education"}
+              </h3>
+              <ul>
+                <li data-name="physics">
+                  <a href="#">
+                    <span className="dc-nm">
+                      Physics
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      1.1k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name="chemistry">
+                  <a href="#">
+                    <span className="dc-nm">
+                      Chemistry
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      1.3k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"biology & life sciences"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Biology & life sciences"}
                     </span>
                     <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
                       {" experts"}
@@ -490,6 +475,150 @@ export default function IndexSection() {
                   <span className="dc-ct">
                     <mark className="ph">
                       1.5k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name="mathematics">
+                  <a href="#">
+                    <span className="dc-nm">
+                      Mathematics
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      1.9k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"higher education & teaching"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Higher education & teaching"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      2.6k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"history & philosophy"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"History & philosophy"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      0.6k
+                    </mark>
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div className="dc-index-stack">
+            <div className="dc-index-col" data-cat={"Language & Creative"}>
+              <h3>
+                {"Language & Creative"}
+              </h3>
+              <ul>
+                <li data-name={"translation & localisation"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Translation & localisation"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      3.1k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name="native-language writers">
+                  <a href="#">
+                    <span className="dc-nm">
+                      Native-language writers
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      2.6k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"journalism & editing"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Journalism & editing"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      1.2k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"audio & voice"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Audio & voice"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      0.8k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name="music production">
+                  <a href="#">
+                    <span className="dc-nm">
+                      Music production
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      0.4k
+                    </mark>
+                  </span>
+                </li>
+                <li data-name={"arts & design"}>
+                  <a href="#">
+                    <span className="dc-nm">
+                      {"Arts & design"}
+                    </span>
+                    <span style={{ position: "absolute", width: "1px", height: "1px", padding: "0", margin: "-1px", overflow: "hidden", clip: "rect(0,0,0,0)", whiteSpace: "nowrap", border: "0" }}>
+                      {" experts"}
+                    </span>
+                  </a>
+                  <span className="dc-ct">
+                    <mark className="ph">
+                      1.0k
                     </mark>
                   </span>
                 </li>

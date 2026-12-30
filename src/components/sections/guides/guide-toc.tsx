@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 
 type Entry = { id: string; title: string };
 
-/** The chapters next to a guide, with the one being read marked. */
-export default function GuideToc({ entries }: { entries: Entry[] }) {
+/** The chapters next to a guide or a help article, with the one being read marked. */
+export default function GuideToc({ entries, title = "In this guide" }: { entries: Entry[]; title?: string }) {
   const [current, setCurrent] = useState("");
 
   useEffect(() => {
@@ -39,10 +39,10 @@ export default function GuideToc({ entries }: { entries: Entry[] }) {
 
   return (
     <aside className="gd-side">
-      <h4>In this guide</h4>
-      {entries.map(({ id, title }) => (
+      <h4>{title}</h4>
+      {entries.map(({ id, title: chapter }) => (
         <a key={id} href={`#${id}`} className={id === current ? "on" : undefined}>
-          {title}
+          {chapter}
         </a>
       ))}
     </aside>

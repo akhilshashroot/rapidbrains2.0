@@ -77,7 +77,7 @@ export default function GrowWithonePartnerSection() {
               {"Permanent & global"}
             </b>
             <p>
-              Permanent leaders and employees in 85+ countries, no entities needed.
+              Permanent leaders and employees abroad, no entities needed.
             </p>
             <a href={href("/employ-globally/")}>
               Hire Permanently · Employ Globally

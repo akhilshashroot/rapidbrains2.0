@@ -75,7 +75,7 @@ export default function FourWaysToaddCapacitySection() {
               Employ Globally
             </b>
             <p>
-              Employ talent in 85+ countries through our EOR, no entity needed.
+              Employ talent abroad through our EOR, no entity needed.
             </p>
             <span>
               Employ Globally

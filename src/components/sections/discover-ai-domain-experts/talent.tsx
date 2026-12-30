@@ -15,7 +15,7 @@ export default function TalentSection() {
               </span>
             </h2>
             <p>
-              AI specialists with production work behind them, open to new engagements this week. Filter by availability, seniority, region and engagement type.
+              Domain experts with verified credentials, open to new AI projects this week. Filter by availability, seniority, region and engagement type.
             </p>
           </div>
           {" "}
@@ -59,10 +59,10 @@ export default function TalentSection() {
             {" "}
             <select data-k="eng" aria-label="Engagement type">
               <option value="">{"Engagement type"}</option>
-              <option value="contract">{"Contract (hourly)"}</option>
-              <option value="team">{"Dedicated team"}</option>
-              <option value="perm">{"Permanent hire"}</option>
+              <option value="project">{"Project-based (ongoing)"}</option>
+              <option value="task">{"One-time tasks"}</option>
               <option value="pt">{"Part-time"}</option>
+              <option value="ft">{"Full-time"}</option>
             </select>
             {" "}
           </div>
@@ -91,289 +91,241 @@ export default function TalentSection() {
         </div>
         {" "}
         <div className="talent-grid hod-slider" id="talentGrid">
-          <article className="talent-card dc-bcard" data-search="senior senior llm engineer gpt-4o rag langgraph fintech" data-level="Senior">
+          <article className="talent-card dc-bcard" data-search="senior physician, internal medicine clinical qa rlhf rubrics english" data-level="Senior">
             <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1737574994780-e31827afaed7?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
+              <img src={"https://images.unsplash.com/photo-1749700332031-cf99864959ea?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample expert photo" loading="lazy" decoding="async" />
             </div>
             <div className="dc-b-bd">
               <div className="dc-b-top">
                 <b>
-                  Siddharth A.
+                  Dr. Ananya R.
                 </b>
                 <span className="dc-b-dot">
                   Available
                 </span>
               </div>
               <h3>
-                Senior LLM Engineer
+                Physician, Internal Medicine
               </h3>
               <small>
-                Bengaluru, India · 7 years · 5 LLM apps shipped
+                Chennai, India · 9 years clinical · 1,200+ AI tasks reviewed
               </small>
               <div className="skill-tags">
                 <span>
-                  GPT-4o
-                </span>
-                <span>
-                  RAG
-                </span>
-                <span>
-                  LangGraph
-                </span>
-                <span>
-                  Fintech
-                </span>
-              </div>
-              <div className="dc-b-ft">
-                <div>
-                  <strong>
-                    <mark className="ph">
-                      $32–40
-                    </mark>
-                  </strong>
-                  <small>
-                    /hr
-                  </small>
-                </div>
-                <a href="#callback">
-                  View profile
-                </a>
-              </div>
-            </div>
-          </article>
-          {" "}
-          <article className="talent-card dc-bcard" data-search="lead lead computer vision engineer pytorch yolo edge tpu manufacturing" data-level="Lead">
-            <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1749700332031-cf99864959ea?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
-            </div>
-            <div className="dc-b-bd">
-              <div className="dc-b-top">
-                <b>
-                  Divya P.
-                </b>
-                <span className="dc-b-dot">
-                  Available
-                </span>
-              </div>
-              <h3>
-                Lead Computer Vision Engineer
-              </h3>
-              <small>
-                Hyderabad, India · 10 years · 9 models in production
-              </small>
-              <div className="skill-tags">
-                <span>
-                  PyTorch
-                </span>
-                <span>
-                  YOLO
-                </span>
-                <span>
-                  Edge TPU
-                </span>
-                <span>
-                  Manufacturing
-                </span>
-              </div>
-              <div className="dc-b-ft">
-                <div>
-                  <strong>
-                    <mark className="ph">
-                      $36–45
-                    </mark>
-                  </strong>
-                  <small>
-                    /hr
-                  </small>
-                </div>
-                <a href="#callback">
-                  View profile
-                </a>
-              </div>
-            </div>
-          </article>
-          {" "}
-          <article className="talent-card dc-bcard" data-search="mid-level ml engineer xgboost forecasting scikit-learn retail" data-level="Mid-level">
-            <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1730458001174-37727302f4a1?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
-            </div>
-            <div className="dc-b-bd">
-              <div className="dc-b-top">
-                <b>
-                  Arun S.
-                </b>
-                <span className="dc-b-dot">
-                  Available
-                </span>
-              </div>
-              <h3>
-                ML Engineer
-              </h3>
-              <small>
-                Kochi, India · 4 years · 3 models shipped
-              </small>
-              <div className="skill-tags">
-                <span>
-                  XGBoost
-                </span>
-                <span>
-                  Forecasting
-                </span>
-                <span>
-                  scikit-learn
-                </span>
-                <span>
-                  Retail
-                </span>
-              </div>
-              <div className="dc-b-ft">
-                <div>
-                  <strong>
-                    <mark className="ph">
-                      $20–26
-                    </mark>
-                  </strong>
-                  <small>
-                    /hr
-                  </small>
-                </div>
-                <a href="#callback">
-                  View profile
-                </a>
-              </div>
-            </div>
-          </article>
-          {" "}
-          <article className="talent-card dc-bcard" data-search="senior senior nlp engineer transformers german nlp spacy insurance" data-level="Senior">
-            <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1573497019707-1c04de26e58c?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
-            </div>
-            <div className="dc-b-bd">
-              <div className="dc-b-top">
-                <b>
-                  Shreya L.
-                </b>
-                <span className="dc-b-dot">
-                  Available
-                </span>
-              </div>
-              <h3>
-                Senior NLP Engineer
-              </h3>
-              <small>
-                Pune, India · 8 years · 6 models shipped
-              </small>
-              <div className="skill-tags">
-                <span>
-                  Transformers
-                </span>
-                <span>
-                  German NLP
-                </span>
-                <span>
-                  spaCy
-                </span>
-                <span>
-                  Insurance
-                </span>
-              </div>
-              <div className="dc-b-ft">
-                <div>
-                  <strong>
-                    <mark className="ph">
-                      $30–38
-                    </mark>
-                  </strong>
-                  <small>
-                    /hr
-                  </small>
-                </div>
-                <a href="#callback">
-                  View profile
-                </a>
-              </div>
-            </div>
-          </article>
-          {" "}
-          <article className="talent-card dc-bcard" data-search="mid-level mlops engineer mlflow kubeflow sagemaker" data-level="Mid-level">
-            <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1770058428099-f2d64ab34006?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
-            </div>
-            <div className="dc-b-bd">
-              <div className="dc-b-top">
-                <b>
-                  Krzysztof B.
-                </b>
-                <span className="dc-b-dot">
-                  Available
-                </span>
-              </div>
-              <h3>
-                MLOps Engineer
-              </h3>
-              <small>
-                Warsaw, Poland · 5 years · 12 pipelines live
-              </small>
-              <div className="skill-tags">
-                <span>
-                  MLflow
-                </span>
-                <span>
-                  Kubeflow
-                </span>
-                <span>
-                  SageMaker
-                </span>
-              </div>
-              <div className="dc-b-ft">
-                <div>
-                  <strong>
-                    <mark className="ph">
-                      $24–30
-                    </mark>
-                  </strong>
-                  <small>
-                    /hr
-                  </small>
-                </div>
-                <a href="#callback">
-                  View profile
-                </a>
-              </div>
-            </div>
-          </article>
-          {" "}
-          <article className="talent-card dc-bcard" data-search="lead lead ai safety engineer evals rlhf eu ai act healthcare" data-level="Lead">
-            <div className="dc-b-ph">
-              <img src={"https://images.unsplash.com/photo-1756699269843-eb2ea51f1adf?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample candidate photo" loading="lazy" decoding="async" />
-            </div>
-            <div className="dc-b-bd">
-              <div className="dc-b-top">
-                <b>
-                  Felipe R.
-                </b>
-                <span className="dc-b-dot">
-                  Available
-                </span>
-              </div>
-              <h3>
-                Lead AI Safety Engineer
-              </h3>
-              <small>
-                São Paulo, Brazil · 11 years · 4 red-team programmes
-              </small>
-              <div className="skill-tags">
-                <span>
-                  Evals
+                  Clinical QA
                 </span>
                 <span>
                   RLHF
                 </span>
                 <span>
-                  EU AI Act
+                  Rubrics
                 </span>
                 <span>
-                  Healthcare
+                  English
+                </span>
+              </div>
+              <div className="dc-b-ft">
+                <div>
+                  <strong>
+                    <mark className="ph">
+                      $40–55
+                    </mark>
+                  </strong>
+                  <small>
+                    /hr
+                  </small>
+                </div>
+                <a href="#callback">
+                  View profile
+                </a>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className="talent-card dc-bcard" data-search={"lead corporate & contract lawyer contract review legal reasoning german model grading"} data-level="Lead">
+            <div className="dc-b-ph">
+              <img src={"https://images.unsplash.com/photo-1770058428099-f2d64ab34006?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample expert photo" loading="lazy" decoding="async" />
+            </div>
+            <div className="dc-b-bd">
+              <div className="dc-b-top">
+                <b>
+                  Markus W.
+                </b>
+                <span className="dc-b-dot">
+                  Available
+                </span>
+              </div>
+              <h3>
+                {"Corporate & Contract Lawyer"}
+              </h3>
+              <small>
+                Munich, Germany · 11 years · German and EU law
+              </small>
+              <div className="skill-tags">
+                <span>
+                  Contract review
+                </span>
+                <span>
+                  Legal reasoning
+                </span>
+                <span>
+                  German
+                </span>
+                <span>
+                  Model grading
+                </span>
+              </div>
+              <div className="dc-b-ft">
+                <div>
+                  <strong>
+                    <mark className="ph">
+                      $60–80
+                    </mark>
+                  </strong>
+                  <small>
+                    /hr
+                  </small>
+                </div>
+                <a href="#callback">
+                  View profile
+                </a>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className="talent-card dc-bcard" data-search="senior investment banking analyst, cfa dcf models excel prompt writing evaluation" data-level="Senior">
+            <div className="dc-b-ph">
+              <img src={"https://images.unsplash.com/photo-1573497019707-1c04de26e58c?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample expert photo" loading="lazy" decoding="async" />
+            </div>
+            <div className="dc-b-bd">
+              <div className="dc-b-top">
+                <b>
+                  Priya N.
+                </b>
+                <span className="dc-b-dot">
+                  Available
+                </span>
+              </div>
+              <h3>
+                Investment Banking Analyst, CFA
+              </h3>
+              <small>
+                {"Mumbai, India · 7 years · M&A and valuation"}
+              </small>
+              <div className="skill-tags">
+                <span>
+                  DCF models
+                </span>
+                <span>
+                  Excel
+                </span>
+                <span>
+                  Prompt writing
+                </span>
+                <span>
+                  Evaluation
+                </span>
+              </div>
+              <div className="dc-b-ft">
+                <div>
+                  <strong>
+                    <mark className="ph">
+                      $45–60
+                    </mark>
+                  </strong>
+                  <small>
+                    /hr
+                  </small>
+                </div>
+                <a href="#callback">
+                  View profile
+                </a>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className="talent-card dc-bcard" data-search="senior senior software engineer python typescript code review swe tasks" data-level="Senior">
+            <div className="dc-b-ph">
+              <img src={"https://images.unsplash.com/photo-1730458001174-37727302f4a1?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample expert photo" loading="lazy" decoding="async" />
+            </div>
+            <div className="dc-b-bd">
+              <div className="dc-b-top">
+                <b>
+                  Arjun S.
+                </b>
+                <span className="dc-b-dot">
+                  Available
+                </span>
+              </div>
+              <h3>
+                Senior Software Engineer
+              </h3>
+              <small>
+                Kochi, India · 10 years · 3,000+ code tasks graded
+              </small>
+              <div className="skill-tags">
+                <span>
+                  Python
+                </span>
+                <span>
+                  TypeScript
+                </span>
+                <span>
+                  Code review
+                </span>
+                <span>
+                  SWE tasks
+                </span>
+              </div>
+              <div className="dc-b-ft">
+                <div>
+                  <strong>
+                    <mark className="ph">
+                      $35–45
+                    </mark>
+                  </strong>
+                  <small>
+                    /hr
+                  </small>
+                </div>
+                <a href="#callback">
+                  View profile
+                </a>
+              </div>
+            </div>
+          </article>
+          {" "}
+          <article className="talent-card dc-bcard" data-search="lead chemist, phd organic chemistry lab methods fact-checking spanish" data-level="Lead">
+            <div className="dc-b-ph">
+              <img src={"https://images.unsplash.com/photo-1756699269843-eb2ea51f1adf?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample expert photo" loading="lazy" decoding="async" />
+            </div>
+            <div className="dc-b-bd">
+              <div className="dc-b-top">
+                <b>
+                  Dr. Felipe R.
+                </b>
+                <span className="dc-b-dot">
+                  Available
+                </span>
+              </div>
+              <h3>
+                Chemist, PhD
+              </h3>
+              <small>
+                São Paulo, Brazil · 8 years research · STEM reasoning
+              </small>
+              <div className="skill-tags">
+                <span>
+                  Organic chemistry
+                </span>
+                <span>
+                  Lab methods
+                </span>
+                <span>
+                  Fact-checking
+                </span>
+                <span>
+                  Spanish
                 </span>
               </div>
               <div className="dc-b-ft">
@@ -393,18 +345,69 @@ export default function TalentSection() {
               </div>
             </div>
           </article>
+          {" "}
+          <article className="talent-card dc-bcard" data-search="mid-level public health specialist, mph epidemiology statistics fact-checking hindi" data-level="Mid-level">
+            <div className="dc-b-ph">
+              <img src={"https://images.unsplash.com/photo-1737574994780-e31827afaed7?auto=format&fit=crop&crop=faces&w=600&h=800&q=80"} alt="Sample expert photo" loading="lazy" decoding="async" />
+            </div>
+            <div className="dc-b-bd">
+              <div className="dc-b-top">
+                <b>
+                  Rahul V.
+                </b>
+                <span className="dc-b-dot">
+                  Available
+                </span>
+              </div>
+              <h3>
+                Public Health Specialist, MPH
+              </h3>
+              <small>
+                Delhi, India · 5 years · epidemiology and data
+              </small>
+              <div className="skill-tags">
+                <span>
+                  Epidemiology
+                </span>
+                <span>
+                  Statistics
+                </span>
+                <span>
+                  Fact-checking
+                </span>
+                <span>
+                  Hindi
+                </span>
+              </div>
+              <div className="dc-b-ft">
+                <div>
+                  <strong>
+                    <mark className="ph">
+                      $30–40
+                    </mark>
+                  </strong>
+                  <small>
+                    /hr
+                  </small>
+                </div>
+                <a href="#callback">
+                  View profile
+                </a>
+              </div>
+            </div>
+          </article>
           <div className="hod-slide-end">
             <span>
               500k+ profiles
             </span>
             <h3>
-              Staff your AI roadmap.
+              Staff your AI training project.
             </h3>
             <p>
-              Filter by use case, model type, domain and rate.
+              Match on domain, language, credentials and rate.
             </p>
             <a className="btn" href="#callback">
-              Book a Call
+              Book a Meeting
             </a>
           </div>
         </div>

@@ -97,7 +97,7 @@ export default function BuiltForTeamsThatScaleFastSection() {
                 Global hiring, compliant
               </b>
               <p>
-                Hire in 85+ countries without entities.
+                Hire abroad without entities.
               </p>
               <small>
                 EOR · payroll · compliance
