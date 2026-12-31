@@ -5,7 +5,7 @@ if(window.__rbForms)return;window.__rbForms=1;
 var loc='en-GB';
 var T={
 close:'Close',privacy:window.rbUrl('By submitting this form, you agree to our <a href="RapidBrains Privacy Policy.html">Privacy Policy</a>.'),email:'Work email',name:'Name',first:'First name',last:'Last name',company:'Company',optional:'(optional)',done:'Done',back:'Back',cont:'Continue',skip:'Skip',book:'Book a Meeting',
-m_load:'Loading free times…',m_fail:'We couldn’t load the free times. Please close this and try again.',m_s1:'Choose time',m_vid:'Video call',m_team:'With our hiring team',m_tzl:'Time zone',m_auto:'Auto',m_chg:'Change',m_tzs:'Search city or time zone',m_tzc:'Common',m_tzr:'All time zones',m_sumk:'Your meeting',m_sump:'We’ll talk through your roles, timeline and the right hiring model. The invite includes the video link.',m_pick:'Pick a day',m_s2:'Your info',m_h:'Book a meeting with RapidBrains',m_dur:'Meeting duration',m_30:'30 mins',m_best:'What time works best?',m_for:'Showing times for ',m_none:'No free times on this day. Please pick another day.',m_info:'Your information',m_edit:'Edit',m_conf:'Confirm',m_done_h:'You’re booked.',m_done:function(w,e){return w+'. A calendar invite with the video link is on its way to '+e+'.'},m_cb:'None of these work? <button type="button" class="rbf-link" data-go="callback">Request a call back</button>',
+m_s1:'Choose time',m_vid:'Video call',m_team:'With our hiring team',m_tzl:'Time zone',m_auto:'Auto',m_chg:'Change',m_tzs:'Search city or time zone',m_tzc:'Common',m_tzr:'All time zones',m_sumk:'Your meeting',m_sump:'We’ll talk through your roles, timeline and the right hiring model. The invite includes the video link.',m_pick:'Pick a day',m_s2:'Your info',m_h:'Book a meeting with RapidBrains',m_dur:'Meeting duration',m_30:'30 mins',m_best:'What time works best?',m_for:'Showing times for ',m_none:'No times on this day. Please pick another day.',m_info:'Your information',m_edit:'Edit',m_conf:'Confirm',m_done_h:'You’re booked.',m_done:function(w,e){return w+'. A calendar invite with the video link is on its way to '+e+'.'},m_cb:'None of these work? <button type="button" class="rbf-link" data-go="callback">Request a call back</button>',
 c_lh:'Build your team with talent you can trust.',c_lp:'From one contract developer to a full dedicated team, we source, vet and onboard in 24 hours, with EOR built in.',c_pill:'Trusted by 1.5K+ clients in 85+ countries',c_h:'Connect with us',phone:'Phone number',country:'Country',msg:'Message',msg_ph:'Tell us briefly what you’re looking for…',scope:'Scope of tasks / Job roles',scope_ph:'Describe the type of work or responsibilities you need help with.',c_btn:'Let’s Connect',c_send:'Sending…',c_done_h:function(n){return 'Thanks, '+n+'.'},c_done:'We’ll get back to you within one business day.',
 f_kick:'Find talent',f_left:function(n){return n===1?'1 step left to find your initial matches':n+' steps left to find your initial matches'},f_h1:'What expertise do you need?',f_p1:'An area of expertise is enough to start. Add technologies if you know them.',f_ph1:'Search expertise or technology',f_area:'Not sure what to search for? Pick an area:',f_h2:'How long do you need help for?',f_p2:'We will match your needs with the availability of our network.',f_o2:['More than 6 months','3 to 6 months','1 to 3 months','Permanent hire'],f_h3:'When do you need them to start?',f_p3:'This helps us prioritise the right profiles.',f_o3:['As soon as possible','Within 2 weeks','Within a month','Just exploring'],f_h4:'Where can we send you matches?',f_p4:'Add your contact details and we’ll send you matching talent.',f_mailnote:'We only use your email to contact you about this request. No spam.',f_btn:'Find my matches',f_done_h:'Your matches are on the way.',f_done:function(e){return 'We’ll email your first matched profiles to '+e+' within 24 hours.'},phone_o:'Phone number (optional)',
 need_opts:['Contract developers','Dedicated team','Permanent hire','Employer of Record (EOR)','AI domain experts'],
@@ -49,17 +49,19 @@ var IC={clk:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 function mtHead(n){return '<div class="rbm-hd"><div class="rbm-id"><h3 id="rbfH">'+T.m_h+'</h3><p><span>'+IC.clk+T.m_30+'</span><span>'+IC.vid+T.m_vid+'</span><span>'+T.m_team+'</span></p></div><ol class="rbm-st"><li class="'+(n>1?'done':'on')+'"><i>'+(n>1?'✓':'1')+'</i>'+T.m_s1+'</li><li class="'+(n>1?'on':'')+'"><i>2</i>'+T.m_s2+'</li></ol></div>'}
 function steps(n){return mtHead(n)}
 function ymd(d,tz){return new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'}).format(d)}
-/* Free times come from the CRM (window.rbMeetingOptions), with the time zone of the visitor's IP address. Only those from 8:00 to 19:00 for the visitor are shown. */
-var SL=[],SX={},AUTO='Asia/Kolkata';
-function setTimes(o){SL=o.slots.map(function(m){return new Date(m*6e4)});SX={};AUTO=o.timezone;if(TZS.indexOf(AUTO)<0)TZS.unshift(AUTO)}
+/* The times offered, the same as in the CRM backend (meetings.py): Monday to Friday, every 30 minutes from 5:00 to 20:30 UTC, from 4 hours to 42 days ahead. Only those from 8:00 to 19:00 for the visitor are shown. A time that is taken is refused by the CRM when the form is sent. */
+var SL=[],SX={},AUTO='';
+function setTimes(){var now=Date.now(),day=now-now%864e5;SL=[];SX={};for(var i=0;i<43;i++){var w=new Date(day+i*864e5).getUTCDay();if(w===0||w===6)continue;for(var m=300;m<=1230;m+=30){var t=day+i*864e5+m*6e4;if(t>=now+144e5)SL.push(new Date(t))}}}
+function setZone(z){AUTO=z;if(TZS.indexOf(z)<0)TZS.unshift(z)}
 function slotsFor(key,tz){if(!SX[tz]){var x=SX[tz]={},h=new Intl.DateTimeFormat('en-GB',{timeZone:tz,hour:'2-digit',hourCycle:'h23'}),d=new Intl.DateTimeFormat('en-CA',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit'});
  SL.forEach(function(t){var lh=+h.format(t);if(lh<8||lh>=19)return;var k=d.format(t);(x[k]=x[k]||[]).push(t)})}
  return SX[tz][key]||[]}
-function meeting(ctx){ctx=ctx||{};open();window.rbPrepareRecaptcha().catch(function(){});
- show('<div class="rbm">'+mtHead(1)+'<div class="rbm-bd"><p class="rbf-none" role="status" style="padding:28px">'+T.m_load+'</p></div></div>','mtw flush');
- var wait=inn.firstChild;
- window.rbMeetingOptions().then(function(o){if(!wait.isConnected||!box.classList.contains('on'))return;setTimes(o);firstDay(ctx)})
- .catch(function(e){console.error(e);if(wait.isConnected)wait.querySelector('[role=status]').textContent=T.m_fail})}
+/* Opens at once with the browser's time zone; that of the IP address (Kolkata if unknown) replaces it unless the visitor has already gone on or is changing it. */
+function meeting(ctx){ctx=ctx||{};open();window.rbPrepareRecaptcha().catch(function(){});var known=AUTO;if(!known)setZone(TZ0==='Asia/Calcutta'?'Asia/Kolkata':TZ0);setTimes();firstDay(ctx);if(known)return;
+ var mine=M,z=M.tz;
+ window.rbVisitorTimezone().catch(function(e){console.error(e);return 'Asia/Kolkata'}).then(function(n){setZone(n);if(n===z||M!==mine||M.tz!==z)return;
+  var b=box.classList.contains('on')&&inn.querySelector('.rbm-tzb');if(!b){if(!M.t)M.tz='';return}if(b.getAttribute('aria-expanded')==='true')return;
+  M.tz=n;if(M.key&&!slotsFor(M.key,n).length)M.key=null;chooseTime()})}
 function firstDay(ctx){M={email:ctx.email||'',tz:M.tz||AUTO,need:guessNeed()};var t=new Date();M.view=[+ymd(t,M.tz).slice(0,4),+ymd(t,M.tz).slice(5,7)-1];M.key=null;
  for(var i=1;i<43&&!M.key;i++){var k=ymd(new Date(Date.now()+i*864e5),M.tz);if(slotsFor(k,M.tz).length)M.key=k}
  if(M.key){M.view=[+M.key.slice(0,4),+M.key.slice(5,7)-1]}chooseTime()}
@@ -100,7 +102,7 @@ function yourInfo(){var dl=M.t.toLocaleDateString(loc,{weekday:'long',day:'numer
   window.rbSendEnquiry('meeting',{name:d.first,surname:d.last,email:d.email,company:d.company,slot:String(M.t.getTime()/6e4),timezone:M.tz},function(){b.disabled=true;b.textContent=T.c_send})
   .then(function(){if(!f.isConnected||!box.classList.contains('on'))return;/* closed meanwhile */
    show(OK+'<h3 id="rbfH">'+T.m_done_h+'</h3><p class="rbf-sub">'+esc(T.m_done(when()+' ('+tzLabel(M.tz)+')',d.email))+'</p><div class="rbf-acts"><button type="button" class="rbf-btn" data-x>'+T.done+'</button></div>');wireDone()})
-  .catch(function(e){err.textContent=e.message;err.hidden=false;b.disabled=false;b.textContent=T.m_conf;/* the time may be gone: show the current ones on Back */window.rbMeetingOptions().then(setTimes,function(){})})})}
+  .catch(function(e){err.textContent=e.message;err.hidden=false;b.disabled=false;b.textContent=T.m_conf})})}
 /* ---------- Let's Connect ---------- */
 var TMS=[['RapidBrains has been transformational for our business.','Tyler Plack','President & CTO, South River Mortgage'],['We consistently get exceptional hiring quality and people who are genuinely invested in our vision.','Pramod Muralidharan','Managing Director, adesso SE']];
 function connect(ctx){ctx=ctx||{};open();window.rbPrepareRecaptcha().catch(function(){});

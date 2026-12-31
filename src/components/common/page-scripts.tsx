@@ -9,7 +9,7 @@ import {
   showImageCopy,
   type CaseStudyCard,
 } from "@/lib/case-studies";
-import { fetchMeetingOptions, sendEnquiry } from "@/lib/enquiries";
+import { fetchVisitorTimezone, sendEnquiry } from "@/lib/enquiries";
 import { fetchFaqs, type FaqCategory } from "@/lib/faqs";
 import { fetchGuides } from "@/lib/guides";
 import { fetchKnowledgeBase } from "@/lib/knowledge-base";
@@ -29,7 +29,7 @@ declare global {
     rbRequestWhitepaper: typeof requestWhitepaper;
     rbSendEnquiry: typeof sendEnquiry;
     rbPrepareRecaptcha: typeof prepareRecaptcha;
-    rbMeetingOptions: typeof fetchMeetingOptions;
+    rbVisitorTimezone: typeof fetchVisitorTimezone;
     rbGuides: typeof fetchGuides;
     rbKnowledgeBase: typeof fetchKnowledgeBase;
     rbMedia: (kind: MediaKind) => Promise<Media[]>;
@@ -110,7 +110,7 @@ export default function PageScripts({ scripts }: { scripts: string[] }) {
     window.rbRequestWhitepaper = requestWhitepaper;
     window.rbSendEnquiry = sendEnquiry;
     window.rbPrepareRecaptcha = prepareRecaptcha;
-    window.rbMeetingOptions = fetchMeetingOptions;
+    window.rbVisitorTimezone = fetchVisitorTimezone;
     window.rbCoverCopy = showCoverCopy;
     window.rbCaseStudyImage = caseStudyImage;
     window.rbImageCopy = showImageCopy;

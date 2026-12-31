@@ -32,9 +32,9 @@ export async function sendEnquiry(
   );
 }
 
-/** The visitor's time zone, from the IP address, and the free times in minutes since 1970 (UTC). */
-export async function fetchMeetingOptions(): Promise<{ timezone: string; slots: number[] }> {
+/** The visitor's time zone, from the IP address. */
+export async function fetchVisitorTimezone(): Promise<string> {
   const response = await fetch(`${ENQUIRIES_URL}/meeting`);
-  if (!response.ok) throw new Error(`Meeting times: HTTP ${response.status}`);
-  return response.json();
+  if (!response.ok) throw new Error(`Time zone: HTTP ${response.status}`);
+  return (await response.json()).timezone;
 }
