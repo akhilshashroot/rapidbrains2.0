@@ -58,6 +58,11 @@ export type HireContent = {
     bigstat_value: string;
     bigstat_label: string;
     types: { key: string; label: string; note: string }[]; // note: inline
+    // The vetting results on every card: "5-stage vetted", "Tech score 94/100", "English C1", "Top 3%".
+    vetted_label: string;
+    score_label: string;
+    english_label: string;
+    view_label: string;
     candidates: {
       name: string;
       available_label: string;
@@ -71,6 +76,9 @@ export type HireContent = {
       time_zones: string[];
       engagements: string[];
       skills: string[];
+      tech_score: string; // "94/100"
+      english: string; // "C1"
+      top: string; // "Top 3%"
       rate: string;
       photo: HireImage;
     }[];
@@ -81,9 +89,6 @@ export type HireContent = {
     empty_before: string;
     empty_link_label: string;
     empty_after: string;
-    note_text: string;
-    note_link_label: string;
-    note_link_url: string;
   };
   how: HireHeading & {
     cta_label: string;
@@ -98,9 +103,10 @@ export type HireContent = {
     card_kicker: string;
     card_title: string;
     card_title_line2: string;
-    card_text: string;
   };
   rates: HireHeading & {
+    // Junior, mid-level, senior. public/js/hire-react-rates.js replaces the rates with those of the
+    // talent location picked in the currency bar.
     tiers: { label: string; rate: string; monthly: string; text: string; bullets: string[]; flag: string }[];
     calc_title: string;
     calc_text: string;

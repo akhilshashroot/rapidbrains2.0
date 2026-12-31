@@ -1,8 +1,11 @@
 /* eslint-disable @next/next/no-img-element -- static export serves images unoptimized */
 import { asset } from "@/lib/paths";
 
-/** Client stories: the same on every page that shows them. The slides are in public/js/f2edea09.js. */
-export default function ClientStoriesSection() {
+/**
+ * Client stories: the same on every page that shows them. The slides are in public/js/f2edea09.js.
+ * The hire pages introduce them in one sentence of their own ("hire").
+ */
+export default function ClientStoriesSection({ variant = "default" }: { variant?: "default" | "hire" }) {
   return (
     <section className="tm-section" id="testimonials" aria-label="Client testimonials">
       {" "}
@@ -24,11 +27,17 @@ export default function ClientStoriesSection() {
               </span>
             </h2>
             {" "}
-            <p>
-              RapidBrains is a trusted tech talent partner for more than 1.5K customers across 85+ countries, giving them access to global tech talent.
-              <br className="tm-br" />
-              Take a look at what Founders, CTOs, and talent leaders have to say about working with RapidBrains.
-            </p>
+            {variant === "hire" ? (
+              <p>
+                RapidBrains is a trusted talent sourcing partner for more than 1.5K customers across 85+ countries. Take a look at what Founders, CTOs, and talent leaders have to say about working with RapidBrains.
+              </p>
+            ) : (
+              <p>
+                RapidBrains is a trusted tech talent partner for more than 1.5K customers across 85+ countries, giving them access to global tech talent.
+                <br className="tm-br" />
+                Take a look at what Founders, CTOs, and talent leaders have to say about working with RapidBrains.
+              </p>
+            )}
             {" "}
           </div>
           {" "}

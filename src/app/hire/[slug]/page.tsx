@@ -15,6 +15,8 @@ import "@/styles/site/shared-1c87a20c.css";
 import "@/styles/site/global-ded8831b.css";
 import "@/styles/site/hire-react-developers-363f7f17.css";
 import "@/styles/site/global-c595f5c0.css";
+import "@/styles/site/testimonials-more.css";
+import "@/styles/site/hire-react-rates.css";
 import "@/styles/hire-guide.css";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -209,7 +211,7 @@ export default async function HirePageRoute({ params }: Props) {
         {shown.germany ? <GermanySection germany={c.germany} /> : null}
         {shown.skills ? <SkillsSection skills={c.skills} /> : null}
         <template />
-        <ClientStoriesSection />
+        <ClientStoriesSection variant="hire" />
         <GuideSection guide={c.guide} />
         {shown.faq ? <FaqSection faq={c.faq} /> : null}
         <RelatedHiringPagesSection related={c.related} />
@@ -220,7 +222,7 @@ export default async function HirePageRoute({ params }: Props) {
       <div className="toast" id="toast">
         Thanks — your request has been noted in this demo.
       </div>
-      <PageScripts scripts={["/js/109bcd0f.js", "/js/9ae0504a.js", "/js/0f0050b4.js", "/js/hire-page.js", "/js/f2edea09.js", "/js/c9271cb2.js"]} />
+      <PageScripts scripts={["/js/109bcd0f.js", "/js/9ae0504a.js", "/js/0f0050b4.js", "/js/hire-page.js", "/js/hire-react-rates.js", "/js/f2edea09.js", "/js/c9271cb2.js"]} />
     </>
   );
 }

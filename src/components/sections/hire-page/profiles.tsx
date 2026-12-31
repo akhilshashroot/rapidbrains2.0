@@ -1,7 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- static export serves images unoptimized */
 import { Fragment } from "react";
 import { imageSrc } from "@/lib/paths";
-import { external, pageLink } from "@/lib/hire/links";
 import { filled } from "@/lib/hire/sections";
 import type { HireContent } from "@/lib/hire/types";
 import { ContentTitle } from "./fields";
@@ -11,8 +10,9 @@ const countryKey = (country: string) => country.trim().toLowerCase().replace(/\s
 export default function ProfilesSection({ profiles }: { profiles: HireContent["profiles"] }) {
   const candidates = profiles.candidates.filter((c) => filled(c.name, c.title, c.photo.url, c.skills, c.rate));
   const types = profiles.types.filter((t) => t.key && t.label);
-  // The country filter lists the countries of the profiles shown, in order.
-  const countries = [...new Map(candidates.filter((c) => c.country).map((c) => [countryKey(c.country), c.country])).entries()];
+  // The country filter lists the countries of the profiles shown, A to Z.
+  const countries = [...new Map(candidates.filter((c) => c.country).map((c) => [countryKey(c.country), c.country])).entries()]
+    .sort((a, b) => a[1].localeCompare(b[1]));
   const head = filled(profiles.title, profiles.title_highlight, profiles.intro);
   const bigstat = filled(profiles.bigstat_value, profiles.bigstat_label);
   const slideEnd = filled(profiles.end_eyebrow, profiles.end_title, profiles.end_text, profiles.end_cta_label);
@@ -61,7 +61,7 @@ export default function ProfilesSection({ profiles }: { profiles: HireContent["p
               <div className="rbh-filters">
                 {" "}
                 {types.length ? (
-                  <div className="hod-chips" id="talentChips" role="group" aria-label="Developer type">
+                  <div className="hod-chips" id="talentChips" role="group" aria-label="Engineer type">
                     <button type="button" className="on" data-f="all">
                       All
                     </button>
@@ -168,6 +168,39 @@ export default function ProfilesSection({ profiles }: { profiles: HireContent["p
                             {place}
                           </small>
                         ) : null}
+                        {filled(profiles.vetted_label, c.tech_score, c.english, c.top) ? (
+                          <div className="dc-b-vet" aria-label="Vetting results">
+                            {profiles.vetted_label ? (
+                              <span>
+                                <i>
+                                  ✓
+                                </i>
+                                {profiles.vetted_label}
+                              </span>
+                            ) : null}
+                            {c.tech_score ? (
+                              <span>
+                                {profiles.score_label ? `${profiles.score_label} ` : null}
+                                <b>
+                                  {c.tech_score}
+                                </b>
+                              </span>
+                            ) : null}
+                            {c.english ? (
+                              <span>
+                                {profiles.english_label ? `${profiles.english_label} ` : null}
+                                <b>
+                                  {c.english}
+                                </b>
+                              </span>
+                            ) : null}
+                            {c.top ? (
+                              <span className="dc-b-top3">
+                                {c.top}
+                              </span>
+                            ) : null}
+                          </div>
+                        ) : null}
                         {c.skills.length ? (
                           <div className="skill-tags">
                             {c.skills.map((s, j) => (
@@ -188,9 +221,11 @@ export default function ProfilesSection({ profiles }: { profiles: HireContent["p
                               </small>
                             </div>
                           ) : null}
-                          <a href="#callback">
-                            View profile
-                          </a>
+                          {profiles.view_label ? (
+                            <a href="#callback">
+                              {profiles.view_label}
+                            </a>
+                          ) : null}
                         </div>
                       </div>
                     </article>
@@ -238,17 +273,6 @@ export default function ProfilesSection({ profiles }: { profiles: HireContent["p
             ) : null}
             {" "}
           </>
-        ) : null}
-        {" "}
-        {filled(profiles.note_text, profiles.note_link_label) ? (
-          <p className="rbh-note" style={{ marginTop: "22px" }}>
-            {profiles.note_link_label ? `${profiles.note_text} ` : profiles.note_text}
-            {profiles.note_link_label ? (
-              <a href={pageLink(profiles.note_link_url)} {...external(profiles.note_link_url)}>
-                {profiles.note_link_label}
-              </a>
-            ) : null}
-          </p>
         ) : null}
         {" "}
       </div>

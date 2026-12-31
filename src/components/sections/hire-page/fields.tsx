@@ -3,11 +3,12 @@ import type { HireHeading } from "@/lib/hire/types";
 
 /** Parts shared by the sections, each one left out when nothing is written in it. */
 
-export function Kicker({ text, style }: { text: string; style?: React.CSSProperties }) {
+/** `dot`: the small dot before the text (section headings have it, the vetting card's kicker does not). */
+export function Kicker({ text, style, dot = true }: { text: string; style?: React.CSSProperties; dot?: boolean }) {
   if (!text) return null;
   return (
     <span className="rbh-kicker" style={style}>
-      <i />
+      {dot ? <i /> : null}
       {text}
     </span>
   );

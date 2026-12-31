@@ -23,14 +23,14 @@ export function shownSections(c: HireContent): Record<keyof HireContent["subnav"
     why: headingFilled(c.why) || filled(c.why.big_text, c.why.body, c.why.glance_label, c.why.glance, c.why.cta_label),
     profiles: filled(
       c.profiles.title, c.profiles.title_highlight, c.profiles.intro, c.profiles.bigstat_value,
-      c.profiles.bigstat_label, c.profiles.candidates, c.profiles.note_text, c.profiles.note_link_label,
+      c.profiles.bigstat_label, c.profiles.candidates,
     ),
     how: headingFilled(c.how) || filled(c.how.cta_label, c.how.steps),
     vetting:
       headingFilled(c.vetting) ||
       filled(
         c.vetting.bignum_value, c.vetting.bignum_text, c.vetting.stages, c.vetting.card_image.url,
-        c.vetting.card_kicker, c.vetting.card_title, c.vetting.card_title_line2, c.vetting.card_text,
+        c.vetting.card_kicker, c.vetting.card_title, c.vetting.card_title_line2,
       ),
     // The ticks, fine print and button sit inside the estimator, so they need it too.
     rates: headingFilled(c.rates) || c.rates.tiers.some(tierFilled) || estimatorShown(c.rates),

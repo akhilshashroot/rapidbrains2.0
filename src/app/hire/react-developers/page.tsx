@@ -87,7 +87,7 @@ export default function HireReactDevelopersPage() {
         <GermanySection />
         <SkillsSection />
         <template />
-        <ClientStoriesSection />
+        <ClientStoriesSection variant="hire" />
         <GuideSection />
         <FaqSection />
         <RelatedHiringPagesSection />

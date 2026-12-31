@@ -4,7 +4,7 @@ import { estimatorShown, tierFilled } from "@/lib/hire/sections";
 import type { HireContent } from "@/lib/hire/types";
 import { CallToAction, SectionHead } from "./fields";
 
-const LEVEL_BUTTONS = ["Junior", "Mid", "Senior", "Lead"];
+const LEVEL_BUTTONS = ["Junior", "Mid", "Senior"];
 
 export default function RatesSection({ rates, tech }: { rates: HireContent["rates"]; tech: string }) {
   const est = initialEstimate(rates, tech);
@@ -19,10 +19,18 @@ export default function RatesSection({ rates, tech }: { rates: HireContent["rate
         <SectionHead heading={rates} />
         {" "}
         {tiers.length ? (
-          <div className="rbh-ladder">
+          <>
+            {/* public/js/hire-react-rates.js fills in the location and the rates for it (strong[data-lv]) */}
+            <p className="rbh-locnote" id="rbLocNote">
+              {"Rates for talent based in "}
+              <b id="rbLocName">
+                Eastern Europe
+              </b>
+              . Change the location or currency in the bar at the bottom of the screen.
+            </p>
+            <div className="rbh-ladder rbh-ladder3">
             {tiers.map((tier, i) => (
               <Fragment key={i}>
-                {" "}
                 <article className={tier.flag ? "rbh-step rbh-step--pop rbh-rv" : "rbh-step rbh-rv"}>
                   {tier.flag ? (
                     <span className="rbh-step-flag">
@@ -35,7 +43,7 @@ export default function RatesSection({ rates, tech }: { rates: HireContent["rate
                     </span>
                   ) : null}
                   {tier.rate ? (
-                    <strong>
+                    <strong data-lv={i}>
                       {tier.rate}
                       <small>
                         {" /hr"}
@@ -62,10 +70,11 @@ export default function RatesSection({ rates, tech }: { rates: HireContent["rate
                     </ul>
                   ) : null}
                 </article>
+                {" "}
               </Fragment>
             ))}
-            {" "}
-          </div>
+            </div>
+          </>
         ) : null}
         {" "}
         {calc ? (
