@@ -1,30 +1,51 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { sendEnquiry } from "@/lib/enquiries";
+import { prepareRecaptcha } from "@/lib/recaptcha";
 
 export default function ContactForm() {
-  const [sent, setSent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const locked = useRef(false); // at once, while `sending` only changes with the next render
+  const [notice, setNotice] = useState("");
 
-  function onSubmit(event: FormEvent<HTMLFormElement>) {
-    // No backend yet: confirm and clear, as the other forms do.
+  useEffect(() => {
+    prepareRecaptcha().catch(() => {}); // sending the form tries again and shows the error
+  }, []);
+
+  async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    event.currentTarget.reset();
-    setSent(true);
+    if (locked.current) return;
+    const form = event.currentTarget;
+    const fields = Object.fromEntries(new FormData(form)) as Record<string, string>;
+    setNotice("");
+    try {
+      await sendEnquiry("contact", fields, () => {
+        locked.current = true;
+        setSending(true);
+      });
+      form.reset();
+      setNotice("Thank you. We have received your message and sent you a confirmation by email.");
+    } catch (error) {
+      setNotice((error as Error).message);
+    }
+    locked.current = false;
+    setSending(false);
   }
 
   return (
     <form onSubmit={onSubmit}>
       <label>
         First name *
-        <input name="name" required autoComplete="given-name" />
+        <input name="name" required maxLength={100} autoComplete="given-name" />
       </label>
       <label>
         Last name *
-        <input name="surname" required autoComplete="family-name" />
+        <input name="surname" required maxLength={100} autoComplete="family-name" />
       </label>
       <label className="full">
         Email *
-        <input name="email" type="email" required autoComplete="email" />
+        <input name="email" type="email" required maxLength={191} autoComplete="email" />
       </label>
       <label className="full">
         Department *
@@ -37,11 +58,13 @@ export default function ContactForm() {
       </label>
       <label className="full">
         Message *
-        <textarea name="message" required />
+        <textarea name="message" required maxLength={5000} />
       </label>
-      <button type="submit">Send message</button>
-      <p className={sent ? "ct-ok show" : "ct-ok"} role="status">
-        {sent && "Thank you. Your message has been recorded in this demo."}
+      <button type="submit" disabled={sending}>
+        {sending ? "Sending…" : "Send message"}
+      </button>
+      <p className={notice ? "ct-ok show" : "ct-ok"} role="status">
+        {notice}
       </p>
     </form>
   );

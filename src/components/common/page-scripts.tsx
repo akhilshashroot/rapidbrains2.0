@@ -9,11 +9,13 @@ import {
   showImageCopy,
   type CaseStudyCard,
 } from "@/lib/case-studies";
+import { fetchMeetingOptions, sendEnquiry } from "@/lib/enquiries";
 import { fetchFaqs, type FaqCategory } from "@/lib/faqs";
 import { fetchGuides } from "@/lib/guides";
 import { fetchKnowledgeBase } from "@/lib/knowledge-base";
 import { fetchMedia, showCoverCopy, type Media, type MediaKind } from "@/lib/media";
 import { BASE_PATH } from "@/lib/paths";
+import { prepareRecaptcha } from "@/lib/recaptcha";
 import { fetchWhitepapers, requestWhitepaper, type Whitepaper } from "@/lib/whitepapers";
 
 declare global {
@@ -25,6 +27,9 @@ declare global {
     rbFaqs: () => Promise<FaqCategory[]>;
     rbWhitepapers: () => Promise<Whitepaper[]>;
     rbRequestWhitepaper: typeof requestWhitepaper;
+    rbSendEnquiry: typeof sendEnquiry;
+    rbPrepareRecaptcha: typeof prepareRecaptcha;
+    rbMeetingOptions: typeof fetchMeetingOptions;
     rbGuides: typeof fetchGuides;
     rbKnowledgeBase: typeof fetchKnowledgeBase;
     rbMedia: (kind: MediaKind) => Promise<Media[]>;
@@ -66,7 +71,7 @@ function bindInlineHandlers() {
 
 /**
  * A form that no page script handles would otherwise reload the page with what
- * the visitor typed in the URL. No form has a backend yet.
+ * the visitor typed in the URL. Such forms have no backend yet.
  */
 function preventUnhandledSubmit(event: SubmitEvent) {
   if (event.defaultPrevented) return;
@@ -103,6 +108,9 @@ export default function PageScripts({ scripts }: { scripts: string[] }) {
     window.rbMedia = fetchMedia;
     window.rbWhitepapers = fetchWhitepapers;
     window.rbRequestWhitepaper = requestWhitepaper;
+    window.rbSendEnquiry = sendEnquiry;
+    window.rbPrepareRecaptcha = prepareRecaptcha;
+    window.rbMeetingOptions = fetchMeetingOptions;
     window.rbCoverCopy = showCoverCopy;
     window.rbCaseStudyImage = caseStudyImage;
     window.rbImageCopy = showImageCopy;
